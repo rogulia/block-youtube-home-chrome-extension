@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — soustřeďte se na své úkoly"
+  },
+  "extDescription": {
+    "message": "Zablokujte úvodní kanál YouTube a přesměrujte ho na libovolnou URL. Konec nekonečného scrollování — vyhledávání a videa fungují dál."
+  },
+  "toggleOn": {
+    "message": "Přesměrování úvodního kanálu"
+  },
+  "toggleOff": {
+    "message": "Pozastaveno — kanál je povolen"
+  },
+  "labelRedirectTo": {
+    "message": "Přesměrovat úvodní stránku YouTube na"
+  },
+  "hintInvalidUrl": {
+    "message": "Zadejte platnou http(s) URL."
+  },
+  "btnSave": {
+    "message": "Uložit"
+  },
+  "btnSaved": {
+    "message": "Uloženo ✓"
+  },
+  "statZero": {
+    "message": "Otevřete youtube.com a uvidíte to v akci."
+  },
+  "statCount": {
+    "message": "Návraty k soustředění: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Vývojář:"
+  }
+}

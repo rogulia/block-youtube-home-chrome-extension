@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — görevlerine odaklan"
+  },
+  "extDescription": {
+    "message": "YouTube ana sayfa akışını engelleyin ve herhangi bir URL'ye yönlendirin. Sonsuz kaydırmaya son — arama ve videolar çalışır."
+  },
+  "toggleOn": {
+    "message": "Ana sayfa akışı yönlendiriliyor"
+  },
+  "toggleOff": {
+    "message": "Duraklatıldı — akışa izin veriliyor"
+  },
+  "labelRedirectTo": {
+    "message": "YouTube ana sayfasını şuraya yönlendir"
+  },
+  "hintInvalidUrl": {
+    "message": "Geçerli bir http(s) URL'si girin."
+  },
+  "btnSave": {
+    "message": "Kaydet"
+  },
+  "btnSaved": {
+    "message": "Kaydedildi ✓"
+  },
+  "statZero": {
+    "message": "Çalıştığını görmek için youtube.com'u açın."
+  },
+  "statCount": {
+    "message": "Odağa geri gönderildi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Geliştirici:"
+  }
+}

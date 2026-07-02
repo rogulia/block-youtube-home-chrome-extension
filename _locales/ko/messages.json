@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube 홈 차단기 — 할 일에 집중하세요"
+  },
+  "extDescription": {
+    "message": "YouTube 홈 피드를 차단하고 원하는 URL로 리디렉션하세요. 끝없는 스크롤을 멈추세요 — 검색과 동영상은 그대로 작동합니다."
+  },
+  "toggleOn": {
+    "message": "홈 피드 리디렉션 중"
+  },
+  "toggleOff": {
+    "message": "일시중지됨 — 피드 허용"
+  },
+  "labelRedirectTo": {
+    "message": "YouTube 홈 리디렉션 대상"
+  },
+  "hintInvalidUrl": {
+    "message": "유효한 http(s) URL을 입력하세요."
+  },
+  "btnSave": {
+    "message": "저장"
+  },
+  "btnSaved": {
+    "message": "저장됨 ✓"
+  },
+  "statZero": {
+    "message": "youtube.com을 열어 작동을 확인하세요."
+  },
+  "statCount": {
+    "message": "집중으로 돌려보낸 횟수: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "개발자:"
+  }
+}

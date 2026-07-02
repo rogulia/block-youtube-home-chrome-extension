@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — നിങ്ങളുടെ ജോലികളിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കൂ"
+  },
+  "extDescription": {
+    "message": "YouTube ഹോം ഫീഡ് തടയുക, ഏത് URL-ലേക്കും റീഡയറക്ട് ചെയ്യുക. അനന്തമായ സ്ക്രോളിംഗ് നിർത്തുക — തിരയലും വീഡിയോയും പ്രവർത്തിക്കും."
+  },
+  "toggleOn": {
+    "message": "ഹോം ഫീഡ് റീഡയറക്ട് ചെയ്യുന്നു"
+  },
+  "toggleOff": {
+    "message": "താൽക്കാലികമായി നിർത്തി — ഫീഡ് അനുവദനീയമാണ്"
+  },
+  "labelRedirectTo": {
+    "message": "YouTube ഹോം ഇതിലേക്ക് റീഡയറക്ട് ചെയ്യുക"
+  },
+  "hintInvalidUrl": {
+    "message": "സാധുവായ http(s) URL നൽകുക."
+  },
+  "btnSave": {
+    "message": "സംരക്ഷിക്കുക"
+  },
+  "btnSaved": {
+    "message": "സംരക്ഷിച്ചു ✓"
+  },
+  "statZero": {
+    "message": "ഇത് പ്രവർത്തിക്കുന്നത് കാണാൻ youtube.com തുറക്കുക."
+  },
+  "statCount": {
+    "message": "ശ്രദ്ധയിലേക്ക് തിരികെ അയച്ചു: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "ഡെവലപ്പർ:"
+  }
+}

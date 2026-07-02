@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — ನಿಮ್ಮ ಕಾರ್ಯಗಳ ಮೇಲೆ ಗಮನ ಕೇಂದ್ರೀಕರಿಸಿ"
+  },
+  "extDescription": {
+    "message": "YouTube ಮುಖಪುಟ ಫೀಡ್ ನಿರ್ಬಂಧಿಸಿ, ಯಾವುದೇ URL ಗೆ ಮರುನಿರ್ದೇಶಿಸಿ. ಅಂತ್ಯವಿಲ್ಲದ ಸ್ಕ್ರೋಲಿಂಗ್ ನಿಲ್ಲಿಸಿ — ಹುಡುಕಾಟ, ವೀಡಿಯೊ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+  },
+  "toggleOn": {
+    "message": "ಮುಖಪುಟ ಫೀಡ್ ಮರುನಿರ್ದೇಶಿಸಲಾಗುತ್ತಿದೆ"
+  },
+  "toggleOff": {
+    "message": "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ — ಫೀಡ್ ಅನುಮತಿಸಲಾಗಿದೆ"
+  },
+  "labelRedirectTo": {
+    "message": "YouTube ಮುಖಪುಟವನ್ನು ಇಲ್ಲಿಗೆ ಮರುನಿರ್ದೇಶಿಸಿ"
+  },
+  "hintInvalidUrl": {
+    "message": "ಮಾನ್ಯ http(s) URL ನಮೂದಿಸಿ."
+  },
+  "btnSave": {
+    "message": "ಉಳಿಸಿ"
+  },
+  "btnSaved": {
+    "message": "ಉಳಿಸಲಾಗಿದೆ ✓"
+  },
+  "statZero": {
+    "message": "ಇದು ಕೆಲಸ ಮಾಡುವುದನ್ನು ನೋಡಲು youtube.com ತೆರೆಯಿರಿ."
+  },
+  "statCount": {
+    "message": "ಗಮನಕ್ಕೆ ಹಿಂತಿರುಗಿಸಲಾಗಿದೆ: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "ಡೆವಲಪರ್:"
+  }
+}

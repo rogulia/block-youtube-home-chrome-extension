@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — usredotočite se na svoje zadatke"
+  },
+  "extDescription": {
+    "message": "Blokirajte početni feed YouTubea i preusmjerite ga na bilo koji URL. Kraj beskrajnog pomicanja — pretraga i videa rade."
+  },
+  "toggleOn": {
+    "message": "Preusmjeravanje početnog feeda"
+  },
+  "toggleOff": {
+    "message": "Pauzirano — feed je dopušten"
+  },
+  "labelRedirectTo": {
+    "message": "Preusmjeri YouTube početnu na"
+  },
+  "hintInvalidUrl": {
+    "message": "Unesite valjani http(s) URL."
+  },
+  "btnSave": {
+    "message": "Spremi"
+  },
+  "btnSaved": {
+    "message": "Spremljeno ✓"
+  },
+  "statZero": {
+    "message": "Otvorite youtube.com da vidite kako radi."
+  },
+  "statCount": {
+    "message": "Vraćanja na fokus: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Razvojni programer:"
+  }
+}

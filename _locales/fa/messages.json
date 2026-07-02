@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — روی کارهایتان تمرکز کنید"
+  },
+  "extDescription": {
+    "message": "فید صفحه اصلی یوتیوب را مسدود و به هر URL هدایت کنید. پایان اسکرول بی‌پایان — جستجو و ویدیوها کار می‌کنند."
+  },
+  "toggleOn": {
+    "message": "در حال هدایت فید صفحه اصلی"
+  },
+  "toggleOff": {
+    "message": "متوقف شد — فید مجاز است"
+  },
+  "labelRedirectTo": {
+    "message": "هدایت صفحه اصلی یوتیوب به"
+  },
+  "hintInvalidUrl": {
+    "message": "یک نشانی http(s) معتبر وارد کنید."
+  },
+  "btnSave": {
+    "message": "ذخیره"
+  },
+  "btnSaved": {
+    "message": "ذخیره شد ✓"
+  },
+  "statZero": {
+    "message": "برای دیدن نتیجه youtube.com را باز کنید."
+  },
+  "statCount": {
+    "message": "بازگشت به تمرکز: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "توسعه‌دهنده:"
+  }
+}

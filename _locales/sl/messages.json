@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — osredotočite se na svoje naloge"
+  },
+  "extDescription": {
+    "message": "Blokirajte vir začetne strani YouTuba in ga preusmerite na poljuben URL. Konec neskončnega drsenja — iskanje in videi delujejo."
+  },
+  "toggleOn": {
+    "message": "Preusmerjanje vira začetne strani"
+  },
+  "toggleOff": {
+    "message": "Zaustavljeno — vir je dovoljen"
+  },
+  "labelRedirectTo": {
+    "message": "Preusmeri začetno stran YouTuba na"
+  },
+  "hintInvalidUrl": {
+    "message": "Vnesite veljaven http(s) URL."
+  },
+  "btnSave": {
+    "message": "Shrani"
+  },
+  "btnSaved": {
+    "message": "Shranjeno ✓"
+  },
+  "statZero": {
+    "message": "Odprite youtube.com in poglejte, kako deluje."
+  },
+  "statCount": {
+    "message": "Vrnitve k osredotočenosti: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Razvijalec:"
+  }
+}

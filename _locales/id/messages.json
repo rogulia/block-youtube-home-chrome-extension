@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — fokus pada tugas Anda"
+  },
+  "extDescription": {
+    "message": "Blokir feed beranda YouTube dan alihkan ke URL mana pun. Hentikan scroll tanpa henti — penelusuran dan video tetap berfungsi."
+  },
+  "toggleOn": {
+    "message": "Mengalihkan feed beranda"
+  },
+  "toggleOff": {
+    "message": "Dijeda — feed diizinkan"
+  },
+  "labelRedirectTo": {
+    "message": "Alihkan beranda YouTube ke"
+  },
+  "hintInvalidUrl": {
+    "message": "Masukkan URL http(s) yang valid."
+  },
+  "btnSave": {
+    "message": "Simpan"
+  },
+  "btnSaved": {
+    "message": "Tersimpan ✓"
+  },
+  "statZero": {
+    "message": "Buka youtube.com untuk melihatnya bekerja."
+  },
+  "statCount": {
+    "message": "Dikembalikan ke fokus: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Pengembang:"
+  }
+}

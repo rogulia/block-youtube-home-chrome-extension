@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — በተግባሮችዎ ላይ ያተኩሩ"
+  },
+  "extDescription": {
+    "message": "የYouTube መነሻ ገጽ ዥረት አግድ እና ወደ ማንኛውም URL አዙር። ማለቂያ የሌለው ማሸብለል አቁም — ፍለጋና ቪዲዮዎች እንደተለመደው ይሰራሉ።"
+  },
+  "toggleOn": {
+    "message": "የመነሻ ገጽ ዥረት እየተዘዋወረ ነው"
+  },
+  "toggleOff": {
+    "message": "ቆሟል — ዥረቱ ተፈቅዷል"
+  },
+  "labelRedirectTo": {
+    "message": "የYouTube መነሻን ወደዚህ አዙር"
+  },
+  "hintInvalidUrl": {
+    "message": "ትክክለኛ http(s) URL ያስገቡ።"
+  },
+  "btnSave": {
+    "message": "አስቀምጥ"
+  },
+  "btnSaved": {
+    "message": "ተቀምጧል ✓"
+  },
+  "statZero": {
+    "message": "እንዲሰራ ለማየት youtube.com ይክፈቱ።"
+  },
+  "statCount": {
+    "message": "ወደ ትኩረት የተመለሱ: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "ገንቢ:"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — fokusera på dina uppgifter"
+  },
+  "extDescription": {
+    "message": "Blockera YouTubes startsideflöde och omdirigera det till valfri URL. Sluta scrolla i oändlighet — sökning och videor fungerar."
+  },
+  "toggleOn": {
+    "message": "Omdirigerar startsideflödet"
+  },
+  "toggleOff": {
+    "message": "Pausad — flödet är tillåtet"
+  },
+  "labelRedirectTo": {
+    "message": "Omdirigera YouTube-startsidan till"
+  },
+  "hintInvalidUrl": {
+    "message": "Ange en giltig http(s)-URL."
+  },
+  "btnSave": {
+    "message": "Spara"
+  },
+  "btnSaved": {
+    "message": "Sparat ✓"
+  },
+  "statZero": {
+    "message": "Öppna youtube.com för att se det fungera."
+  },
+  "statCount": {
+    "message": "Tillbaka till fokus: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Utvecklare:"
+  }
+}

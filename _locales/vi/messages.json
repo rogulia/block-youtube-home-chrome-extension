@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — tập trung vào công việc của bạn"
+  },
+  "extDescription": {
+    "message": "Chặn nguồn cấp trang chủ YouTube và chuyển hướng đến URL bất kỳ. Dừng cuộn vô tận — tìm kiếm và video vẫn hoạt động."
+  },
+  "toggleOn": {
+    "message": "Đang chuyển hướng nguồn cấp trang chủ"
+  },
+  "toggleOff": {
+    "message": "Đã tạm dừng — cho phép nguồn cấp"
+  },
+  "labelRedirectTo": {
+    "message": "Chuyển hướng trang chủ YouTube đến"
+  },
+  "hintInvalidUrl": {
+    "message": "Nhập URL http(s) hợp lệ."
+  },
+  "btnSave": {
+    "message": "Lưu"
+  },
+  "btnSaved": {
+    "message": "Đã lưu ✓"
+  },
+  "statZero": {
+    "message": "Mở youtube.com để xem cách hoạt động."
+  },
+  "statCount": {
+    "message": "Số lần đưa về tập trung: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Nhà phát triển:"
+  }
+}

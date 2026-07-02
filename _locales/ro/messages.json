@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — concentrează-te pe sarcinile tale"
+  },
+  "extDescription": {
+    "message": "Blochează feedul paginii principale YouTube, redirecționează-l către orice URL. Gata cu scrollul nesfârșit — căutare și video merg."
+  },
+  "toggleOn": {
+    "message": "Se redirecționează feedul principal"
+  },
+  "toggleOff": {
+    "message": "În pauză — feedul este permis"
+  },
+  "labelRedirectTo": {
+    "message": "Redirecționează pagina principală YouTube către"
+  },
+  "hintInvalidUrl": {
+    "message": "Introdu un URL http(s) valid."
+  },
+  "btnSave": {
+    "message": "Salvează"
+  },
+  "btnSaved": {
+    "message": "Salvat ✓"
+  },
+  "statZero": {
+    "message": "Deschide youtube.com ca să vezi cum funcționează."
+  },
+  "statCount": {
+    "message": "Reveniri la concentrare: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Dezvoltator:"
+  }
+}

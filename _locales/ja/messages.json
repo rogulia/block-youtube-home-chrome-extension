@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube ホームブロッカー — タスクに集中"
+  },
+  "extDescription": {
+    "message": "YouTube のホームフィードをブロックして、任意の URL にリダイレクトします。無限スクロールを止めて集中——検索と動画はこれまでどおり使えます。"
+  },
+  "toggleOn": {
+    "message": "ホームフィードをリダイレクト中"
+  },
+  "toggleOff": {
+    "message": "一時停止中 — フィードは許可"
+  },
+  "labelRedirectTo": {
+    "message": "YouTube ホームのリダイレクト先"
+  },
+  "hintInvalidUrl": {
+    "message": "有効な http(s) URL を入力してください。"
+  },
+  "btnSave": {
+    "message": "保存"
+  },
+  "btnSaved": {
+    "message": "保存しました ✓"
+  },
+  "statZero": {
+    "message": "youtube.com を開くと動作を確認できます。"
+  },
+  "statCount": {
+    "message": "集中に戻した回数: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "開発者:"
+  }
+}

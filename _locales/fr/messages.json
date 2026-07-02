@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — concentrez-vous sur vos tâches"
+  },
+  "extDescription": {
+    "message": "Bloquez le fil d'accueil de YouTube et redirigez-le vers n'importe quelle URL. Fini le scroll infini — recherche et vidéos marchent."
+  },
+  "toggleOn": {
+    "message": "Redirection du fil d'accueil"
+  },
+  "toggleOff": {
+    "message": "En pause — le fil est autorisé"
+  },
+  "labelRedirectTo": {
+    "message": "Rediriger l'accueil de YouTube vers"
+  },
+  "hintInvalidUrl": {
+    "message": "Saisissez une URL http(s) valide."
+  },
+  "btnSave": {
+    "message": "Enregistrer"
+  },
+  "btnSaved": {
+    "message": "Enregistré ✓"
+  },
+  "statZero": {
+    "message": "Ouvrez youtube.com pour le voir fonctionner."
+  },
+  "statCount": {
+    "message": "Retours à la concentration : $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Développeur :"
+  }
+}

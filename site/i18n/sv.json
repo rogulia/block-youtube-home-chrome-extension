@@ -1,0 +1,93 @@
+{
+  "langName": "Svenska",
+  "dir": "ltr",
+  "meta": {
+    "title": "Blockera YouTubes startsideflöde — omdirigera och håll fokus",
+    "description": "Gratis Chrome-tillägg som blockerar YouTubes startsideflöde och omdirigerar det till valfri URL. Sluta med oändligt skrollande och rekommendationer — sök och videor fungerar fortfarande.",
+    "keywords": "blockera youtube startsida, ta bort youtube-flöde, youtube distraktionsblockerare, stoppa youtube-rekommendationer, youtube fokustillägg, dölj youtube startflöde, omdirigera youtube startsida",
+    "ogTitle": "Blockera YouTubes startsideflöde — omdirigera och håll fokus",
+    "ogDescription": "Blockera YouTubes startsideflöde och omdirigera det till valfri URL. Sluta med oändligt skrollande — sök och videor fungerar fortfarande.",
+    "twitterTitle": "Blockera YouTubes startsideflöde — omdirigera och fokusera",
+    "twitterDescription": "Blockera YouTubes startsideflöde och omdirigera det till valfri URL. Sluta med oändligt skrollande — sök och videor fungerar fortfarande.",
+    "schemaDescription": "Ett Chrome-tillägg som blockerar YouTubes startsideflöde och omdirigerar det till valfri URL du väljer, så att du slipper oändliga rekommendationer medan sök och videosidor fortsätter att fungera."
+  },
+  "switcherLabel": "Språk",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Lägg till i Chrome"
+  },
+  "hero": {
+    "eyebrow": "Gratis · Manifest V3 · Ingen spårning",
+    "h1_before": "Blockera YouTubes startsideflöde — ",
+    "h1_em": "behåll",
+    "h1_after": " sök och videor.",
+    "lede": "Startsideflödet är den enskilt största tidstjuven på YouTube. Det här tillägget omdirigerar youtube.com till valfri sida du väljer — dina uppgifter, din kalender, en tom flik — i samma stund det laddas. Sök och videor fungerar precis som förut.",
+    "ctaPrimary": "Lägg till i Chrome — det är gratis →",
+    "ctaGhost": "Visa källkoden på GitHub",
+    "trust": [
+      { "num": "0", "label": "insamlad data" },
+      { "num": "0", "label": "konton som krävs" },
+      { "num": "1 klick", "label": "på/av-reglage" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — startflöde",
+    "tagAfter": "youtube.com — efter",
+    "cardTitle": "Idag",
+    "tasks": [
+      "Slutför förslagsutkastet",
+      "Granska pull request",
+      "Ring tandläkaren"
+    ]
+  },
+  "demo": {
+    "kicker": "Se det i praktiken",
+    "h2": "Öppna YouTube, landa på din lista.",
+    "lede": "Det blockerar YouTubes startsideflöde vid document_start — innan flödet ens renderas. Ingen blixt av rekommendationer, inget oändligt skrollande, ingen frestelse."
+  },
+  "features": {
+    "kicker": "Varför folk installerar det",
+    "h2": "Kirurgiskt precist, inte en slägga.",
+    "items": [
+      { "icon": "↳", "title": "Omdirigera vart som helst", "desc": "Skicka startsidan till valfri URL — Todoist, Google Calendar, Notion, en tom sida. Du bestämmer var fokus börjar." },
+      { "icon": "✓", "title": "Allt annat fungerar fortfarande", "desc": "Bara själva startsideflödet blockeras. Sök, videosidor, prenumerationer och historik lämnas helt orörda." },
+      { "icon": "⏻", "title": "Pausa med ett klick", "desc": "Vill du ha flödet en stund? Slå om reglaget i popupen i verktygsfältet. En räknare visar hur ofta det förde dig tillbaka till fokus." },
+      { "icon": "⦸", "title": "Noll spårning", "desc": "Ingen analys, inga konton, inga servrar. Dina inställningar lever i Chromes synk-lagring och lämnar aldrig din webbläsare." },
+      { "icon": "⚡", "title": "Direkt och viktlöst", "desc": "Ren JavaScript, inga ramverk, ingen bakgrundsavsökning. Det omdirigerar innan sidan ritas upp, så det blir inget flimmer." },
+      { "icon": "⤢", "title": "Synkas mellan enheter", "desc": "Ställ in din omdirigerings-URL en gång. Den följer med dig till varje Chrome-webbläsare du är inloggad i." }
+    ]
+  },
+  "how": {
+    "kicker": "Installationen tar 20 sekunder",
+    "h2": "Tre steg. Inget konfigurationskaninhål.",
+    "steps": [
+      { "title": "Lägg till i Chrome", "desc": "Installera från Chrome Web Store. Ikonen visas i verktygsfältet." },
+      { "title": "Välj en destination", "desc": "Klicka på ikonen och skriv in URL:en du hellre vill se. Standard är din Idag-vy i Todoist." },
+      { "title": "Öppna YouTube", "desc": "Gå till youtube.com så landar du på din sida i stället för flödet. Det är hela grejen." }
+    ]
+  },
+  "faq": {
+    "kicker": "Frågor",
+    "h2": "Bra att veta.",
+    "items": [
+      { "q": "Hur blockerar jag YouTubes startsideflöde?", "a": "Installera tillägget så blockerar det YouTubes startsideflöde automatiskt: i samma stund du öppnar youtube.com omdirigeras du till en sida du väljer, innan flödet ens renderas. Det finns inget att konfigurera — och sök och videor fortsätter att fungera." },
+      { "q": "Stoppar det oändligt skrollande och döljer YouTube-rekommendationer?", "a": "Ja. Genom att helt ta bort startflödet — källan till oändligt skrollande, Shorts och personliga rekommendationer — finns det inget kvar att fastna i. Du ser bara YouTube när du medvetet söker eller öppnar en video." },
+      { "q": "Kan jag omdirigera YouTubes startsida till min uppgiftslista eller Todoist?", "a": "Ja. Rikta den mot valfri URL — din uppgiftslista, kalender, dashboard eller en tom flik. Standardomdirigeringen är din Idag-vy i Todoist, och du kan ändra den med ett klick i popupen i verktygsfältet." },
+      { "q": "Hur skiljer sig detta från Unhook eller tillägg som döljer flödet?", "a": "Flödesblockerare döljer element på startsidan efter att den laddats. Det här omdirigerar startsidan helt, så att flödet aldrig laddas alls — men lämnar resten av YouTube (sök, videor, prenumerationer) helt orört." },
+      { "q": "Blockerar detta hela YouTube?", "a": "Nej. Det omdirigerar bara startsideflödet på youtube.com. Sök, enskilda videosidor, prenumerationer, historik och kanaler fungerar precis som vanligt." },
+      { "q": "Kommer det att göra YouTube långsammare?", "a": "Nej. Det är några kilobyte ren JavaScript utan någon bakgrundsprocess. Omdirigeringen körs innan sidan renderas, så du ser aldrig ens flödet laddas." },
+      { "q": "Fungerar det på Chrome, Edge och Brave?", "a": "Ja. Det är ett Manifest V3-tillägg byggt för Chrome och det körs på alla Chromium-webbläsare — inklusive Microsoft Edge, Brave, Arc och Opera." },
+      { "q": "Samlar det in eller skickar min data?", "a": "Aldrig. Ingen spårning, ingen analys och inga konton. Din omdirigerings-URL lagras bara i Chromes synk-lagring och lämnar aldrig din webbläsare. Hela källkoden finns på GitHub." },
+      { "q": "Vad gör jag om jag vill ha tillbaka flödet tillfälligt?", "a": "Öppna popupen och slå om på/av-reglaget. Omdirigeringen pausas tills du slår på den igen — ingen avinstallation krävs." }
+    ]
+  },
+  "final": {
+    "kicker": "Ta tillbaka fliken",
+    "h2": "Sluta skrolla. Börja göra."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT-licensierad",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

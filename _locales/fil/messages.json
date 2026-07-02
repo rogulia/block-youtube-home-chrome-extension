@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — magpokus sa iyong mga gawain"
+  },
+  "extDescription": {
+    "message": "I-block ang home feed ng YouTube, i-redirect sa anumang URL. Wakasan ang walang-katapusang scroll — gumagana ang search at video."
+  },
+  "toggleOn": {
+    "message": "Nire-redirect ang home feed"
+  },
+  "toggleOff": {
+    "message": "Naka-pause — pinapayagan ang feed"
+  },
+  "labelRedirectTo": {
+    "message": "I-redirect ang home ng YouTube sa"
+  },
+  "hintInvalidUrl": {
+    "message": "Maglagay ng valid na http(s) URL."
+  },
+  "btnSave": {
+    "message": "I-save"
+  },
+  "btnSaved": {
+    "message": "Na-save ✓"
+  },
+  "statZero": {
+    "message": "Buksan ang youtube.com para makita itong gumagana."
+  },
+  "statCount": {
+    "message": "Naibalik sa pokus: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Developer:"
+  }
+}

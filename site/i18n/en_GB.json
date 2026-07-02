@@ -1,0 +1,93 @@
+{
+  "langName": "English",
+  "dir": "ltr",
+  "meta": {
+    "title": "Block the YouTube Homepage Feed — Redirect & Stay Focused",
+    "description": "Free Chrome extension that blocks the YouTube homepage feed and redirects it to any URL. Stop endless scrolling and recommendations — search and videos keep working.",
+    "keywords": "block youtube homepage, remove youtube feed, youtube distraction blocker, stop youtube recommendations, youtube focus extension, hide youtube home feed, redirect youtube homepage",
+    "ogTitle": "Block the YouTube Homepage Feed — Redirect & Stay Focused",
+    "ogDescription": "Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working.",
+    "twitterTitle": "Block the YouTube Homepage Feed — Redirect & Focus",
+    "twitterDescription": "Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working.",
+    "schemaDescription": "A Chrome extension that blocks the YouTube homepage feed and redirects it to any URL you choose, so you skip endless recommendations while search and video pages keep working."
+  },
+  "switcherLabel": "Language",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Add to Chrome"
+  },
+  "hero": {
+    "eyebrow": "Free · Manifest V3 · No tracking",
+    "h1_before": "Block the YouTube homepage feed — ",
+    "h1_em": "keep",
+    "h1_after": " search and videos.",
+    "lede": "The homepage feed is the single biggest time-sink on YouTube. This extension redirects youtube.com to any page you choose — your tasks, your calendar, a blank tab — the instant it loads. Search and videos work exactly as before.",
+    "ctaPrimary": "Add to Chrome — it's free →",
+    "ctaGhost": "View source on GitHub",
+    "trust": [
+      { "num": "0", "label": "data collected" },
+      { "num": "0", "label": "accounts needed" },
+      { "num": "1-click", "label": "on/off toggle" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — home feed",
+    "tagAfter": "youtube.com — after",
+    "cardTitle": "Today",
+    "tasks": [
+      "Finish the proposal draft",
+      "Review pull request",
+      "Call the dentist"
+    ]
+  },
+  "demo": {
+    "kicker": "See it work",
+    "h2": "Open YouTube, land on your list.",
+    "lede": "It blocks the YouTube homepage feed at document_start — before the feed ever renders. No flash of recommendations, no endless scrolling, no temptation."
+  },
+  "features": {
+    "kicker": "Why people install it",
+    "h2": "Surgical, not a sledgehammer.",
+    "items": [
+      { "icon": "↳", "title": "Redirect anywhere", "desc": "Send the homepage to any URL — Todoist, Google Calendar, Notion, a blank page. You decide where focus begins." },
+      { "icon": "✓", "title": "Everything else still works", "desc": "Only the exact homepage feed is blocked. Search, watch pages, subscriptions and history are completely untouched." },
+      { "icon": "⏻", "title": "Pause in one click", "desc": "Want the feed for a minute? Flip the toggle in the toolbar popup. A counter shows how often it sent you back to focus." },
+      { "icon": "⦸", "title": "Zero tracking", "desc": "No analytics, no accounts, no servers. Your settings live in Chrome sync storage and never leave your browser." },
+      { "icon": "⚡", "title": "Instant & weightless", "desc": "Plain JavaScript, no frameworks, no background polling. It redirects before the page paints, so there's no flicker." },
+      { "icon": "⤢", "title": "Syncs across devices", "desc": "Set your redirect URL once. It follows you to every Chrome browser you're signed into." }
+    ]
+  },
+  "how": {
+    "kicker": "Setup takes 20 seconds",
+    "h2": "Three steps. No configuration rabbit-hole.",
+    "steps": [
+      { "title": "Add to Chrome", "desc": "Install from the Chrome Web Store. The icon appears in your toolbar." },
+      { "title": "Pick a destination", "desc": "Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view." },
+      { "title": "Open YouTube", "desc": "Hit youtube.com and you land on your page instead of the feed. That's the whole thing." }
+    ]
+  },
+  "faq": {
+    "kicker": "Questions",
+    "h2": "Good to know.",
+    "items": [
+      { "q": "How do I block the YouTube homepage feed?", "a": "Install the extension and it blocks the YouTube homepage feed automatically: the moment you open youtube.com, it redirects you to a page you choose, before the feed ever renders. There's nothing to configure — and search and videos keep working." },
+      { "q": "Does it stop endless scrolling and hide YouTube recommendations?", "a": "Yes. By removing the home feed entirely — the source of infinite scroll, Shorts and personalised recommendations — there's nothing left to doom-scroll. You only see YouTube when you deliberately search or open a video." },
+      { "q": "Can I redirect the YouTube homepage to my task list or Todoist?", "a": "Yes. Point it at any URL — your task list, calendar, dashboard or a blank tab. The default redirect is your Todoist Today view, and you can change it in one click from the toolbar popup." },
+      { "q": "How is this different from Unhook or feed-hiding extensions?", "a": "Feed blockers hide elements on the homepage after it loads. This one redirects the homepage away entirely, so the feed never loads at all — yet leaves the rest of YouTube (search, videos, subscriptions) completely untouched." },
+      { "q": "Does this block all of YouTube?", "a": "No. It only redirects the homepage feed at youtube.com. Search, individual video pages, subscriptions, history and channels all keep working exactly as normal." },
+      { "q": "Will it slow YouTube down?", "a": "No. It's a few kilobytes of plain JavaScript with no background process. The redirect runs before the page renders, so you never even see the feed load." },
+      { "q": "Does it work on Chrome, Edge and Brave?", "a": "Yes. It's a Manifest V3 extension built for Chrome, and it runs on any Chromium browser — including Microsoft Edge, Brave, Arc and Opera." },
+      { "q": "Does it collect or send my data?", "a": "Never. There's no tracking, no analytics and no accounts. Your redirect URL is stored only in Chrome's sync storage and never leaves your browser. The full source is on GitHub." },
+      { "q": "What if I want the feed back temporarily?", "a": "Open the popup and flip the on/off switch. Redirecting pauses until you turn it back on — no uninstalling required." }
+    ]
+  },
+  "final": {
+    "kicker": "Reclaim the tab",
+    "h2": "Stop scrolling. Start doing."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT licensed",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

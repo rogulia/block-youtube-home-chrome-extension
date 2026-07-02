@@ -1,0 +1,93 @@
+{
+  "langName": "简体中文",
+  "dir": "ltr",
+  "meta": {
+    "title": "屏蔽 YouTube 首页信息流 — 自动跳转，保持专注",
+    "description": "免费的 Chrome 扩展，屏蔽 YouTube 首页信息流并跳转到任意网址。告别无尽的滚动和推荐——搜索和视频照常可用。",
+    "keywords": "屏蔽 youtube 首页, 移除 youtube 信息流, youtube 防干扰扩展, 关闭 youtube 推荐, youtube 专注扩展, 隐藏 youtube 首页信息流, 跳转 youtube 首页",
+    "ogTitle": "屏蔽 YouTube 首页信息流 — 自动跳转，保持专注",
+    "ogDescription": "屏蔽 YouTube 首页信息流并跳转到任意网址。告别无尽的滚动——搜索和视频照常可用。",
+    "twitterTitle": "屏蔽 YouTube 首页信息流 — 自动跳转，保持专注",
+    "twitterDescription": "屏蔽 YouTube 首页信息流并跳转到任意网址。告别无尽的滚动——搜索和视频照常可用。",
+    "schemaDescription": "一款 Chrome 扩展，屏蔽 YouTube 首页信息流并跳转到你选择的任意网址，让你跳过无尽的推荐，同时搜索和视频页面照常可用。"
+  },
+  "switcherLabel": "语言",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "添加到 Chrome"
+  },
+  "hero": {
+    "eyebrow": "免费 · Manifest V3 · 无追踪",
+    "h1_before": "屏蔽 YouTube 首页信息流——",
+    "h1_em": "保留",
+    "h1_after": "搜索和视频。",
+    "lede": "首页信息流是 YouTube 上最耗时间的东西。这款扩展会在 youtube.com 加载的瞬间，把它跳转到你选择的任意页面——你的任务、日历，或一个空白标签页。搜索和视频与以往完全一样。",
+    "ctaPrimary": "添加到 Chrome——完全免费 →",
+    "ctaGhost": "在 GitHub 查看源码",
+    "trust": [
+      { "num": "0", "label": "收集的数据" },
+      { "num": "0", "label": "需要的账户" },
+      { "num": "1键", "label": "开关切换" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — 首页信息流",
+    "tagAfter": "youtube.com — 之后",
+    "cardTitle": "今天",
+    "tasks": [
+      "完成提案草稿",
+      "审查 pull request",
+      "预约牙医"
+    ]
+  },
+  "demo": {
+    "kicker": "看它如何运作",
+    "h2": "打开 YouTube，进入你的清单。",
+    "lede": "它在 document_start 阶段就屏蔽 YouTube 首页信息流——赶在信息流渲染之前。没有一闪而过的推荐，没有无尽的滚动，没有诱惑。"
+  },
+  "features": {
+    "kicker": "人们为何安装它",
+    "h2": "精准如手术刀，而非一锤子买卖。",
+    "items": [
+      { "icon": "↳", "title": "跳转到任意页面", "desc": "把首页跳转到任意网址——Todoist、Google Calendar、Notion，或一个空白页面。由你决定专注从哪里开始。" },
+      { "icon": "✓", "title": "其他一切照常可用", "desc": "只屏蔽首页信息流本身。搜索、观看页面、订阅和历史记录完全不受影响。" },
+      { "icon": "⏻", "title": "一键暂停", "desc": "想看一会儿信息流？在工具栏弹窗里拨动开关。计数器会显示它把你送回专注状态的次数。" },
+      { "icon": "⦸", "title": "零追踪", "desc": "无分析、无账户、无服务器。你的设置存放在 Chrome 同步存储中，绝不会离开你的浏览器。" },
+      { "icon": "⚡", "title": "即时且轻盈", "desc": "纯 JavaScript，无框架，无后台轮询。它在页面绘制之前就完成跳转，因此没有闪烁。" },
+      { "icon": "⤢", "title": "跨设备同步", "desc": "只需设置一次跳转网址。它会跟随你登录的每一个 Chrome 浏览器。" }
+    ]
+  },
+  "how": {
+    "kicker": "20 秒即可设置完成",
+    "h2": "三步搞定，不必陷入配置的兔子洞。",
+    "steps": [
+      { "title": "添加到 Chrome", "desc": "从 Chrome Web Store 安装。图标会出现在你的工具栏上。" },
+      { "title": "选择目标页面", "desc": "点击图标，输入你更想看到的网址。默认是你的 Todoist 今天视图。" },
+      { "title": "打开 YouTube", "desc": "访问 youtube.com，你会进入自己的页面而不是信息流。就这么简单。" }
+    ]
+  },
+  "faq": {
+    "kicker": "常见问题",
+    "h2": "了解一下。",
+    "items": [
+      { "q": "我该如何屏蔽 YouTube 首页信息流？", "a": "安装扩展后，它会自动屏蔽 YouTube 首页信息流：当你打开 youtube.com 的那一刻，它就会在信息流渲染之前把你跳转到你选择的页面。无需任何配置——搜索和视频照常可用。" },
+      { "q": "它能阻止无尽滚动、隐藏 YouTube 推荐吗？", "a": "能。通过彻底移除首页信息流——无限滚动、Shorts 和个性化推荐的源头——就再也没有可供沉迷刷屏的内容了。只有当你主动搜索或打开某个视频时，才会看到 YouTube。" },
+      { "q": "我能把 YouTube 首页跳转到我的任务清单或 Todoist 吗？", "a": "可以。把它指向任意网址——你的任务清单、日历、仪表盘或一个空白标签页。默认跳转到你的 Todoist 今天视图，你也可以在工具栏弹窗里一键更改。" },
+      { "q": "它和 Unhook 或隐藏信息流的扩展有何不同？", "a": "信息流屏蔽器是在首页加载之后隐藏页面元素。而这款扩展会把首页整个跳转走，因此信息流根本不会加载——同时 YouTube 的其余部分（搜索、视频、订阅）完全不受影响。" },
+      { "q": "它会屏蔽整个 YouTube 吗？", "a": "不会。它只跳转 youtube.com 的首页信息流。搜索、单个视频页面、订阅、历史记录和频道都照常运作。" },
+      { "q": "它会让 YouTube 变慢吗？", "a": "不会。它只是几 KB 的纯 JavaScript，没有后台进程。跳转在页面渲染之前就完成了，你甚至根本看不到信息流加载。" },
+      { "q": "它能在 Chrome、Edge 和 Brave 上运行吗？", "a": "能。这是一款为 Chrome 打造的 Manifest V3 扩展，可在任何 Chromium 浏览器上运行——包括 Microsoft Edge、Brave、Arc 和 Opera。" },
+      { "q": "它会收集或发送我的数据吗？", "a": "绝不会。没有追踪、没有分析、没有账户。你的跳转网址只存储在 Chrome 的同步存储中，绝不会离开你的浏览器。完整源码在 GitHub 上。" },
+      { "q": "如果我想临时找回信息流怎么办？", "a": "打开弹窗，拨动开关即可。跳转会暂停，直到你重新开启——无需卸载。" }
+    ]
+  },
+  "final": {
+    "kicker": "夺回这个标签页",
+    "h2": "停止滚动，开始行动。"
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · 采用 MIT 许可",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

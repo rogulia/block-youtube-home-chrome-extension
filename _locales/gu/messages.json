@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — તમારા કાર્યો પર ધ્યાન કેન્દ્રિત કરો"
+  },
+  "extDescription": {
+    "message": "YouTube હોમ ફીડ બ્લોક કરો અને તેને કોઈપણ URL પર રીડાયરેક્ટ કરો. અનંત સ્ક્રોલિંગ બંધ કરો — શોધ અને વિડિઓ ચાલુ રહેશે."
+  },
+  "toggleOn": {
+    "message": "હોમ ફીડ રીડાયરેક્ટ થઈ રહ્યું છે"
+  },
+  "toggleOff": {
+    "message": "થોભાવ્યું — ફીડ મંજૂર છે"
+  },
+  "labelRedirectTo": {
+    "message": "YouTube હોમને અહીં રીડાયરેક્ટ કરો"
+  },
+  "hintInvalidUrl": {
+    "message": "માન્ય http(s) URL દાખલ કરો."
+  },
+  "btnSave": {
+    "message": "સાચવો"
+  },
+  "btnSaved": {
+    "message": "સાચવ્યું ✓"
+  },
+  "statZero": {
+    "message": "તે કામ કરતું જોવા youtube.com ખોલો."
+  },
+  "statCount": {
+    "message": "ધ્યાન પર પાછા મોકલ્યા: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "ડેવલપર:"
+  }
+}

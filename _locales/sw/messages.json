@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — zingatia kazi zako"
+  },
+  "extDescription": {
+    "message": "Zuia mlisho wa mwanzo wa YouTube na uelekeze kwenye URL yoyote. Komesha kusogeza bila mwisho — utafutaji na video hufanya kazi."
+  },
+  "toggleOn": {
+    "message": "Inaelekeza upya mlisho wa mwanzo"
+  },
+  "toggleOff": {
+    "message": "Imesimamishwa — mlisho unaruhusiwa"
+  },
+  "labelRedirectTo": {
+    "message": "Elekeza ukurasa wa mwanzo wa YouTube kwenda"
+  },
+  "hintInvalidUrl": {
+    "message": "Weka URL sahihi ya http(s)."
+  },
+  "btnSave": {
+    "message": "Hifadhi"
+  },
+  "btnSaved": {
+    "message": "Imehifadhiwa ✓"
+  },
+  "statZero": {
+    "message": "Fungua youtube.com ili kuona jinsi inavyofanya kazi."
+  },
+  "statCount": {
+    "message": "Umerudishwa kwenye umakini: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Msanidi:"
+  }
+}

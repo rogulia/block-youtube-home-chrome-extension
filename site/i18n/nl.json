@@ -1,0 +1,93 @@
+{
+  "langName": "Nederlands",
+  "dir": "ltr",
+  "meta": {
+    "title": "Blokkeer de YouTube-startpaginafeed — Omleiden & Gefocust blijven",
+    "description": "Gratis Chrome-extensie die de YouTube-startpaginafeed blokkeert en omleidt naar elke gewenste URL. Stop eindeloos scrollen en aanbevelingen — zoeken en video's blijven werken.",
+    "keywords": "youtube startpagina blokkeren, youtube feed verwijderen, youtube afleiding blokker, youtube aanbevelingen stoppen, youtube focus extensie, youtube startfeed verbergen, youtube startpagina omleiden",
+    "ogTitle": "Blokkeer de YouTube-startpaginafeed — Omleiden & Gefocust blijven",
+    "ogDescription": "Blokkeer de YouTube-startpaginafeed en leid hem om naar elke URL. Stop eindeloos scrollen — zoeken en video's blijven werken.",
+    "twitterTitle": "Blokkeer de YouTube-startpaginafeed — Omleiden & Focus",
+    "twitterDescription": "Blokkeer de YouTube-startpaginafeed en leid hem om naar elke URL. Stop eindeloos scrollen — zoeken en video's blijven werken.",
+    "schemaDescription": "Een Chrome-extensie die de YouTube-startpaginafeed blokkeert en omleidt naar een URL naar keuze, zodat je eindeloze aanbevelingen overslaat terwijl zoeken en videopagina's gewoon blijven werken."
+  },
+  "switcherLabel": "Taal",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Toevoegen aan Chrome"
+  },
+  "hero": {
+    "eyebrow": "Gratis · Manifest V3 · Geen tracking",
+    "h1_before": "Blokkeer de YouTube-startpaginafeed — ",
+    "h1_em": "behoud",
+    "h1_after": " zoeken en video's.",
+    "lede": "De startpaginafeed is verreweg de grootste tijdverspiller op YouTube. Deze extensie leidt youtube.com direct bij het laden om naar elke pagina die jij kiest — je taken, je agenda, een leeg tabblad. Zoeken en video's werken precies zoals voorheen.",
+    "ctaPrimary": "Toevoegen aan Chrome — het is gratis →",
+    "ctaGhost": "Bekijk de broncode op GitHub",
+    "trust": [
+      { "num": "0", "label": "verzamelde gegevens" },
+      { "num": "0", "label": "accounts nodig" },
+      { "num": "1-klik", "label": "aan/uit-schakelaar" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — startfeed",
+    "tagAfter": "youtube.com — daarna",
+    "cardTitle": "Vandaag",
+    "tasks": [
+      "Voorstelconcept afronden",
+      "Pull request beoordelen",
+      "Tandarts bellen"
+    ]
+  },
+  "demo": {
+    "kicker": "Zie het werken",
+    "h2": "Open YouTube, land op je lijst.",
+    "lede": "Het blokkeert de YouTube-startpaginafeed bij document_start — nog voordat de feed wordt weergegeven. Geen flits van aanbevelingen, geen eindeloos scrollen, geen verleiding."
+  },
+  "features": {
+    "kicker": "Waarom mensen het installeren",
+    "h2": "Chirurgisch, geen moker.",
+    "items": [
+      { "icon": "↳", "title": "Overal naartoe omleiden", "desc": "Stuur de startpagina naar elke URL — Todoist, Google Calendar, Notion, een lege pagina. Jij bepaalt waar focus begint." },
+      { "icon": "✓", "title": "Al het andere blijft werken", "desc": "Alleen de exacte startpaginafeed wordt geblokkeerd. Zoeken, kijkpagina's, abonnementen en geschiedenis blijven volledig onaangeroerd." },
+      { "icon": "⏻", "title": "Pauzeer met één klik", "desc": "Even de feed nodig? Zet de schakelaar om in de werkbalk-pop-up. Een teller laat zien hoe vaak het je terugbracht naar focus." },
+      { "icon": "⦸", "title": "Geen enkele tracking", "desc": "Geen analytics, geen accounts, geen servers. Je instellingen staan in de sync-opslag van Chrome en verlaten nooit je browser." },
+      { "icon": "⚡", "title": "Direct & gewichtloos", "desc": "Gewoon JavaScript, geen frameworks, geen achtergrondpolling. Het leidt om voordat de pagina wordt getekend, dus geen flikkering." },
+      { "icon": "⤢", "title": "Synchroniseert tussen apparaten", "desc": "Stel je omleidings-URL één keer in. Hij volgt je naar elke Chrome-browser waar je bent ingelogd." }
+    ]
+  },
+  "how": {
+    "kicker": "Instellen kost 20 seconden",
+    "h2": "Drie stappen. Geen configuratie-konijnenhol.",
+    "steps": [
+      { "title": "Toevoegen aan Chrome", "desc": "Installeer vanuit de Chrome Web Store. Het pictogram verschijnt in je werkbalk." },
+      { "title": "Kies een bestemming", "desc": "Klik op het pictogram, typ de URL die je liever ziet. Standaard is dat je Todoist Today-weergave." },
+      { "title": "Open YouTube", "desc": "Ga naar youtube.com en je landt op jouw pagina in plaats van de feed. Dat is het hele idee." }
+    ]
+  },
+  "faq": {
+    "kicker": "Vragen",
+    "h2": "Goed om te weten.",
+    "items": [
+      { "q": "Hoe blokkeer ik de YouTube-startpaginafeed?", "a": "Installeer de extensie en hij blokkeert de YouTube-startpaginafeed automatisch: zodra je youtube.com opent, leidt hij je om naar een pagina naar keuze, nog voordat de feed wordt weergegeven. Er valt niets te configureren — en zoeken en video's blijven werken." },
+      { "q": "Stopt het eindeloos scrollen en verbergt het YouTube-aanbevelingen?", "a": "Ja. Door de startfeed volledig te verwijderen — de bron van oneindig scrollen, Shorts en gepersonaliseerde aanbevelingen — blijft er niets over om je in te verliezen. Je ziet YouTube alleen wanneer je bewust zoekt of een video opent." },
+      { "q": "Kan ik de YouTube-startpagina omleiden naar mijn takenlijst of Todoist?", "a": "Ja. Richt hem op elke URL — je takenlijst, agenda, dashboard of een leeg tabblad. De standaardomleiding is je Todoist Today-weergave, en je kunt die met één klik wijzigen vanuit de werkbalk-pop-up." },
+      { "q": "Hoe verschilt dit van Unhook of feed-verbergende extensies?", "a": "Feedblokkers verbergen elementen op de startpagina nadat die is geladen. Deze leidt de startpagina volledig weg, zodat de feed nooit laadt — en laat toch de rest van YouTube (zoeken, video's, abonnementen) volledig ongemoeid." },
+      { "q": "Blokkeert dit heel YouTube?", "a": "Nee. Het leidt alleen de startpaginafeed op youtube.com om. Zoeken, individuele videopagina's, abonnementen, geschiedenis en kanalen blijven allemaal precies normaal werken." },
+      { "q": "Vertraagt het YouTube?", "a": "Nee. Het is een paar kilobyte gewoon JavaScript zonder achtergrondproces. De omleiding draait voordat de pagina wordt weergegeven, dus je ziet de feed nooit eens laden." },
+      { "q": "Werkt het op Chrome, Edge en Brave?", "a": "Ja. Het is een Manifest V3-extensie gebouwd voor Chrome, en hij draait op elke Chromium-browser — waaronder Microsoft Edge, Brave, Arc en Opera." },
+      { "q": "Verzamelt of verstuurt het mijn gegevens?", "a": "Nooit. Er is geen tracking, geen analytics en geen accounts. Je omleidings-URL wordt alleen opgeslagen in de sync-opslag van Chrome en verlaat nooit je browser. De volledige broncode staat op GitHub." },
+      { "q": "Wat als ik de feed tijdelijk terug wil?", "a": "Open de pop-up en zet de aan/uit-schakelaar om. Omleiden pauzeert totdat je het weer aanzet — geen deïnstallatie nodig." }
+    ]
+  },
+  "final": {
+    "kicker": "Herover het tabblad",
+    "h2": "Stop met scrollen. Begin met doen."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT-gelicentieerd",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

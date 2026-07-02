@@ -1,0 +1,93 @@
+{
+  "langName": "Português (BR)",
+  "dir": "ltr",
+  "meta": {
+    "title": "Bloqueie o feed da página inicial do YouTube — Redirecione e mantenha o foco",
+    "description": "Extensão gratuita para Chrome que bloqueia o feed da página inicial do YouTube e o redireciona para qualquer URL. Acabe com a rolagem infinita e as recomendações — a busca e os vídeos continuam funcionando.",
+    "keywords": "bloquear página inicial do youtube, remover feed do youtube, bloqueador de distração do youtube, parar recomendações do youtube, extensão de foco do youtube, ocultar feed inicial do youtube, redirecionar página inicial do youtube",
+    "ogTitle": "Bloqueie o feed da página inicial do YouTube — Redirecione e mantenha o foco",
+    "ogDescription": "Bloqueie o feed da página inicial do YouTube e redirecione-o para qualquer URL. Acabe com a rolagem infinita — a busca e os vídeos continuam funcionando.",
+    "twitterTitle": "Bloqueie o feed da página inicial do YouTube — Redirecione e foque",
+    "twitterDescription": "Bloqueie o feed da página inicial do YouTube e redirecione-o para qualquer URL. Acabe com a rolagem infinita — a busca e os vídeos continuam funcionando.",
+    "schemaDescription": "Uma extensão para Chrome que bloqueia o feed da página inicial do YouTube e o redireciona para qualquer URL que você escolher, para que você pule as recomendações infinitas enquanto a busca e as páginas de vídeo continuam funcionando."
+  },
+  "switcherLabel": "Idioma",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Adicionar ao Chrome"
+  },
+  "hero": {
+    "eyebrow": "Grátis · Manifest V3 · Sem rastreamento",
+    "h1_before": "Bloqueie o feed da página inicial do YouTube — ",
+    "h1_em": "mantenha",
+    "h1_after": " a busca e os vídeos.",
+    "lede": "O feed da página inicial é, de longe, o maior consumidor de tempo no YouTube. Esta extensão redireciona o youtube.com para qualquer página que você escolher — suas tarefas, sua agenda, uma aba em branco — no instante em que ele carrega. A busca e os vídeos funcionam exatamente como antes.",
+    "ctaPrimary": "Adicionar ao Chrome — é grátis →",
+    "ctaGhost": "Ver o código-fonte no GitHub",
+    "trust": [
+      { "num": "0", "label": "dados coletados" },
+      { "num": "0", "label": "contas necessárias" },
+      { "num": "1 clique", "label": "botão liga/desliga" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — feed inicial",
+    "tagAfter": "youtube.com — depois",
+    "cardTitle": "Hoje",
+    "tasks": [
+      "Finalizar o rascunho da proposta",
+      "Revisar o pull request",
+      "Ligar para o dentista"
+    ]
+  },
+  "demo": {
+    "kicker": "Veja funcionando",
+    "h2": "Abra o YouTube, chegue na sua lista.",
+    "lede": "Ela bloqueia o feed da página inicial do YouTube no document_start — antes que o feed seja renderizado. Sem lampejo de recomendações, sem rolagem infinita, sem tentação."
+  },
+  "features": {
+    "kicker": "Por que as pessoas instalam",
+    "h2": "Cirúrgico, não uma marreta.",
+    "items": [
+      { "icon": "↳", "title": "Redirecione para qualquer lugar", "desc": "Envie a página inicial para qualquer URL — Todoist, Google Calendar, Notion, uma página em branco. Você decide onde o foco começa." },
+      { "icon": "✓", "title": "Todo o resto continua funcionando", "desc": "Apenas o feed exato da página inicial é bloqueado. Busca, páginas de vídeo, inscrições e histórico permanecem completamente intactos." },
+      { "icon": "⏻", "title": "Pause com um clique", "desc": "Quer o feed por um minuto? Vire o botão no pop-up da barra de ferramentas. Um contador mostra quantas vezes ele te trouxe de volta ao foco." },
+      { "icon": "⦸", "title": "Zero rastreamento", "desc": "Sem análises, sem contas, sem servidores. Suas configurações ficam no armazenamento de sincronização do Chrome e nunca saem do seu navegador." },
+      { "icon": "⚡", "title": "Instantâneo e leve", "desc": "JavaScript puro, sem frameworks, sem consultas em segundo plano. Redireciona antes de a página ser pintada, então não há tremulação." },
+      { "icon": "⤢", "title": "Sincroniza entre dispositivos", "desc": "Defina sua URL de redirecionamento uma vez. Ela te acompanha em todos os navegadores Chrome em que você estiver conectado." }
+    ]
+  },
+  "how": {
+    "kicker": "A configuração leva 20 segundos",
+    "h2": "Três passos. Sem labirinto de configuração.",
+    "steps": [
+      { "title": "Adicionar ao Chrome", "desc": "Instale pela Chrome Web Store. O ícone aparece na sua barra de ferramentas." },
+      { "title": "Escolha um destino", "desc": "Clique no ícone e digite a URL que você prefere ver. O padrão é a sua visão Todoist Today." },
+      { "title": "Abra o YouTube", "desc": "Acesse o youtube.com e você chega na sua página em vez do feed. É só isso." }
+    ]
+  },
+  "faq": {
+    "kicker": "Perguntas",
+    "h2": "Bom saber.",
+    "items": [
+      { "q": "Como bloqueio o feed da página inicial do YouTube?", "a": "Instale a extensão e ela bloqueia o feed da página inicial do YouTube automaticamente: no momento em que você abre o youtube.com, ela te redireciona para uma página que você escolher, antes que o feed seja renderizado. Não há nada para configurar — e a busca e os vídeos continuam funcionando." },
+      { "q": "Ela acaba com a rolagem infinita e oculta as recomendações do YouTube?", "a": "Sim. Ao remover o feed inicial por completo — a fonte da rolagem infinita, dos Shorts e das recomendações personalizadas — não sobra nada para você ficar rolando sem parar. Você só vê o YouTube quando busca ou abre um vídeo de propósito." },
+      { "q": "Posso redirecionar a página inicial do YouTube para minha lista de tarefas ou Todoist?", "a": "Sim. Aponte para qualquer URL — sua lista de tarefas, agenda, painel ou uma aba em branco. O redirecionamento padrão é a sua visão Todoist Today, e você pode alterá-lo com um clique no pop-up da barra de ferramentas." },
+      { "q": "Como isso é diferente do Unhook ou de extensões que ocultam o feed?", "a": "Bloqueadores de feed ocultam elementos na página inicial depois que ela carrega. Esta redireciona a página inicial por completo, então o feed nunca chega a carregar — e ainda deixa o resto do YouTube (busca, vídeos, inscrições) completamente intacto." },
+      { "q": "Isso bloqueia todo o YouTube?", "a": "Não. Ela apenas redireciona o feed da página inicial no youtube.com. Busca, páginas individuais de vídeo, inscrições, histórico e canais continuam funcionando exatamente como o normal." },
+      { "q": "Vai deixar o YouTube mais lento?", "a": "Não. São poucos kilobytes de JavaScript puro, sem processo em segundo plano. O redirecionamento acontece antes de a página ser renderizada, então você nem chega a ver o feed carregar." },
+      { "q": "Funciona no Chrome, Edge e Brave?", "a": "Sim. É uma extensão Manifest V3 feita para o Chrome, e roda em qualquer navegador Chromium — incluindo Microsoft Edge, Brave, Arc e Opera." },
+      { "q": "Ela coleta ou envia meus dados?", "a": "Nunca. Não há rastreamento, análises nem contas. Sua URL de redirecionamento é armazenada apenas no armazenamento de sincronização do Chrome e nunca sai do seu navegador. O código-fonte completo está no GitHub." },
+      { "q": "E se eu quiser o feed de volta temporariamente?", "a": "Abra o pop-up e vire o botão liga/desliga. O redirecionamento pausa até você ligá-lo de novo — sem precisar desinstalar." }
+    ]
+  },
+  "final": {
+    "kicker": "Recupere a aba",
+    "h2": "Pare de rolar. Comece a fazer."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Licenciado sob MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

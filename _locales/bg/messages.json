@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — фокусирайте се върху задачите си"
+  },
+  "extDescription": {
+    "message": "Блокирайте началния канал на YouTube и го пренасочете към всеки URL. Край на безкрайното превъртане — търсене и видео работят."
+  },
+  "toggleOn": {
+    "message": "Пренасочване на началния канал"
+  },
+  "toggleOff": {
+    "message": "На пауза — каналът е разрешен"
+  },
+  "labelRedirectTo": {
+    "message": "Пренасочи началната страница на YouTube към"
+  },
+  "hintInvalidUrl": {
+    "message": "Въведете валиден http(s) URL."
+  },
+  "btnSave": {
+    "message": "Запази"
+  },
+  "btnSaved": {
+    "message": "Запазено ✓"
+  },
+  "statZero": {
+    "message": "Отворете youtube.com, за да видите как работи."
+  },
+  "statCount": {
+    "message": "Върнат към фокус: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Разработчик:"
+  }
+}

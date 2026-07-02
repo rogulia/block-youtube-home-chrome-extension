@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube 首頁攔截器 — 專注於你的任務"
+  },
+  "extDescription": {
+    "message": "攔截 YouTube 首頁推薦資訊流，並重新導向到任何網址。告別無盡滑動，保持專注——搜尋和影片播放照常可用。"
+  },
+  "toggleOn": {
+    "message": "正在重新導向首頁資訊流"
+  },
+  "toggleOff": {
+    "message": "已暫停 — 允許顯示資訊流"
+  },
+  "labelRedirectTo": {
+    "message": "將 YouTube 首頁重新導向到"
+  },
+  "hintInvalidUrl": {
+    "message": "請輸入有效的 http(s) 網址。"
+  },
+  "btnSave": {
+    "message": "儲存"
+  },
+  "btnSaved": {
+    "message": "已儲存 ✓"
+  },
+  "statZero": {
+    "message": "開啟 youtube.com 即可看到效果。"
+  },
+  "statCount": {
+    "message": "已幫你回到專注：$COUNT$ 次",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "開發者："
+  }
+}

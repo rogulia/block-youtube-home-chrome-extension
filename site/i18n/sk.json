@@ -1,0 +1,93 @@
+{
+  "langName": "Slovenčina",
+  "dir": "ltr",
+  "meta": {
+    "title": "Zablokujte informačný kanál domovskej stránky YouTube — presmerujte a sústreďte sa",
+    "description": "Bezplatné rozšírenie pre Chrome, ktoré zablokuje informačný kanál domovskej stránky YouTube a presmeruje ho na ľubovoľnú URL. Zastavte nekonečné rolovanie a odporúčania — vyhľadávanie a videá fungujú ďalej.",
+    "keywords": "zablokovať domovskú stránku youtube, odstrániť kanál youtube, blokovač rozptýlenia youtube, zastaviť odporúčania youtube, rozšírenie na sústredenie youtube, skryť domovský kanál youtube, presmerovať domovskú stránku youtube",
+    "ogTitle": "Zablokujte informačný kanál domovskej stránky YouTube — presmerujte a sústreďte sa",
+    "ogDescription": "Zablokujte informačný kanál domovskej stránky YouTube a presmerujte ho na ľubovoľnú URL. Zastavte nekonečné rolovanie — vyhľadávanie a videá fungujú ďalej.",
+    "twitterTitle": "Zablokujte informačný kanál domovskej stránky YouTube — presmerujte a sústreďte sa",
+    "twitterDescription": "Zablokujte informačný kanál domovskej stránky YouTube a presmerujte ho na ľubovoľnú URL. Zastavte nekonečné rolovanie — vyhľadávanie a videá fungujú ďalej.",
+    "schemaDescription": "Rozšírenie pre Chrome, ktoré zablokuje informačný kanál domovskej stránky YouTube a presmeruje ho na ľubovoľnú URL podľa vášho výberu, takže preskočíte nekonečné odporúčania, zatiaľ čo vyhľadávanie a stránky videí fungujú ďalej."
+  },
+  "switcherLabel": "Jazyk",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Pridať do Chromu"
+  },
+  "hero": {
+    "eyebrow": "Zadarmo · Manifest V3 · Bez sledovania",
+    "h1_before": "Zablokujte informačný kanál domovskej stránky YouTube — ",
+    "h1_em": "ponechajte",
+    "h1_after": " vyhľadávanie a videá.",
+    "lede": "Informačný kanál domovskej stránky je najväčší žrút času na YouTube. Toto rozšírenie presmeruje youtube.com na ľubovoľnú stránku, ktorú si vyberiete — vaše úlohy, váš kalendár, prázdnu kartu — hneď v okamihu načítania. Vyhľadávanie a videá fungujú presne ako predtým.",
+    "ctaPrimary": "Pridať do Chromu — je to zadarmo →",
+    "ctaGhost": "Zobraziť zdrojový kód na GitHube",
+    "trust": [
+      { "num": "0", "label": "zozbieraných údajov" },
+      { "num": "0", "label": "potrebných účtov" },
+      { "num": "1 klik", "label": "prepínač zap/vyp" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — domovský kanál",
+    "tagAfter": "youtube.com — potom",
+    "cardTitle": "Dnes",
+    "tasks": [
+      "Dokončiť koncept návrhu",
+      "Skontrolovať pull request",
+      "Zavolať zubárovi"
+    ]
+  },
+  "demo": {
+    "kicker": "Pozrite sa, ako to funguje",
+    "h2": "Otvoríte YouTube, pristanete na svojom zozname.",
+    "lede": "Blokuje informačný kanál domovskej stránky YouTube pri document_start — skôr, než sa kanál vôbec vykreslí. Žiadne bliknutie odporúčaní, žiadne nekonečné rolovanie, žiadne pokušenie."
+  },
+  "features": {
+    "kicker": "Prečo si ho ľudia inštalujú",
+    "h2": "Chirurgicky presné, nie kladivo.",
+    "items": [
+      { "icon": "↳", "title": "Presmerovanie kamkoľvek", "desc": "Pošlite domovskú stránku na ľubovoľnú URL — Todoist, Google Calendar, Notion, prázdnu stránku. Vy rozhodujete, kde sa začne sústredenie." },
+      { "icon": "✓", "title": "Všetko ostatné funguje ďalej", "desc": "Blokuje sa iba samotný informačný kanál domovskej stránky. Vyhľadávanie, stránky prehrávania, odbery a história zostávajú úplne nedotknuté." },
+      { "icon": "⏻", "title": "Pauza jedným klikom", "desc": "Chcete kanál na chvíľu? Prepnite prepínač vo vyskakovacom okne na paneli nástrojov. Počítadlo ukazuje, koľkokrát vás vrátilo k sústredeniu." },
+      { "icon": "⦸", "title": "Nulové sledovanie", "desc": "Žiadna analytika, žiadne účty, žiadne servery. Vaše nastavenia žijú v synchronizovanom úložisku Chromu a nikdy neopustia váš prehliadač." },
+      { "icon": "⚡", "title": "Okamžité a bez záťaže", "desc": "Čistý JavaScript, žiadne frameworky, žiadne dotazovanie na pozadí. Presmeruje skôr, než sa stránka vykreslí, takže žiadne blikanie." },
+      { "icon": "⤢", "title": "Synchronizuje sa medzi zariadeniami", "desc": "Nastavte URL presmerovania raz. Nasleduje vás do každého prehliadača Chrome, do ktorého ste prihlásení." }
+    ]
+  },
+  "how": {
+    "kicker": "Nastavenie trvá 20 sekúnd",
+    "h2": "Tri kroky. Žiadny labyrint nastavení.",
+    "steps": [
+      { "title": "Pridať do Chromu", "desc": "Nainštalujte z Chrome Web Store. Ikona sa objaví na paneli nástrojov." },
+      { "title": "Vyberte cieľ", "desc": "Kliknite na ikonu a zadajte URL, ktorú by ste radšej videli. Predvolene je to vaše zobrazenie Dnes v Todoiste." },
+      { "title": "Otvorte YouTube", "desc": "Prejdite na youtube.com a namiesto kanála pristanete na svojej stránke. To je celé." }
+    ]
+  },
+  "faq": {
+    "kicker": "Otázky",
+    "h2": "Dobré vedieť.",
+    "items": [
+      { "q": "Ako zablokujem informačný kanál domovskej stránky YouTube?", "a": "Nainštalujte rozšírenie a informačný kanál domovskej stránky YouTube zablokuje automaticky: v okamihu, keď otvoríte youtube.com, presmeruje vás na vami vybranú stránku ešte skôr, než sa kanál vôbec vykreslí. Nie je čo nastavovať — a vyhľadávanie aj videá fungujú ďalej." },
+      { "q": "Zastaví nekonečné rolovanie a skryje odporúčania YouTube?", "a": "Áno. Úplným odstránením domovského kanála — zdroja nekonečného rolovania, Shorts a personalizovaných odporúčaní — nezostane nič, na čo by ste bezcieľne pozerali. YouTube uvidíte, len keď zámerne hľadáte alebo otvoríte video." },
+      { "q": "Môžem presmerovať domovskú stránku YouTube na svoj zoznam úloh alebo Todoist?", "a": "Áno. Nasmerujte ho na ľubovoľnú URL — váš zoznam úloh, kalendár, nástenku alebo prázdnu kartu. Predvolené presmerovanie je vaše zobrazenie Dnes v Todoiste a môžete ho zmeniť jedným klikom vo vyskakovacom okne na paneli nástrojov." },
+      { "q": "Ako sa to líši od Unhooku alebo rozšírení skrývajúcich kanál?", "a": "Blokovače kanálov skrývajú prvky na domovskej stránke po jej načítaní. Toto rozšírenie presmeruje z domovskej stránky úplne, takže kanál sa vôbec nenačíta — no zvyšok YouTube (vyhľadávanie, videá, odbery) ponechá úplne nedotknutý." },
+      { "q": "Blokuje to celý YouTube?", "a": "Nie. Presmeruje iba informačný kanál domovskej stránky na youtube.com. Vyhľadávanie, jednotlivé stránky videí, odbery, história a kanály fungujú presne ako zvyčajne." },
+      { "q": "Spomalí to YouTube?", "a": "Nie. Je to pár kilobajtov čistého JavaScriptu bez procesu na pozadí. Presmerovanie prebehne skôr, než sa stránka vykreslí, takže ani neuvidíte, ako sa kanál načítava." },
+      { "q": "Funguje na Chrome, Edge a Brave?", "a": "Áno. Je to rozšírenie Manifest V3 vytvorené pre Chrome a beží v každom prehliadači na Chromiu — vrátane Microsoft Edge, Brave, Arc a Opera." },
+      { "q": "Zbiera alebo odosiela moje údaje?", "a": "Nikdy. Žiadne sledovanie, žiadna analytika a žiadne účty. Vaša URL presmerovania sa ukladá iba v synchronizovanom úložisku Chromu a nikdy neopustí váš prehliadač. Celý zdrojový kód je na GitHube." },
+      { "q": "Čo ak chcem kanál dočasne späť?", "a": "Otvorte vyskakovacie okno a prepnite prepínač zap/vyp. Presmerovanie sa pozastaví, kým ho znova nezapnete — bez potreby odinštalovania." }
+    ]
+  },
+  "final": {
+    "kicker": "Získajte kartu späť",
+    "h2": "Prestaňte rolovať. Začnite konať."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Licencia MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

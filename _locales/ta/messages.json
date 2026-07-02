@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — உங்கள் பணிகளில் கவனம் செலுத்துங்கள்"
+  },
+  "extDescription": {
+    "message": "YouTube முகப்பு ஊட்டத்தைத் தடுத்து எந்த URL-க்கும் திருப்பிவிடுங்கள். முடிவற்ற ஸ்க்ரோலிங் நிறுத்துங்கள் — தேடல், வீடியோ இயங்கும்."
+  },
+  "toggleOn": {
+    "message": "முகப்பு ஊட்டம் திருப்பிவிடப்படுகிறது"
+  },
+  "toggleOff": {
+    "message": "இடைநிறுத்தப்பட்டது — ஊட்டம் அனுமதிக்கப்படுகிறது"
+  },
+  "labelRedirectTo": {
+    "message": "YouTube முகப்பை இதற்கு திருப்பிவிடு"
+  },
+  "hintInvalidUrl": {
+    "message": "சரியான http(s) URL-ஐ உள்ளிடவும்."
+  },
+  "btnSave": {
+    "message": "சேமி"
+  },
+  "btnSaved": {
+    "message": "சேமிக்கப்பட்டது ✓"
+  },
+  "statZero": {
+    "message": "இது இயங்குவதைப் பார்க்க youtube.com-ஐத் திறக்கவும்."
+  },
+  "statCount": {
+    "message": "கவனத்திற்குத் திருப்பியது: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "டெவலப்பர்:"
+  }
+}

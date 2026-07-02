@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — koncentrējieties uz saviem uzdevumiem"
+  },
+  "extDescription": {
+    "message": "Bloķējiet YouTube sākumlapas plūsmu un novirziet to uz jebkuru URL. Beidziet bezgalīgo ritināšanu — meklēšana un video darbojas."
+  },
+  "toggleOn": {
+    "message": "Notiek sākumlapas plūsmas novirzīšana"
+  },
+  "toggleOff": {
+    "message": "Apturēts — plūsma ir atļauta"
+  },
+  "labelRedirectTo": {
+    "message": "Novirzīt YouTube sākumlapu uz"
+  },
+  "hintInvalidUrl": {
+    "message": "Ievadiet derīgu http(s) URL."
+  },
+  "btnSave": {
+    "message": "Saglabāt"
+  },
+  "btnSaved": {
+    "message": "Saglabāts ✓"
+  },
+  "statZero": {
+    "message": "Atveriet youtube.com, lai redzētu, kā tas darbojas."
+  },
+  "statCount": {
+    "message": "Atgriezts fokusā: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Izstrādātājs:"
+  }
+}

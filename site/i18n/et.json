@@ -1,0 +1,93 @@
+{
+  "langName": "Eesti",
+  "dir": "ltr",
+  "meta": {
+    "title": "Blokeeri YouTube'i avalehe voog — suuna ümber ja püsi fookuses",
+    "description": "Tasuta Chrome'i laiendus, mis blokeerib YouTube'i avalehe voo ja suunab selle ümber ükskõik millisele URL-ile. Lõpeta lõputu kerimine ja soovitused — otsing ja videod töötavad edasi.",
+    "keywords": "blokeeri youtube'i avaleht, eemalda youtube'i voog, youtube'i tähelepanuhajutaja blokeerija, peata youtube'i soovitused, youtube'i fookuse laiendus, peida youtube'i avalehe voog, suuna youtube'i avaleht ümber",
+    "ogTitle": "Blokeeri YouTube'i avalehe voog — suuna ümber ja püsi fookuses",
+    "ogDescription": "Blokeeri YouTube'i avalehe voog ja suuna see ümber ükskõik millisele URL-ile. Lõpeta lõputu kerimine — otsing ja videod töötavad edasi.",
+    "twitterTitle": "Blokeeri YouTube'i avalehe voog — suuna ümber ja keskendu",
+    "twitterDescription": "Blokeeri YouTube'i avalehe voog ja suuna see ümber ükskõik millisele URL-ile. Lõpeta lõputu kerimine — otsing ja videod töötavad edasi.",
+    "schemaDescription": "Chrome'i laiendus, mis blokeerib YouTube'i avalehe voo ja suunab selle ümber sinu valitud URL-ile, nii et jätad vahele lõputud soovitused, samal ajal kui otsing ja videolehed töötavad edasi."
+  },
+  "switcherLabel": "Keel",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Lisa Chrome'i"
+  },
+  "hero": {
+    "eyebrow": "Tasuta · Manifest V3 · Ei jälgi",
+    "h1_before": "Blokeeri YouTube'i avalehe voog — ",
+    "h1_em": "säilita",
+    "h1_after": " otsing ja videod.",
+    "lede": "Avalehe voog on YouTube'is suurim ajaneelaja. See laiendus suunab youtube.com'i ümber sinu valitud lehele — sinu ülesanded, sinu kalender, tühi vaheleht — hetkel, mil see laadib. Otsing ja videod töötavad täpselt nagu varem.",
+    "ctaPrimary": "Lisa Chrome'i — see on tasuta →",
+    "ctaGhost": "Vaata lähtekoodi GitHubis",
+    "trust": [
+      { "num": "0", "label": "kogutud andmeid" },
+      { "num": "0", "label": "vajalikke kontosid" },
+      { "num": "1 klõps", "label": "sisse/välja lüliti" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — avalehe voog",
+    "tagAfter": "youtube.com — pärast",
+    "cardTitle": "Täna",
+    "tasks": [
+      "Lõpeta ettepaneku mustand",
+      "Vaata pull request üle",
+      "Helista hambaarstile"
+    ]
+  },
+  "demo": {
+    "kicker": "Vaata, kuidas see töötab",
+    "h2": "Ava YouTube, jõua oma nimekirja.",
+    "lede": "See blokeerib YouTube'i avalehe voo document_start ajal — enne kui voog üldse renderdatakse. Ei mingit soovituste välgatust, lõputut kerimist ega kiusatust."
+  },
+  "features": {
+    "kicker": "Miks inimesed selle paigaldavad",
+    "h2": "Kirurgiliselt täpne, mitte moukas.",
+    "items": [
+      { "icon": "↳", "title": "Suuna kuhu tahes", "desc": "Saada avaleht ükskõik millisele URL-ile — Todoist, Google Calendar, Notion, tühi leht. Sina otsustad, kus fookus algab." },
+      { "icon": "✓", "title": "Kõik muu töötab edasi", "desc": "Blokeeritakse ainult täpne avalehe voog. Otsing, vaatamislehed, tellimused ja ajalugu jäävad täiesti puutumata." },
+      { "icon": "⏻", "title": "Peata ühe klõpsuga", "desc": "Tahad voogu hetkeks? Lülita nupp tööriistariba hüpikaknas. Loendur näitab, kui tihti see sind fookuse juurde tagasi saatis." },
+      { "icon": "⦸", "title": "Ei mingit jälgimist", "desc": "Ei mingit analüütikat, kontosid ega servereid. Sinu seaded elavad Chrome'i sünkroonimissalvestuses ega lahku kunagi sinu brauserist." },
+      { "icon": "⚡", "title": "Kohene ja kaalutu", "desc": "Puhas JavaScript, ilma raamistike ja taustaküsitlusteta. See suunab ümber enne, kui leht joonistatakse, seega pole ühtegi vilkumist." },
+      { "icon": "⤢", "title": "Sünkroonib seadmete vahel", "desc": "Määra oma ümbersuunamise URL üks kord. See järgib sind igasse Chrome'i brauserisse, kuhu oled sisse logitud." }
+    ]
+  },
+  "how": {
+    "kicker": "Seadistus võtab 20 sekundit",
+    "h2": "Kolm sammu. Ei mingit seadistamise küülikuauku.",
+    "steps": [
+      { "title": "Lisa Chrome'i", "desc": "Paigalda Chrome Web Store'ist. Ikoon ilmub sinu tööriistaribale." },
+      { "title": "Vali sihtkoht", "desc": "Klõpsa ikoonil ja sisesta URL, mida eelistaksid näha. Vaikimisi sinu Todoisti Täna vaade." },
+      { "title": "Ava YouTube", "desc": "Mine youtube.com'i ja jõuad voo asemel oma lehele. See ongi kõik." }
+    ]
+  },
+  "faq": {
+    "kicker": "Küsimused",
+    "h2": "Hea teada.",
+    "items": [
+      { "q": "Kuidas ma YouTube'i avalehe voo blokeerin?", "a": "Paigalda laiendus ja see blokeerib YouTube'i avalehe voo automaatselt: hetkel, mil avad youtube.com'i, suunab see sind sinu valitud lehele, enne kui voog üldse renderdatakse. Midagi pole seadistada — ning otsing ja videod töötavad edasi." },
+      { "q": "Kas see peatab lõputu kerimise ja peidab YouTube'i soovitused?", "a": "Jah. Eemaldades avalehe voo täielikult — lõputu kerimise, Shortside ja isikustatud soovituste allika — pole enam midagi, mille üle õudusega kerida. Näed YouTube'i ainult siis, kui teadlikult otsid või avad video." },
+      { "q": "Kas ma saan YouTube'i avalehe oma ülesannete nimekirja või Todoisti suunata?", "a": "Jah. Suuna see ükskõik millisele URL-ile — sinu ülesannete nimekiri, kalender, töölaud või tühi vaheleht. Vaikimisi ümbersuunamine on sinu Todoisti Täna vaade ja saad seda ühe klõpsuga tööriistariba hüpikaknast muuta." },
+      { "q": "Mille poolest see erineb Unhookist või voogu peitvatest laiendustest?", "a": "Voo blokeerijad peidavad avalehe elemente pärast selle laadimist. See suunab avalehe täielikult mujale, nii et voog ei laadigi kunagi — jättes samal ajal ülejäänud YouTube'i (otsing, videod, tellimused) täiesti puutumata." },
+      { "q": "Kas see blokeerib kogu YouTube'i?", "a": "Ei. See suunab ümber ainult avalehe voo youtube.com'is. Otsing, üksikud videolehed, tellimused, ajalugu ja kanalid töötavad kõik täpselt nagu tavaliselt." },
+      { "q": "Kas see aeglustab YouTube'i?", "a": "Ei. See on paar kilobaiti puhast JavaScripti ilma taustaprotsessita. Ümbersuunamine käivitub enne, kui leht renderdatakse, seega sa isegi ei näe voogu laadimas." },
+      { "q": "Kas see töötab Chrome'is, Edge'is ja Brave'is?", "a": "Jah. See on Chrome'i jaoks loodud Manifest V3 laiendus ja töötab igas Chromiumi brauseris — sealhulgas Microsoft Edge, Brave, Arc ja Opera." },
+      { "q": "Kas see kogub või saadab minu andmeid?", "a": "Mitte kunagi. Ei mingit jälgimist, analüütikat ega kontosid. Sinu ümbersuunamise URL salvestatakse ainult Chrome'i sünkroonimissalvestusse ega lahku kunagi sinu brauserist. Kogu lähtekood on GitHubis." },
+      { "q": "Mis siis, kui tahan voo ajutiselt tagasi?", "a": "Ava hüpikaken ja lülita sisse/välja nupp. Ümbersuunamine peatub, kuni selle uuesti sisse lülitad — desinstallimist pole vaja." }
+    ]
+  },
+  "final": {
+    "kicker": "Võta vaheleht tagasi",
+    "h2": "Lõpeta kerimine. Alusta tegemist."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT-litsentsiga",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

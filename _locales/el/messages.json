@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — εστιάστε στις εργασίες σας"
+  },
+  "extDescription": {
+    "message": "Αποκλείστε την αρχική ροή του YouTube, ανακατευθύνετέ την σε κάθε URL. Τέλος στο ατέλειωτο scroll — αναζήτηση και βίντεο δουλεύουν."
+  },
+  "toggleOn": {
+    "message": "Ανακατεύθυνση της αρχικής ροής"
+  },
+  "toggleOff": {
+    "message": "Σε παύση — η ροή επιτρέπεται"
+  },
+  "labelRedirectTo": {
+    "message": "Ανακατεύθυνση της αρχικής YouTube σε"
+  },
+  "hintInvalidUrl": {
+    "message": "Εισαγάγετε έγκυρο http(s) URL."
+  },
+  "btnSave": {
+    "message": "Αποθήκευση"
+  },
+  "btnSaved": {
+    "message": "Αποθηκεύτηκε ✓"
+  },
+  "statZero": {
+    "message": "Ανοίξτε το youtube.com για να το δείτε."
+  },
+  "statCount": {
+    "message": "Επιστροφές στη συγκέντρωση: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Προγραμματιστής:"
+  }
+}

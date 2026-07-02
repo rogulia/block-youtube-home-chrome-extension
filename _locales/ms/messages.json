@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — fokus pada tugas anda"
+  },
+  "extDescription": {
+    "message": "Sekat suapan laman utama YouTube dan ubah halanya ke mana-mana URL. Hentikan tatal tanpa henti — carian dan video masih berfungsi."
+  },
+  "toggleOn": {
+    "message": "Mengubah hala suapan laman utama"
+  },
+  "toggleOff": {
+    "message": "Dijeda — suapan dibenarkan"
+  },
+  "labelRedirectTo": {
+    "message": "Ubah hala laman utama YouTube ke"
+  },
+  "hintInvalidUrl": {
+    "message": "Masukkan URL http(s) yang sah."
+  },
+  "btnSave": {
+    "message": "Simpan"
+  },
+  "btnSaved": {
+    "message": "Disimpan ✓"
+  },
+  "statZero": {
+    "message": "Buka youtube.com untuk melihatnya berfungsi."
+  },
+  "statCount": {
+    "message": "Dikembalikan kepada fokus: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Pembangun:"
+  }
+}

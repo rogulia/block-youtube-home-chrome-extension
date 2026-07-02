@@ -1,0 +1,93 @@
+{
+  "langName": "Slovenščina",
+  "dir": "ltr",
+  "meta": {
+    "title": "Blokirajte vir domače strani YouTuba — preusmerite in ostanite osredotočeni",
+    "description": "Brezplačna razširitev za Chrome, ki blokira vir domače strani YouTuba in ga preusmeri na poljuben URL. Ustavite neskončno drsenje in priporočila — iskanje in videoposnetki še naprej delujejo.",
+    "keywords": "blokiraj domačo stran youtube, odstrani vir youtube, blokator motenj youtube, ustavi priporočila youtube, razširitev za osredotočenost youtube, skrij domači vir youtube, preusmeri domačo stran youtube",
+    "ogTitle": "Blokirajte vir domače strani YouTuba — preusmerite in ostanite osredotočeni",
+    "ogDescription": "Blokirajte vir domače strani YouTuba in ga preusmerite na poljuben URL. Ustavite neskončno drsenje — iskanje in videoposnetki še naprej delujejo.",
+    "twitterTitle": "Blokirajte vir domače strani YouTuba — preusmerite in se osredotočite",
+    "twitterDescription": "Blokirajte vir domače strani YouTuba in ga preusmerite na poljuben URL. Ustavite neskončno drsenje — iskanje in videoposnetki še naprej delujejo.",
+    "schemaDescription": "Razširitev za Chrome, ki blokira vir domače strani YouTuba in ga preusmeri na poljuben URL po vaši izbiri, tako da preskočite neskončna priporočila, medtem ko iskanje in strani z videoposnetki še naprej delujejo."
+  },
+  "switcherLabel": "Jezik",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Dodaj v Chrome"
+  },
+  "hero": {
+    "eyebrow": "Brezplačno · Manifest V3 · Brez sledenja",
+    "h1_before": "Blokirajte vir domače strani YouTuba — ",
+    "h1_em": "ohranite",
+    "h1_after": " iskanje in videoposnetke.",
+    "lede": "Vir domače strani je največji požiralec časa na YouTubu. Ta razširitev preusmeri youtube.com na katero koli stran, ki jo izberete — vaša opravila, vaš koledar, prazen zavihek — v trenutku, ko se naloži. Iskanje in videoposnetki delujejo natanko tako kot prej.",
+    "ctaPrimary": "Dodaj v Chrome — brezplačno je →",
+    "ctaGhost": "Ogled izvorne kode na GitHubu",
+    "trust": [
+      { "num": "0", "label": "zbranih podatkov" },
+      { "num": "0", "label": "potrebnih računov" },
+      { "num": "1 klik", "label": "stikalo vklop/izklop" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — domači vir",
+    "tagAfter": "youtube.com — potem",
+    "cardTitle": "Danes",
+    "tasks": [
+      "Dokončaj osnutek predloga",
+      "Preglej pull request",
+      "Pokliči zobozdravnika"
+    ]
+  },
+  "demo": {
+    "kicker": "Poglejte, kako deluje",
+    "h2": "Odprete YouTube, pristanete na svojem seznamu.",
+    "lede": "Vir domače strani YouTuba blokira pri document_start — preden se vir sploh izriše. Brez bliska priporočil, brez neskončnega drsenja, brez skušnjave."
+  },
+  "features": {
+    "kicker": "Zakaj si jo ljudje namestijo",
+    "h2": "Kirurško natančno, ne s kladivom.",
+    "items": [
+      { "icon": "↳", "title": "Preusmerite kamor koli", "desc": "Domačo stran pošljite na kateri koli URL — Todoist, Google Calendar, Notion, prazno stran. Vi odločate, kje se začne osredotočenost." },
+      { "icon": "✓", "title": "Vse ostalo še naprej deluje", "desc": "Blokiran je samo natančno določen vir domače strani. Iskanje, strani za predvajanje, naročnine in zgodovina ostanejo popolnoma nedotaknjeni." },
+      { "icon": "⏻", "title": "Premor z enim klikom", "desc": "Želite vir za trenutek? Preklopite stikalo v pojavnem oknu v orodni vrstici. Števec prikazuje, kolikokrat vas je vrnil k osredotočenosti." },
+      { "icon": "⦸", "title": "Nič sledenja", "desc": "Brez analitike, brez računov, brez strežnikov. Vaše nastavitve živijo v sinhroniziranem pomnilniku Chroma in nikoli ne zapustijo vašega brskalnika." },
+      { "icon": "⚡", "title": "Takojšnje in breztežno", "desc": "Čisti JavaScript, brez ogrodij, brez poizvedovanja v ozadju. Preusmeri, preden se stran izriše, zato ni utripanja." },
+      { "icon": "⤢", "title": "Sinhronizira se med napravami", "desc": "URL za preusmeritev nastavite enkrat. Sledi vam v vsak brskalnik Chrome, v katerega ste prijavljeni." }
+    ]
+  },
+  "how": {
+    "kicker": "Nastavitev traja 20 sekund",
+    "h2": "Trije koraki. Brez labirinta nastavitev.",
+    "steps": [
+      { "title": "Dodaj v Chrome", "desc": "Namestite iz trgovine Chrome Web Store. Ikona se pojavi v vaši orodni vrstici." },
+      { "title": "Izberite cilj", "desc": "Kliknite ikono in vnesite URL, ki bi ga raje videli. Privzeto je to vaš pogled Danes v Todoistu." },
+      { "title": "Odprite YouTube", "desc": "Obiščite youtube.com in namesto vira pristanete na svoji strani. To je vse." }
+    ]
+  },
+  "faq": {
+    "kicker": "Vprašanja",
+    "h2": "Dobro je vedeti.",
+    "items": [
+      { "q": "Kako blokiram vir domače strani YouTuba?", "a": "Namestite razširitev in vir domače strani YouTuba samodejno blokira: v trenutku, ko odprete youtube.com, vas preusmeri na izbrano stran, preden se vir sploh izriše. Nič ni treba nastavljati — iskanje in videoposnetki pa še naprej delujejo." },
+      { "q": "Ali ustavi neskončno drsenje in skrije priporočila YouTuba?", "a": "Da. S popolno odstranitvijo domačega vira — vira neskončnega drsenja, Shorts in personaliziranih priporočil — ne ostane nič, kar bi brezciljno prebirali. YouTube vidite le, ko namerno iščete ali odprete videoposnetek." },
+      { "q": "Ali lahko domačo stran YouTuba preusmerim na svoj seznam opravil ali Todoist?", "a": "Da. Usmerite jo na kateri koli URL — vaš seznam opravil, koledar, nadzorno ploščo ali prazen zavihek. Privzeta preusmeritev je vaš pogled Danes v Todoistu, spremenite pa jo lahko z enim klikom v pojavnem oknu v orodni vrstici." },
+      { "q": "Kako se to razlikuje od Unhooka ali razširitev za skrivanje vira?", "a": "Blokatorji vira skrijejo elemente na domači strani, potem ko se naloži. Ta razširitev domačo stran v celoti preusmeri, tako da se vir sploh ne naloži — pri tem pa preostali del YouTuba (iskanje, videoposnetke, naročnine) pusti popolnoma nedotaknjen." },
+      { "q": "Ali to blokira celoten YouTube?", "a": "Ne. Preusmeri samo vir domače strani na youtube.com. Iskanje, posamezne strani z videoposnetki, naročnine, zgodovina in kanali delujejo natanko tako kot običajno." },
+      { "q": "Ali bo upočasnil YouTube?", "a": "Ne. Gre za nekaj kilobajtov čistega JavaScripta brez procesa v ozadju. Preusmeritev se izvede, preden se stran izriše, tako da niti ne vidite, kako se vir nalaga." },
+      { "q": "Ali deluje v Chromu, Edgu in Bravu?", "a": "Da. Gre za razširitev Manifest V3, izdelano za Chrome, in deluje v vsakem brskalniku Chromium — vključno z Microsoft Edge, Brave, Arc in Opera." },
+      { "q": "Ali zbira ali pošilja moje podatke?", "a": "Nikoli. Ni sledenja, ni analitike in ni računov. Vaš URL za preusmeritev je shranjen le v sinhroniziranem pomnilniku Chroma in nikoli ne zapusti vašega brskalnika. Celotna izvorna koda je na GitHubu." },
+      { "q": "Kaj če želim vir začasno nazaj?", "a": "Odprite pojavno okno in preklopite stikalo vklop/izklop. Preusmerjanje se ustavi, dokler ga znova ne vklopite — brez odstranjevanja." }
+    ]
+  },
+  "final": {
+    "kicker": "Vzemite si zavihek nazaj",
+    "h2": "Nehajte drseti. Začnite delati."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Licenca MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

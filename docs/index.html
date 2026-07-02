@@ -1,470 +1,542 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <!-- Primary SEO -->
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Block the YouTube Homepage Feed — Redirect &amp; Stay Focused</title>
-    <meta
-      name="description"
-      content="Free Chrome extension that blocks the YouTube homepage feed and redirects it to any URL. Stop endless scrolling and recommendations — search and videos keep working."
-    />
-    <meta
-      name="keywords"
-      content="block youtube homepage, remove youtube feed, youtube distraction blocker, stop youtube recommendations, youtube focus extension, hide youtube home feed, redirect youtube homepage"
-    />
-    <link
-      rel="canonical"
-      href="https://rogulia.github.io/block-youtube-home-chrome-extension/"
-    />
-    <meta name="theme-color" content="#0d0d0f" />
-    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <title>Block the YouTube homepage feed — keep search and videos.</title>
+    <meta name="description" content="Free Chrome extension that blocks the YouTube homepage feed and redirects it to any URL. Stop endless scrolling and recommendations — search and videos keep working." />
+    <meta name="keywords" content="block youtube homepage, remove youtube feed, youtube distraction blocker, stop youtube recommendations, youtube focus extension, hide youtube home feed, redirect youtube homepage" />
+    <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
+    <meta name="theme-color" content="#eaf3ec" />
+    <link rel="icon" type="image/png" href="/block-youtube-home-chrome-extension/assets/icon-128.png" />
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Block the YouTube Homepage Feed — Redirect &amp; Stay Focused" />
-    <meta
-      property="og:description"
-      content="Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working."
-    />
+    <meta property="og:description" content="Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
 
-    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Block the YouTube Homepage Feed — Redirect &amp; Focus" />
-    <meta
-      name="twitter:description"
-      content="Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working."
-    />
+    <meta name="twitter:description" content="Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working." />
     <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
 
-    <!-- Structured data: helps Google render a rich app result -->
+    <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
+    <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
+    <link rel="alternate" hreflang="ar" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ar/" />
+    <link rel="alternate" hreflang="bg" href="https://rogulia.github.io/block-youtube-home-chrome-extension/bg/" />
+    <link rel="alternate" hreflang="bn" href="https://rogulia.github.io/block-youtube-home-chrome-extension/bn/" />
+    <link rel="alternate" hreflang="ca" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ca/" />
+    <link rel="alternate" hreflang="cs" href="https://rogulia.github.io/block-youtube-home-chrome-extension/cs/" />
+    <link rel="alternate" hreflang="da" href="https://rogulia.github.io/block-youtube-home-chrome-extension/da/" />
+    <link rel="alternate" hreflang="de" href="https://rogulia.github.io/block-youtube-home-chrome-extension/de/" />
+    <link rel="alternate" hreflang="el" href="https://rogulia.github.io/block-youtube-home-chrome-extension/el/" />
+    <link rel="alternate" hreflang="en-AU" href="https://rogulia.github.io/block-youtube-home-chrome-extension/en-au/" />
+    <link rel="alternate" hreflang="en-GB" href="https://rogulia.github.io/block-youtube-home-chrome-extension/en-gb/" />
+    <link rel="alternate" hreflang="en-US" href="https://rogulia.github.io/block-youtube-home-chrome-extension/en-us/" />
+    <link rel="alternate" hreflang="es" href="https://rogulia.github.io/block-youtube-home-chrome-extension/es/" />
+    <link rel="alternate" hreflang="es-419" href="https://rogulia.github.io/block-youtube-home-chrome-extension/es-419/" />
+    <link rel="alternate" hreflang="et" href="https://rogulia.github.io/block-youtube-home-chrome-extension/et/" />
+    <link rel="alternate" hreflang="fa" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fa/" />
+    <link rel="alternate" hreflang="fi" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fi/" />
+    <link rel="alternate" hreflang="fil" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fil/" />
+    <link rel="alternate" hreflang="fr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fr/" />
+    <link rel="alternate" hreflang="gu" href="https://rogulia.github.io/block-youtube-home-chrome-extension/gu/" />
+    <link rel="alternate" hreflang="he" href="https://rogulia.github.io/block-youtube-home-chrome-extension/he/" />
+    <link rel="alternate" hreflang="hi" href="https://rogulia.github.io/block-youtube-home-chrome-extension/hi/" />
+    <link rel="alternate" hreflang="hr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/hr/" />
+    <link rel="alternate" hreflang="hu" href="https://rogulia.github.io/block-youtube-home-chrome-extension/hu/" />
+    <link rel="alternate" hreflang="id" href="https://rogulia.github.io/block-youtube-home-chrome-extension/id/" />
+    <link rel="alternate" hreflang="it" href="https://rogulia.github.io/block-youtube-home-chrome-extension/it/" />
+    <link rel="alternate" hreflang="ja" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ja/" />
+    <link rel="alternate" hreflang="kn" href="https://rogulia.github.io/block-youtube-home-chrome-extension/kn/" />
+    <link rel="alternate" hreflang="ko" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ko/" />
+    <link rel="alternate" hreflang="lt" href="https://rogulia.github.io/block-youtube-home-chrome-extension/lt/" />
+    <link rel="alternate" hreflang="lv" href="https://rogulia.github.io/block-youtube-home-chrome-extension/lv/" />
+    <link rel="alternate" hreflang="ml" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ml/" />
+    <link rel="alternate" hreflang="mr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/mr/" />
+    <link rel="alternate" hreflang="ms" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ms/" />
+    <link rel="alternate" hreflang="nl" href="https://rogulia.github.io/block-youtube-home-chrome-extension/nl/" />
+    <link rel="alternate" hreflang="no" href="https://rogulia.github.io/block-youtube-home-chrome-extension/no/" />
+    <link rel="alternate" hreflang="pl" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pl/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pt-br/" />
+    <link rel="alternate" hreflang="pt-PT" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pt-pt/" />
+    <link rel="alternate" hreflang="ro" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ro/" />
+    <link rel="alternate" hreflang="ru" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ru/" />
+    <link rel="alternate" hreflang="sk" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sk/" />
+    <link rel="alternate" hreflang="sl" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sl/" />
+    <link rel="alternate" hreflang="sr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sr/" />
+    <link rel="alternate" hreflang="sv" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sv/" />
+    <link rel="alternate" hreflang="sw" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sw/" />
+    <link rel="alternate" hreflang="ta" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ta/" />
+    <link rel="alternate" hreflang="te" href="https://rogulia.github.io/block-youtube-home-chrome-extension/te/" />
+    <link rel="alternate" hreflang="th" href="https://rogulia.github.io/block-youtube-home-chrome-extension/th/" />
+    <link rel="alternate" hreflang="tr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/tr/" />
+    <link rel="alternate" hreflang="uk" href="https://rogulia.github.io/block-youtube-home-chrome-extension/uk/" />
+    <link rel="alternate" hreflang="vi" href="https://rogulia.github.io/block-youtube-home-chrome-extension/vi/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://rogulia.github.io/block-youtube-home-chrome-extension/zh-cn/" />
+    <link rel="alternate" hreflang="zh-TW" href="https://rogulia.github.io/block-youtube-home-chrome-extension/zh-tw/" />
+    <link rel="alternate" hreflang="x-default" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
+
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "YouTube Home Blocker — Redirect & Focus",
-        "operatingSystem": "Chrome",
-        "applicationCategory": "BrowserApplication",
-        "description": "A Chrome extension that blocks the YouTube homepage feed and redirects it to any URL you choose, so you skip endless recommendations while search and video pages keep working.",
-        "url": "https://rogulia.github.io/block-youtube-home-chrome-extension/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "author": { "@type": "Person", "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" }
-      }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "YouTube Home Blocker — Redirect & Focus",
+  "operatingSystem": "Chrome",
+  "applicationCategory": "BrowserApplication",
+  "description": "A Chrome extension that blocks the YouTube homepage feed and redirects it to any URL you choose, so you skip endless recommendations while search and video pages keep working.",
+  "url": "https://rogulia.github.io/block-youtube-home-chrome-extension/",
+  "downloadUrl": "https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Iurii Rogulia",
+    "url": "https://iurii.rogulia.fi"
+  }
+}
     </script>
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How do I block the YouTube homepage feed?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Install the extension and it blocks the YouTube homepage feed automatically. The moment you open youtube.com, it redirects you to a page you choose, before the feed ever renders. Search and videos keep working." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it stop endless scrolling and hide YouTube recommendations?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. By removing the home feed entirely — the source of infinite scroll, Shorts and personalised recommendations — there is nothing left to doom-scroll. You only see YouTube when you deliberately search or open a video." }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I redirect the YouTube homepage to my task list or Todoist?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Point it at any URL — your task list, calendar, dashboard or a blank tab. The default redirect is your Todoist Today view, changeable in one click from the toolbar popup." }
-          },
-          {
-            "@type": "Question",
-            "name": "How is this different from Unhook or feed-hiding extensions?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Feed blockers hide elements on the homepage after it loads. This one redirects the homepage away entirely, so the feed never loads at all — yet leaves the rest of YouTube (search, videos, subscriptions) completely untouched." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does this block all of YouTube?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. It only redirects the homepage feed at youtube.com. Search, video pages, subscriptions, history and channels all keep working normally." }
-          },
-          {
-            "@type": "Question",
-            "name": "Will it slow YouTube down?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. It is a few kilobytes of plain JavaScript with no background process. The redirect runs before the page renders, so you never even see the feed load." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it work on Chrome, Edge and Brave?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is a Manifest V3 extension built for Chrome, and it runs on any Chromium browser — including Microsoft Edge, Brave, Arc and Opera." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it collect my data?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No tracking, no accounts, no analytics. Your redirect URL is stored only in Chrome sync storage and never leaves your browser." }
-          },
-          {
-            "@type": "Question",
-            "name": "What if I want the feed back temporarily?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Open the popup and flip the on/off switch. Redirecting pauses until you turn it back on — no uninstalling required." }
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I block the YouTube homepage feed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Install the extension and it blocks the YouTube homepage feed automatically: the moment you open youtube.com, it redirects you to a page you choose, before the feed ever renders. There's nothing to configure — and search and videos keep working."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it stop endless scrolling and hide YouTube recommendations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. By removing the home feed entirely — the source of infinite scroll, Shorts and personalised recommendations — there's nothing left to doom-scroll. You only see YouTube when you deliberately search or open a video."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I redirect the YouTube homepage to my task list or Todoist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Point it at any URL — your task list, calendar, dashboard or a blank tab. The default redirect is your Todoist Today view, and you can change it in one click from the toolbar popup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from Unhook or feed-hiding extensions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Feed blockers hide elements on the homepage after it loads. This one redirects the homepage away entirely, so the feed never loads at all — yet leaves the rest of YouTube (search, videos, subscriptions) completely untouched."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this block all of YouTube?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It only redirects the homepage feed at youtube.com. Search, individual video pages, subscriptions, history and channels all keep working exactly as normal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it slow YouTube down?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It's a few kilobytes of plain JavaScript with no background process. The redirect runs before the page renders, so you never even see the feed load."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on Chrome, Edge and Brave?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It's a Manifest V3 extension built for Chrome, and it runs on any Chromium browser — including Microsoft Edge, Brave, Arc and Opera."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it collect or send my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never. There's no tracking, no analytics and no accounts. Your redirect URL is stored only in Chrome's sync storage and never leaves your browser. The full source is on GitHub."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I want the feed back temporarily?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the popup and flip the on/off switch. Redirecting pauses until you turn it back on — no uninstalling required."
+      }
+    }
+  ]
+}
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
     <style>
-      :root {
-        --bg: #0d0d0f;
-        --bg-2: #141417;
-        --ink: #f5f2ec;
-        --muted: #9a978f;
-        --line: #26262b;
-        --red: #ff0033;
-        --red-soft: #ff3355;
-        --card: #161619;
-        --maxw: 1160px;
-      }
+    :root {
+      --bg: #eaf3ec;
+      --paper: #ffffff;
+      --ink: #213029;
+      --muted: #617468;
+      --line: #dbeadf;
+      --green: #54a468;
+      --green-deep: #3a8250;
+      --green-soft: #e2f1e6;
+      --mint: #d3ebd9;
+      --sun: #f0bd58;
+      --disp: "Bricolage Grotesque", system-ui, sans-serif;
+      --sans: "Hanken Grotesk", system-ui, sans-serif;
+      --wrap: 1140px;
+      --r: 22px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+    a { color: inherit; text-decoration: none; }
+    ::selection { background: var(--mint); }
+    h1, h2, h3 { font-family: var(--disp); letter-spacing: -0.02em; line-height: 1.05; }
+    code {
+      font-family: var(--disp);
+      font-weight: 600;
+      color: var(--green-deep);
+      background: var(--green-soft);
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
 
-      * { box-sizing: border-box; margin: 0; padding: 0; }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(700px 500px at 90% -5%, #d6ecdb 0, transparent 60%),
+        radial-gradient(600px 480px at 5% 90%, #e0f0e4 0, transparent 60%);
+    }
 
-      html { scroll-behavior: smooth; }
+    /* ---- nav ---- */
+    nav { position: sticky; top: 16px; z-index: 50; margin-top: 16px; }
+    nav .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 9px 9px 22px;
+      box-shadow: 0 10px 30px -18px rgba(33, 48, 41, 0.4);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--disp);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .brand img { width: 26px; height: 26px; display: block; }
+    .nav-r { display: flex; align-items: center; gap: 12px; }
+    .lang-switch { position: relative; font-size: 13.5px; font-weight: 600; }
+    .lang-switch select {
+      appearance: none;
+      -webkit-appearance: none;
+      font: inherit;
+      color: var(--muted);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 30px 9px 15px;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .lang-switch select:hover { border-color: var(--green); }
+    .lang-switch::after {
+      content: "▾";
+      position: absolute;
+      right: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    [dir="rtl"] .lang-switch select { padding: 9px 15px 9px 30px; }
+    [dir="rtl"] .lang-switch::after { right: auto; left: 13px; }
 
-      body {
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Hanken Grotesk", system-ui, sans-serif;
-        line-height: 1.6;
-        -webkit-font-smoothing: antialiased;
-        overflow-x: hidden;
-      }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--green);
+      color: #fff;
+      transition: 0.22s;
+      box-shadow: 0 10px 24px -12px rgba(58, 130, 80, 0.8);
+    }
+    .btn:hover { background: var(--green-deep); transform: translateY(-2px); }
+    .btn.big { padding: 16px 30px; font-size: 16px; }
+    .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: none; font-weight: 600; }
+    .btn.ghost:hover { border-color: var(--green); color: var(--green-deep); transform: translateY(-2px); }
 
-      /* grain + glow atmosphere */
-      body::before {
-        content: "";
-        position: fixed;
-        inset: 0;
-        z-index: 0;
-        pointer-events: none;
-        background:
-          radial-gradient(60% 50% at 78% -5%, rgba(255, 0, 51, 0.16), transparent 60%),
-          radial-gradient(50% 40% at 8% 8%, rgba(255, 0, 51, 0.07), transparent 60%);
-      }
-      body::after {
-        content: "";
-        position: fixed;
-        inset: 0;
-        z-index: 0;
-        pointer-events: none;
-        opacity: 0.035;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      }
+    /* ---- hero ---- */
+    .hero { padding: 70px 0 40px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 50px; align-items: center; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+    .pill .d { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px var(--green-soft); }
+    .hero h1 { font-size: clamp(38px, 5.6vw, 62px); font-weight: 700; margin: 22px 0 0; max-width: 15ch; }
+    .hero h1 span { color: var(--green-deep); }
+    .hero .lede { font-size: 18.5px; color: var(--muted); max-width: 48ch; margin: 22px 0 0; }
+    .hero-cta { display: flex; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+    .trust { display: flex; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
+    .trust .chip { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; flex: 1; min-width: 120px; }
+    .trust .num { font-family: var(--disp); font-size: 26px; font-weight: 700; line-height: 1; }
+    .trust .lab { font-size: 12.5px; color: var(--muted); margin-top: 5px; }
 
-      .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; position: relative; z-index: 1; }
+    /* ---- hero visual: floating cards ---- */
+    .stage { position: relative; height: 440px; }
+    .card {
+      position: absolute;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: 0 30px 60px -30px rgba(33, 48, 41, 0.5);
+    }
+    .card.feed { inset: 20px 90px 60px 0; padding: 16px; transform: rotate(-4deg); }
+    .card.feed .cap { font-size: 11.5px; color: var(--muted); margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
+    .card.feed .cap b { width: 8px; height: 8px; border-radius: 50%; background: #e2e8e4; box-shadow: 14px 0 0 #e2e8e4, 28px 0 0 #e2e8e4; }
+    .thumb { display: grid; grid-template-columns: 56px 1fr; gap: 10px; margin-bottom: 12px; filter: grayscale(1); opacity: 0.6; }
+    .thumb .t { height: 38px; border-radius: 8px; background: #e8eeea; }
+    .thumb .l { display: flex; flex-direction: column; gap: 7px; justify-content: center; }
+    .thumb .l i { height: 9px; border-radius: 5px; background: #eef3ef; display: block; }
+    .card.today { right: 0; top: 70px; width: 290px; padding: 22px; transform: rotate(5deg); z-index: 3; animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: rotate(5deg) translateY(0); } 50% { transform: rotate(5deg) translateY(-12px); } }
+    .card.today .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--green-soft);
+      color: var(--green-deep);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .card.today h4 { font-family: var(--disp); font-size: 20px; font-weight: 700; margin-bottom: 14px; }
+    .task { display: flex; align-items: center; gap: 12px; padding: 10px 0; font-size: 14.5px; border-bottom: 1px solid var(--line); }
+    .task:last-child { border-bottom: 0; }
+    .check { width: 22px; height: 22px; border-radius: 8px; background: var(--green); display: grid; place-items: center; flex: none; }
+    .check::after { content: ""; width: 9px; height: 5px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg); margin-top: -2px; }
+    .sun {
+      position: absolute;
+      top: -6px;
+      right: 14px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 35%, #f7d789, var(--sun));
+      box-shadow: 0 0 40px 6px rgba(240, 189, 88, 0.4);
+      z-index: 4;
+    }
+    .arrow { position: absolute; left: 150px; top: 150px; z-index: 2; color: var(--green); opacity: 0.55; }
+    [dir="rtl"] .arrow { transform: scaleX(-1); }
 
-      a { color: inherit; text-decoration: none; }
+    /* ---- reveal ---- */
+    .reveal { opacity: 0; transform: translateY(24px); transition: 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .reveal.in { opacity: 1; transform: none; }
 
-      /* ---- nav ---- */
-      nav {
-        position: relative;
-        z-index: 3;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        max-width: var(--maxw);
-        margin: 0 auto;
-        padding: 22px 28px;
-      }
-      .brand { display: flex; align-items: center; gap: 11px; font-weight: 600; letter-spacing: -0.01em; }
-      .brand img { width: 30px; height: 30px; border-radius: 7px; }
-      .brand span { font-size: 15px; }
-      .nav-cta {
-        font-size: 14px;
-        font-weight: 600;
-        padding: 9px 16px;
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        transition: border-color 0.2s, background 0.2s;
-      }
-      .nav-cta:hover { border-color: var(--red); background: rgba(255, 0, 51, 0.08); }
+    /* ---- sections ---- */
+    section { padding: 66px 0; position: relative; }
+    .head { text-align: center; max-width: 620px; margin: 0 auto; }
+    .kicker { font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green-deep); font-weight: 700; }
+    .h2 { font-size: clamp(30px, 4.2vw, 44px); font-weight: 700; margin: 12px 0 0; }
+    .sec-lede { font-size: 17px; color: var(--muted); margin: 14px auto 0; max-width: 56ch; }
 
-      /* ---- hero ---- */
-      header.wrap { padding-top: 56px; padding-bottom: 40px; }
-      .eyebrow {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 12.5px;
-        letter-spacing: 0.18em;
-        text-transform: uppercase;
-        color: var(--red-soft);
-        margin-bottom: 26px;
-      }
-      h1 {
-        font-family: "Fraunces", serif;
-        font-weight: 900;
-        font-size: clamp(2.9rem, 8.5vw, 6.4rem);
-        line-height: 0.98;
-        letter-spacing: -0.025em;
-        max-width: 14ch;
-      }
-      h1 em { font-style: italic; font-weight: 500; color: var(--red); }
-      .lede {
-        margin-top: 28px;
-        font-size: clamp(1.05rem, 2.2vw, 1.3rem);
-        color: var(--muted);
-        max-width: 52ch;
-      }
-      .cta-row { margin-top: 38px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
-      .btn-primary {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        background: var(--red);
-        color: #fff;
-        font-weight: 700;
-        font-size: 16px;
-        padding: 15px 26px;
-        border-radius: 12px;
-        transition: transform 0.18s ease, box-shadow 0.18s ease;
-        box-shadow: 0 8px 30px rgba(255, 0, 51, 0.32);
-      }
-      .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(255, 0, 51, 0.42); }
-      .btn-ghost { font-weight: 600; font-size: 15px; color: var(--muted); padding: 14px 8px; transition: color 0.2s; }
-      .btn-ghost:hover { color: var(--ink); }
-      .trust {
-        margin-top: 22px;
-        font-size: 13.5px;
-        color: var(--muted);
-        display: flex;
-        gap: 18px;
-        flex-wrap: wrap;
-      }
-      .trust b { color: var(--ink); font-weight: 600; }
+    /* ---- demo: bare browser-window video; rounding + halo added at embed time ---- */
+    .demo-wrap { max-width: 900px; margin: 40px auto 0; position: relative; }
+    .demo-wrap::before {
+      content: "";
+      position: absolute;
+      inset: -34px -22px;
+      z-index: -1;
+      border-radius: 44px;
+      background: radial-gradient(58% 56% at 50% 46%, rgba(84, 164, 104, 0.22), transparent 72%);
+      filter: blur(10px);
+    }
+    .demo-frame { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 44px 84px -44px rgba(33, 48, 41, 0.5); }
+    .demo-frame video { width: 100%; height: auto; display: block; }
 
-      /* ---- before / after visual ---- */
-      .ba {
-        margin-top: 70px;
-        display: grid;
-        grid-template-columns: 1fr auto 1fr;
-        gap: 20px;
-        align-items: stretch;
-      }
-      .panel {
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        background: var(--bg-2);
-        padding: 18px;
-        min-height: 230px;
-      }
-      .panel .tag {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 11px;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-        color: var(--muted);
-        margin-bottom: 14px;
-        display: block;
-      }
-      .feed-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 11px; }
-      .vid { display: flex; flex-direction: column; gap: 8px; }
-      .vid .thumb {
-        aspect-ratio: 16 / 9;
-        border-radius: 8px;
-        background: linear-gradient(135deg, #313139, #1b1b20);
-        position: relative;
-        overflow: hidden;
-      }
-      .vid:nth-child(1) .thumb { background: linear-gradient(135deg, #3a2530, #201b20); }
-      .vid:nth-child(3) .thumb { background: linear-gradient(135deg, #26303a, #1a1d20); }
-      .vid:nth-child(4) .thumb { background: linear-gradient(135deg, #2c3329, #1b1d1a); }
-      .vid:nth-child(6) .thumb { background: linear-gradient(135deg, #332b3a, #1d1b20); }
-      .vid .thumb::before {
-        /* play glyph */
-        content: "";
-        position: absolute;
-        inset: 0;
-        margin: auto;
-        width: 0;
-        height: 0;
-        border-style: solid;
-        border-width: 6px 0 6px 10px;
-        border-color: transparent transparent transparent rgba(255, 255, 255, 0.5);
-      }
-      .vid .thumb::after {
-        /* duration chip */
-        content: "";
-        position: absolute;
-        right: 6px;
-        bottom: 6px;
-        width: 22px;
-        height: 8px;
-        border-radius: 2px;
-        background: rgba(0, 0, 0, 0.6);
-      }
-      .vid .meta { display: flex; gap: 8px; }
-      .vid .av { width: 20px; height: 20px; border-radius: 50%; background: #3a3a44; flex: none; }
-      .vid .lines { display: flex; flex-direction: column; gap: 5px; flex: 1; padding-top: 2px; }
-      .vid .lines b { display: block; height: 6px; width: 92%; border-radius: 3px; background: #41414c; }
-      .vid .lines i { display: block; height: 6px; width: 55%; border-radius: 3px; background: #2c2c34; }
-      .arrow {
-        font-family: "JetBrains Mono", monospace;
-        color: var(--red);
-        font-size: 24px;
-        text-align: center;
-        align-self: center;
-      }
-      .calm {
-        border-color: rgba(255, 0, 51, 0.4);
-        background:
-          radial-gradient(120% 100% at 50% 0%, rgba(255, 0, 51, 0.08), transparent 70%),
-          var(--bg-2);
-        display: flex;
-        flex-direction: column;
-      }
-      .calm .card {
-        margin: auto 0;
-        background: var(--card);
-        border: 1px solid var(--line);
-        border-radius: 10px;
-        padding: 18px;
-      }
-      .calm .card h4 { font-family: "Fraunces", serif; font-weight: 600; font-size: 18px; margin-bottom: 10px; }
-      .calm .card .task { display: flex; align-items: center; gap: 10px; padding: 7px 0; color: var(--muted); font-size: 14px; }
-      .calm .card .task::before {
-        content: "";
-        width: 15px; height: 15px;
-        border: 1.5px solid var(--red);
-        border-radius: 50%;
-        flex: none;
-      }
+    /* ---- features ---- */
+    .feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+    .fc { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; transition: 0.3s; }
+    .fc:hover { transform: translateY(-4px); box-shadow: 0 24px 44px -28px rgba(33, 48, 41, 0.45); border-color: var(--mint); }
+    .fc .ic {
+      width: 50px;
+      height: 50px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, var(--green-soft), var(--mint));
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      color: var(--green-deep);
+      margin-bottom: 16px;
+    }
+    .fc h3 { font-size: 19px; font-weight: 700; }
+    .fc p { font-size: 14.5px; color: var(--muted); margin-top: 8px; }
 
-      /* ---- section scaffold ---- */
-      section { position: relative; z-index: 1; }
-      section.wrap { padding-top: 112px; padding-bottom: 72px; }
-      .kicker {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 12px;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        color: var(--red-soft);
-        margin-bottom: 16px;
-      }
-      h2 {
-        font-family: "Fraunces", serif;
-        font-weight: 600;
-        font-size: clamp(2rem, 4.6vw, 3.1rem);
-        line-height: 1.05;
-        letter-spacing: -0.02em;
-        max-width: 18ch;
-      }
-      .section-lede { color: var(--muted); max-width: 56ch; margin-top: 18px; font-size: 1.08rem; }
+    /* ---- how ---- */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+    .st { background: linear-gradient(160deg, #fff, var(--green-soft)); border: 1px solid var(--line); border-radius: var(--r); padding: 28px; }
+    .st .n {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--green);
+      color: #fff;
+      font-family: var(--disp);
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+    .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    .st p { font-size: 15px; color: var(--muted); }
 
-      /* ---- demo ---- */
-      .demo-frame {
-        margin-top: 44px;
-        border: 1px solid var(--line);
-        border-radius: 18px;
-        overflow: hidden;
-        background: #000;
-        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
-      }
-      .demo-frame video { width: 100%; display: block; }
+    /* ---- faq ---- */
+    .faq { max-width: 760px; margin: 36px auto 0; }
+    .q { background: #fff; border: 1px solid var(--line); border-radius: 16px; margin-bottom: 12px; padding: 4px 22px; transition: 0.25s; }
+    .q[open] { border-color: var(--mint); box-shadow: 0 16px 34px -26px rgba(33, 48, 41, 0.45); }
+    .q summary {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      font-family: var(--disp);
+      font-weight: 600;
+      font-size: 18px;
+      padding: 16px 0;
+      cursor: pointer;
+    }
+    .q summary::-webkit-details-marker { display: none; }
+    .q .pl { color: var(--green); flex: none; transition: 0.3s; font-family: var(--sans); }
+    .q[open] .pl { transform: rotate(45deg); }
+    .q p { font-size: 15.5px; color: var(--muted); padding: 0 0 18px; max-width: 66ch; }
 
-      /* ---- features ---- */
-      .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
-      .feat {
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        padding: 26px;
-        background: linear-gradient(180deg, var(--bg-2), var(--bg));
-        transition: border-color 0.25s, transform 0.25s;
-      }
-      .feat:hover { border-color: rgba(255, 0, 51, 0.5); transform: translateY(-4px); }
-      .feat .ic { font-family: "Fraunces", serif; font-weight: 900; color: var(--red); font-size: 30px; line-height: 1; margin-bottom: 16px; }
-      .feat h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.01em; }
-      .feat p { color: var(--muted); font-size: 15px; }
+    /* ---- final ---- */
+    .final {
+      background: linear-gradient(150deg, var(--green), var(--green-deep));
+      border-radius: 30px;
+      text-align: center;
+      padding: 66px 30px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .final::before { content: ""; position: absolute; top: -40px; right: -20px; width: 180px; height: 180px; border-radius: 50%; background: rgba(255, 255, 255, 0.12); }
+    .final::after { content: ""; position: absolute; bottom: -60px; left: -30px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255, 255, 255, 0.08); }
+    .final .in-c { position: relative; }
+    .final .kicker { color: #c9ecd2; }
+    .final h2 { color: #fff; margin: 12px 0 24px; font-size: clamp(30px, 4.4vw, 48px); }
+    .final .btn { background: #fff; color: var(--green-deep); }
+    .final .btn:hover { background: #f2fbf4; }
 
-      /* ---- steps ---- */
-      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; counter-reset: s; }
-      .step { border-top: 2px solid var(--red); padding-top: 18px; }
-      .step::before {
-        counter-increment: s;
-        content: "0" counter(s);
-        font-family: "JetBrains Mono", monospace;
-        color: var(--red);
-        font-size: 13px;
-        letter-spacing: 0.1em;
-      }
-      .step h3 { font-family: "Fraunces", serif; font-weight: 600; font-size: 20px; margin: 10px 0 8px; }
-      .step p { color: var(--muted); font-size: 15px; }
+    /* ---- footer ---- */
+    footer { padding: 40px 0; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 14px; color: var(--muted); }
+    footer a { color: var(--green-deep); font-weight: 600; }
 
-      /* ---- faq ---- */
-      .faq { margin-top: 40px; max-width: 760px; }
-      details {
-        border-bottom: 1px solid var(--line);
-        padding: 22px 0;
-      }
-      summary {
-        cursor: pointer;
-        list-style: none;
-        font-family: "Fraunces", serif;
-        font-size: 1.25rem;
-        font-weight: 500;
-        display: flex;
-        justify-content: space-between;
-        gap: 18px;
-        align-items: center;
-      }
-      summary::-webkit-details-marker { display: none; }
-      summary::after { content: "+"; color: var(--red); font-family: "JetBrains Mono", monospace; font-size: 22px; transition: transform 0.2s; }
-      details[open] summary::after { transform: rotate(45deg); }
-      details p { color: var(--muted); margin-top: 14px; font-size: 1rem; max-width: 64ch; }
+    @media (max-width: 900px) {
+      .hero-grid, .feat, .steps { grid-template-columns: 1fr; }
+      .stage { height: 400px; margin-top: 20px; }
+      .card.today { right: auto; left: 40%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+</style>
 
-      /* ---- final cta ---- */
-      .final {
-        text-align: center;
-        border: 1px solid rgba(255, 0, 51, 0.35);
-        border-radius: 24px;
-        padding: 70px 28px;
-        background:
-          radial-gradient(80% 120% at 50% 0%, rgba(255, 0, 51, 0.14), transparent 70%),
-          var(--bg-2);
-      }
-      .final h2 { margin: 0 auto; }
-      .final .cta-row { justify-content: center; }
+    <script>
+      // Auto-detect browser language on first visit and redirect to the matching
+      // locale. English stays at the root. A stored choice always wins.
+      (function () {
+        try {
+          var base = "/block-youtube-home-chrome-extension/";
+          var slugs = {"am": 1, "ar": 1, "bg": 1, "bn": 1, "ca": 1, "cs": 1, "da": 1, "de": 1, "el": 1, "en-au": 1, "en-gb": 1, "en-us": 1, "es": 1, "es-419": 1, "et": 1, "fa": 1, "fi": 1, "fil": 1, "fr": 1, "gu": 1, "he": 1, "hi": 1, "hr": 1, "hu": 1, "id": 1, "it": 1, "ja": 1, "kn": 1, "ko": 1, "lt": 1, "lv": 1, "ml": 1, "mr": 1, "ms": 1, "nl": 1, "no": 1, "pl": 1, "pt-br": 1, "pt-pt": 1, "ro": 1, "ru": 1, "sk": 1, "sl": 1, "sr": 1, "sv": 1, "sw": 1, "ta": 1, "te": 1, "th": 1, "tr": 1, "uk": 1, "vi": 1, "zh-cn": 1, "zh-tw": 1};
+          var baseDefault = { pt: "pt-pt", zh: "zh-cn" };
+          var stored = localStorage.getItem("yhb_lang");
+          if (stored !== null) {
+            if (stored && stored !== "en" && slugs[stored]) location.replace(base + stored + "/");
+            return;
+          }
+          var langs = navigator.languages || [navigator.language || "en"];
+          var pick = null;
+          for (var i = 0; i < langs.length && !pick; i++) {
+            var l = (langs[i] || "").toLowerCase();
+            if (l === "en" || l.indexOf("en-") === 0) { pick = "en"; break; }
+            if (slugs[l]) { pick = l; break; }
+            var b = l.split("-")[0];
+            if (b === "en") { pick = "en"; break; }
+            if (slugs[b]) { pick = b; break; }
+            if (baseDefault[b]) { pick = baseDefault[b]; break; }
+          }
+          if (pick && pick !== "en") location.replace(base + pick + "/");
+        } catch (e) {}
+      })();
+    </script>
 
-      /* ---- footer ---- */
-      footer {
-        border-top: 1px solid var(--line);
-        padding: 40px 0 60px;
-        margin-top: 40px;
-        position: relative;
-        z-index: 1;
-      }
-      .foot-in { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; color: var(--muted); font-size: 14px; }
-      .foot-in a:hover { color: var(--red); }
-
-      /* ---- reveal animation ---- */
-      .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-      .reveal.in { opacity: 1; transform: none; }
-      [data-stagger] { opacity: 0; transform: translateY(20px); animation: rise 0.8s forwards; }
-      @keyframes rise { to { opacity: 1; transform: none; } }
-
-      @media (max-width: 860px) {
-        .ba { grid-template-columns: 1fr; }
-        .arrow { transform: rotate(90deg); }
-        .features, .steps { grid-template-columns: 1fr; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; transition: none !important; }
-        .reveal { opacity: 1; transform: none; }
-      }
-    </style>
-
-    <!-- Umami analytics (privacy-friendly, cookieless) -->
     <script
       defer
       src="https://u.rogulia.fi/script.js"
@@ -474,213 +546,152 @@
 
   <body>
     <nav>
-      <div class="brand">
-        <img src="assets/icon-128.png" alt="YouTube Home Blocker icon" />
-        <span>Home Blocker</span>
-      </div>
-      <a
-        class="nav-cta"
-        href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp"
-        data-umami-event="add-to-chrome"
-        data-umami-event-placement="nav"
-        >Add to Chrome</a
-      >
-    </nav>
-
-    <header class="wrap">
-      <p class="eyebrow" data-stagger style="animation-delay: 0.05s">Free · Manifest V3 · No tracking</p>
-      <h1 data-stagger style="animation-delay: 0.12s">
-        Block the YouTube homepage feed — <em>keep</em> search and videos.
-      </h1>
-      <p class="lede" data-stagger style="animation-delay: 0.22s">
-        The homepage feed is the single biggest time-sink on YouTube. This extension
-        redirects <b>youtube.com</b> to any page you choose — your tasks, your calendar,
-        a blank tab — the instant it loads. Search and videos work exactly as before.
-      </p>
-      <div class="cta-row" data-stagger style="animation-delay: 0.32s">
-        <a
-          class="btn-primary"
-          href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp"
-          data-umami-event="add-to-chrome"
-          data-umami-event-placement="hero"
-        >
-          Add to Chrome — it's free →
-        </a>
-        <a
-          class="btn-ghost"
-          href="https://github.com/rogulia/block-youtube-home-chrome-extension"
-          data-umami-event="view-source-github"
-          >View source on GitHub</a
-        >
-      </div>
-      <div class="trust" data-stagger style="animation-delay: 0.42s">
-        <span><b>0</b> data collected</span>
-        <span><b>0</b> accounts needed</span>
-        <span><b>1-click</b> on/off toggle</span>
-      </div>
-
-      <div class="ba reveal">
-        <div class="panel">
-          <span class="tag">youtube.com — home feed</span>
-          <div class="feed-grid" aria-hidden="true">
-            <article class="vid"><span class="thumb"></span><span class="meta"><span class="av"></span><span class="lines"><b></b><i></i></span></span></article>
-            <article class="vid"><span class="thumb"></span><span class="meta"><span class="av"></span><span class="lines"><b></b><i></i></span></span></article>
-            <article class="vid"><span class="thumb"></span><span class="meta"><span class="av"></span><span class="lines"><b></b><i></i></span></span></article>
-            <article class="vid"><span class="thumb"></span><span class="meta"><span class="av"></span><span class="lines"><b></b><i></i></span></span></article>
-            <article class="vid"><span class="thumb"></span><span class="meta"><span class="av"></span><span class="lines"><b></b><i></i></span></span></article>
-            <article class="vid"><span class="thumb"></span><span class="meta"><span class="av"></span><span class="lines"><b></b><i></i></span></span></article>
+      <div class="wrap">
+        <div class="bar">
+          <a class="brand" href="https://rogulia.github.io/block-youtube-home-chrome-extension/">
+            <img src="/block-youtube-home-chrome-extension/assets/icon-128.png" alt="YouTube Home Blocker icon" />YouTube Home Blocker
+          </a>
+          <div class="nav-r">
+            <label class="lang-switch">
+              <span class="sr-only">Language</span>
+              <select id="langSwitch" aria-label="Language"><option value="/block-youtube-home-chrome-extension/" selected>English</option><option value="/block-youtube-home-chrome-extension/am/">አማርኛ</option><option value="/block-youtube-home-chrome-extension/ar/">العربية</option><option value="/block-youtube-home-chrome-extension/bg/">Български</option><option value="/block-youtube-home-chrome-extension/bn/">বাংলা</option><option value="/block-youtube-home-chrome-extension/ca/">Català</option><option value="/block-youtube-home-chrome-extension/cs/">Čeština</option><option value="/block-youtube-home-chrome-extension/da/">Dansk</option><option value="/block-youtube-home-chrome-extension/de/">Deutsch</option><option value="/block-youtube-home-chrome-extension/el/">Ελληνικά</option><option value="/block-youtube-home-chrome-extension/en-au/">English (AU)</option><option value="/block-youtube-home-chrome-extension/en-gb/">English (UK)</option><option value="/block-youtube-home-chrome-extension/en-us/">English (US)</option><option value="/block-youtube-home-chrome-extension/es/">Español</option><option value="/block-youtube-home-chrome-extension/es-419/">Español (LatAm)</option><option value="/block-youtube-home-chrome-extension/et/">Eesti</option><option value="/block-youtube-home-chrome-extension/fa/">فارسی</option><option value="/block-youtube-home-chrome-extension/fi/">Suomi</option><option value="/block-youtube-home-chrome-extension/fil/">Filipino</option><option value="/block-youtube-home-chrome-extension/fr/">Français</option><option value="/block-youtube-home-chrome-extension/gu/">ગુજરાતી</option><option value="/block-youtube-home-chrome-extension/he/">עברית</option><option value="/block-youtube-home-chrome-extension/hi/">हिन्दी</option><option value="/block-youtube-home-chrome-extension/hr/">Hrvatski</option><option value="/block-youtube-home-chrome-extension/hu/">Magyar</option><option value="/block-youtube-home-chrome-extension/id/">Bahasa Indonesia</option><option value="/block-youtube-home-chrome-extension/it/">Italiano</option><option value="/block-youtube-home-chrome-extension/ja/">日本語</option><option value="/block-youtube-home-chrome-extension/kn/">ಕನ್ನಡ</option><option value="/block-youtube-home-chrome-extension/ko/">한국어</option><option value="/block-youtube-home-chrome-extension/lt/">Lietuvių</option><option value="/block-youtube-home-chrome-extension/lv/">Latviešu</option><option value="/block-youtube-home-chrome-extension/ml/">മലയാളം</option><option value="/block-youtube-home-chrome-extension/mr/">मराठी</option><option value="/block-youtube-home-chrome-extension/ms/">Bahasa Melayu</option><option value="/block-youtube-home-chrome-extension/nl/">Nederlands</option><option value="/block-youtube-home-chrome-extension/no/">Norsk</option><option value="/block-youtube-home-chrome-extension/pl/">Polski</option><option value="/block-youtube-home-chrome-extension/pt-br/">Português (BR)</option><option value="/block-youtube-home-chrome-extension/pt-pt/">Português (PT)</option><option value="/block-youtube-home-chrome-extension/ro/">Română</option><option value="/block-youtube-home-chrome-extension/ru/">Русский</option><option value="/block-youtube-home-chrome-extension/sk/">Slovenčina</option><option value="/block-youtube-home-chrome-extension/sl/">Slovenščina</option><option value="/block-youtube-home-chrome-extension/sr/">Српски</option><option value="/block-youtube-home-chrome-extension/sv/">Svenska</option><option value="/block-youtube-home-chrome-extension/sw/">Kiswahili</option><option value="/block-youtube-home-chrome-extension/ta/">தமிழ்</option><option value="/block-youtube-home-chrome-extension/te/">తెలుగు</option><option value="/block-youtube-home-chrome-extension/th/">ไทย</option><option value="/block-youtube-home-chrome-extension/tr/">Türkçe</option><option value="/block-youtube-home-chrome-extension/uk/">Українська</option><option value="/block-youtube-home-chrome-extension/vi/">Tiếng Việt</option><option value="/block-youtube-home-chrome-extension/zh-cn/">简体中文</option><option value="/block-youtube-home-chrome-extension/zh-tw/">繁體中文</option></select>
+            </label>
+            <a class="btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="nav">Add to Chrome</a>
           </div>
         </div>
-        <div class="arrow">&#10142;</div>
-        <div class="panel calm">
-          <span class="tag">youtube.com — after</span>
-          <div class="card">
-            <h4>Today</h4>
-            <div class="task">Finish the proposal draft</div>
-            <div class="task">Review pull request</div>
-            <div class="task">Call the dentist</div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="reveal">
+            <span class="pill"><span class="d"></span>Free · Manifest V3 · No tracking</span>
+            <h1>Block the YouTube homepage feed — <span>keep</span> search and videos.</h1>
+            <p class="lede">The homepage feed is the single biggest time-sink on YouTube. This extension redirects youtube.com to any page you choose — your tasks, your calendar, a blank tab — the instant it loads. Search and videos work exactly as before.</p>
+            <div class="hero-cta">
+              <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Add to Chrome — it's free →</a>
+              <a class="btn ghost big" href="https://github.com/rogulia/block-youtube-home-chrome-extension" data-umami-event="view-source-github">View source on GitHub</a>
+            </div>
+            <div class="trust">
+              <div class="chip"><div class="num">0</div><div class="lab">data collected</div></div>
+        <div class="chip"><div class="num">0</div><div class="lab">accounts needed</div></div>
+        <div class="chip"><div class="num">1-click</div><div class="lab">on/off toggle</div></div>
+            </div>
+          </div>
+          <div class="stage reveal" aria-hidden="true">
+            <div class="card feed">
+              <div class="cap"><b></b>youtube.com — home feed</div>
+              <div class="thumb"><div class="t"></div><div class="l"><i style="width: 85%"></i><i style="width: 55%"></i></div></div>
+              <div class="thumb"><div class="t"></div><div class="l"><i style="width: 70%"></i><i style="width: 45%"></i></div></div>
+              <div class="thumb" style="margin: 0"><div class="t"></div><div class="l"><i style="width: 80%"></i><i style="width: 50%"></i></div></div>
+            </div>
+            <svg class="arrow" width="120" height="90" viewBox="0 0 120 90" fill="none">
+              <path d="M5 15C55 5 110 25 108 78" stroke="currentColor" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round" />
+              <path d="M96 66l14 14 14-16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="rotate(30 108 78)" />
+            </svg>
+            <div class="card today">
+              <div class="sun"></div>
+              <span class="badge">✓ Today</span>
+              <h4>Today</h4>
+              <div class="task"><span class="check"></span>Finish the proposal draft</div>
+        <div class="task"><span class="check"></span>Review pull request</div>
+        <div class="task"><span class="check"></span>Call the dentist</div>
+            </div>
           </div>
         </div>
       </div>
     </header>
 
-    <section class="wrap" id="demo">
-      <p class="kicker">See it work</p>
-      <h2>Open YouTube, land on your list.</h2>
-      <p class="section-lede">
-        It blocks the YouTube homepage feed at <code>document_start</code> — before the feed ever renders.
-        No flash of recommendations, no endless scrolling, no temptation.
-      </p>
-      <div class="demo-frame reveal">
-        <video
-          src="assets/demo.mp4"
-          poster="assets/screenshot.png"
-          autoplay
-          muted
-          loop
-          playsinline
-        ></video>
-      </div>
-    </section>
-
-    <section class="wrap" id="features">
-      <p class="kicker">Why people install it</p>
-      <h2>Surgical, not a sledgehammer.</h2>
-      <div class="features">
-        <div class="feat reveal">
-          <div class="ic">↳</div>
-          <h3>Redirect anywhere</h3>
-          <p>Send the homepage to any URL — Todoist, Google Calendar, Notion, a blank page. You decide where focus begins.</p>
+    <section id="demo">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">See it work</span>
+          <h2 class="h2">Open YouTube, land on your list.</h2>
+          <p class="sec-lede">It blocks the YouTube homepage feed at <code>document_start</code> — before the feed ever renders. No flash of recommendations, no endless scrolling, no temptation.</p>
         </div>
-        <div class="feat reveal">
-          <div class="ic">✓</div>
-          <h3>Everything else still works</h3>
-          <p>Only the exact homepage feed is blocked. Search, watch pages, subscriptions and history are completely untouched.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ic">⏻</div>
-          <h3>Pause in one click</h3>
-          <p>Want the feed for a minute? Flip the toggle in the toolbar popup. A counter shows how often it sent you back to focus.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ic">⦸</div>
-          <h3>Zero tracking</h3>
-          <p>No analytics, no accounts, no servers. Your settings live in Chrome sync storage and never leave your browser.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ic">⚡</div>
-          <h3>Instant &amp; weightless</h3>
-          <p>Plain JavaScript, no frameworks, no background polling. It redirects before the page paints, so there's no flicker.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ic">⤢</div>
-          <h3>Syncs across devices</h3>
-          <p>Set your redirect URL once. It follows you to every Chrome browser you're signed into.</p>
+        <div class="demo-wrap reveal">
+          <div class="demo-frame">
+            <video
+              src="/block-youtube-home-chrome-extension/assets/demo.mp4"
+              poster="/block-youtube-home-chrome-extension/assets/demo-poster.png"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Open YouTube, land on your list."
+            ></video>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="wrap" id="how">
-      <p class="kicker">Setup takes 20 seconds</p>
-      <h2>Three steps. No configuration rabbit-hole.</h2>
-      <div class="steps">
-        <div class="step reveal">
-          <h3>Add to Chrome</h3>
-          <p>Install from the Chrome Web Store. The icon appears in your toolbar.</p>
+    <section id="features">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Why people install it</span>
+          <h2 class="h2">Surgical, not a sledgehammer.</h2>
         </div>
-        <div class="step reveal">
-          <h3>Pick a destination</h3>
-          <p>Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view.</p>
-        </div>
-        <div class="step reveal">
-          <h3>Open YouTube</h3>
-          <p>Hit youtube.com and you land on your page instead of the feed. That's the whole thing.</p>
+        <div class="feat reveal">
+          <div class="fc"><div class="ic">↳</div><h3>Redirect anywhere</h3><p>Send the homepage to any URL — Todoist, Google Calendar, Notion, a blank page. You decide where focus begins.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Everything else still works</h3><p>Only the exact homepage feed is blocked. Search, watch pages, subscriptions and history are completely untouched.</p></div>
+        <div class="fc"><div class="ic">⏻</div><h3>Pause in one click</h3><p>Want the feed for a minute? Flip the toggle in the toolbar popup. A counter shows how often it sent you back to focus.</p></div>
+        <div class="fc"><div class="ic">⦸</div><h3>Zero tracking</h3><p>No analytics, no accounts, no servers. Your settings live in Chrome sync storage and never leave your browser.</p></div>
+        <div class="fc"><div class="ic">⚡</div><h3>Instant &amp; weightless</h3><p>Plain JavaScript, no frameworks, no background polling. It redirects before the page paints, so there's no flicker.</p></div>
+        <div class="fc"><div class="ic">⤢</div><h3>Syncs across devices</h3><p>Set your redirect URL once. It follows you to every Chrome browser you're signed into.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="wrap" id="faq">
-      <p class="kicker">Questions</p>
-      <h2>Good to know.</h2>
-      <div class="faq">
-        <details open>
-          <summary>How do I block the YouTube homepage feed?</summary>
-          <p>Install the extension and it blocks the YouTube homepage feed automatically: the moment you open <b>youtube.com/</b>, it redirects you to a page you choose, before the feed ever renders. There's nothing to configure — and search and videos keep working.</p>
-        </details>
-        <details>
-          <summary>Does it stop endless scrolling and hide YouTube recommendations?</summary>
-          <p>Yes. By removing the home feed entirely — the source of infinite scroll, Shorts and personalised recommendations — there's nothing left to doom-scroll. You only see YouTube when you deliberately search or open a video.</p>
-        </details>
-        <details>
-          <summary>Can I redirect the YouTube homepage to my task list or Todoist?</summary>
-          <p>Yes. Point it at any URL — your task list, calendar, dashboard or a blank tab. The default redirect is your Todoist Today view, and you can change it in one click from the toolbar popup.</p>
-        </details>
-        <details>
-          <summary>How is this different from Unhook or feed-hiding extensions?</summary>
-          <p>Feed blockers hide elements <em>on</em> the homepage after it loads. This one redirects the homepage away entirely, so the feed never loads at all — yet leaves the rest of YouTube (search, videos, subscriptions) completely untouched.</p>
-        </details>
-        <details>
-          <summary>Does this block all of YouTube?</summary>
-          <p>No. It only redirects the homepage feed at <b>youtube.com/</b>. Search, individual video pages, subscriptions, history and channels all keep working exactly as normal.</p>
-        </details>
-        <details>
-          <summary>Will it slow YouTube down?</summary>
-          <p>No. It's a few kilobytes of plain JavaScript with no background process. The redirect runs before the page renders, so you never even see the feed load.</p>
-        </details>
-        <details>
-          <summary>Does it work on Chrome, Edge and Brave?</summary>
-          <p>Yes. It's a Manifest V3 extension built for Chrome, and it runs on any Chromium browser — including Microsoft Edge, Brave, Arc and Opera.</p>
-        </details>
-        <details>
-          <summary>Does it collect or send my data?</summary>
-          <p>Never. There's no tracking, no analytics and no accounts. Your redirect URL is stored only in Chrome's sync storage and never leaves your browser. The full source is on GitHub.</p>
-        </details>
-        <details>
-          <summary>What if I want the feed back temporarily?</summary>
-          <p>Open the popup and flip the on/off switch. Redirecting pauses until you turn it back on — no uninstalling required.</p>
-        </details>
+    <section id="how">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Setup takes 20 seconds</span>
+          <h2 class="h2">Three steps. No configuration rabbit-hole.</h2>
+        </div>
+        <div class="steps reveal">
+          <div class="st"><div class="n">1</div><h3>Add to Chrome</h3><p>Install from the Chrome Web Store. The icon appears in your toolbar.</p></div>
+        <div class="st"><div class="n">2</div><h3>Pick a destination</h3><p>Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view.</p></div>
+        <div class="st"><div class="n">3</div><h3>Open YouTube</h3><p>Hit youtube.com and you land on your page instead of the feed. That's the whole thing.</p></div>
+        </div>
       </div>
     </section>
 
-    <section class="wrap">
-      <div class="final reveal">
-        <p class="kicker" style="color: var(--red-soft)">Reclaim the tab</p>
-        <h2 style="font-weight: 900">Stop scrolling. Start doing.</h2>
-        <div class="cta-row">
-          <a
-            class="btn-primary"
-            href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp"
-            data-umami-event="add-to-chrome"
-            data-umami-event-placement="final-cta"
-          >
-            Add to Chrome — it's free →
-          </a>
+    <section id="faq">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Questions</span>
+          <h2 class="h2">Good to know.</h2>
+        </div>
+        <div class="faq reveal">
+          <details class="q" open><summary>How do I block the YouTube homepage feed?<span class="pl">+</span></summary><p>Install the extension and it blocks the YouTube homepage feed automatically: the moment you open youtube.com, it redirects you to a page you choose, before the feed ever renders. There's nothing to configure — and search and videos keep working.</p></details>
+        <details class="q"><summary>Does it stop endless scrolling and hide YouTube recommendations?<span class="pl">+</span></summary><p>Yes. By removing the home feed entirely — the source of infinite scroll, Shorts and personalised recommendations — there's nothing left to doom-scroll. You only see YouTube when you deliberately search or open a video.</p></details>
+        <details class="q"><summary>Can I redirect the YouTube homepage to my task list or Todoist?<span class="pl">+</span></summary><p>Yes. Point it at any URL — your task list, calendar, dashboard or a blank tab. The default redirect is your Todoist Today view, and you can change it in one click from the toolbar popup.</p></details>
+        <details class="q"><summary>How is this different from Unhook or feed-hiding extensions?<span class="pl">+</span></summary><p>Feed blockers hide elements on the homepage after it loads. This one redirects the homepage away entirely, so the feed never loads at all — yet leaves the rest of YouTube (search, videos, subscriptions) completely untouched.</p></details>
+        <details class="q"><summary>Does this block all of YouTube?<span class="pl">+</span></summary><p>No. It only redirects the homepage feed at youtube.com. Search, individual video pages, subscriptions, history and channels all keep working exactly as normal.</p></details>
+        <details class="q"><summary>Will it slow YouTube down?<span class="pl">+</span></summary><p>No. It's a few kilobytes of plain JavaScript with no background process. The redirect runs before the page renders, so you never even see the feed load.</p></details>
+        <details class="q"><summary>Does it work on Chrome, Edge and Brave?<span class="pl">+</span></summary><p>Yes. It's a Manifest V3 extension built for Chrome, and it runs on any Chromium browser — including Microsoft Edge, Brave, Arc and Opera.</p></details>
+        <details class="q"><summary>Does it collect or send my data?<span class="pl">+</span></summary><p>Never. There's no tracking, no analytics and no accounts. Your redirect URL is stored only in Chrome's sync storage and never leaves your browser. The full source is on GitHub.</p></details>
+        <details class="q"><summary>What if I want the feed back temporarily?<span class="pl">+</span></summary><p>Open the popup and flip the on/off switch. Redirecting pauses until you turn it back on — no uninstalling required.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="final reveal">
+          <div class="in-c">
+            <span class="kicker">Reclaim the tab</span>
+            <h2>Stop scrolling. Start doing.</h2>
+            <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="final-cta">Add to Chrome — it's free →</a>
+          </div>
         </div>
       </div>
     </section>
 
     <footer>
-      <div class="wrap foot-in">
+      <div class="wrap">
         <span>YouTube Home Blocker — Redirect &amp; Focus · MIT licensed</span>
         <span>
           <a href="https://github.com/rogulia/block-youtube-home-chrome-extension">GitHub</a>
@@ -691,18 +702,27 @@
     </footer>
 
     <script>
-      const io = new IntersectionObserver(
-        (entries) => {
-          for (const e of entries) {
-            if (e.isIntersecting) {
-              e.target.classList.add("in");
-              io.unobserve(e.target);
-            }
-          }
-        },
-        { threshold: 0.15 }
-      );
-      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+      (function () {
+        var sel = document.getElementById("langSwitch");
+        if (sel) {
+          sel.addEventListener("change", function () {
+            var v = this.value;
+            var code = v.replace("/block-youtube-home-chrome-extension/", "").replace(/\/$/, "") || "en";
+            try { localStorage.setItem("yhb_lang", code); } catch (e) {}
+            location.href = v;
+          });
+        }
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+      })();
     </script>
+
   </body>
 </html>

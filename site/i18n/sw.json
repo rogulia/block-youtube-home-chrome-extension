@@ -1,0 +1,93 @@
+{
+  "langName": "Kiswahili",
+  "dir": "ltr",
+  "meta": {
+    "title": "Zuia Mlisho wa Ukurasa wa Nyumbani wa YouTube — Elekeza na Ubaki Umakini",
+    "description": "Kiendelezi cha bure cha Chrome kinachozuia mlisho wa ukurasa wa nyumbani wa YouTube na kuuelekeza kwenye URL yoyote. Komesha kusonga bila mwisho na mapendekezo — utafutaji na video vinaendelea kufanya kazi.",
+    "keywords": "zuia ukurasa wa nyumbani wa youtube, ondoa mlisho wa youtube, kizuizi cha usumbufu wa youtube, komesha mapendekezo ya youtube, kiendelezi cha umakini cha youtube, ficha mlisho wa nyumbani wa youtube, elekeza ukurasa wa nyumbani wa youtube",
+    "ogTitle": "Zuia Mlisho wa Ukurasa wa Nyumbani wa YouTube — Elekeza na Ubaki Umakini",
+    "ogDescription": "Zuia mlisho wa ukurasa wa nyumbani wa YouTube na uuelekeze kwenye URL yoyote. Komesha kusonga bila mwisho — utafutaji na video vinaendelea kufanya kazi.",
+    "twitterTitle": "Zuia Mlisho wa Ukurasa wa Nyumbani wa YouTube — Elekeza na Uwe na Umakini",
+    "twitterDescription": "Zuia mlisho wa ukurasa wa nyumbani wa YouTube na uuelekeze kwenye URL yoyote. Komesha kusonga bila mwisho — utafutaji na video vinaendelea kufanya kazi.",
+    "schemaDescription": "Kiendelezi cha Chrome kinachozuia mlisho wa ukurasa wa nyumbani wa YouTube na kuuelekeza kwenye URL yoyote unayoichagua, ili uruke mapendekezo yasiyoisha huku utafutaji na kurasa za video zikiendelea kufanya kazi."
+  },
+  "switcherLabel": "Lugha",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Ongeza kwa Chrome"
+  },
+  "hero": {
+    "eyebrow": "Bure · Manifest V3 · Hakuna ufuatiliaji",
+    "h1_before": "Zuia mlisho wa ukurasa wa nyumbani wa YouTube — ",
+    "h1_em": "hifadhi",
+    "h1_after": " utafutaji na video.",
+    "lede": "Mlisho wa ukurasa wa nyumbani ndio kirutubisho kikuu cha kupoteza muda kwenye YouTube. Kiendelezi hiki huelekeza youtube.com kwenye ukurasa wowote unaouchagua — kazi zako, kalenda yako, kichupo tupu — mara tu unapopakia. Utafutaji na video vinafanya kazi kama kawaida.",
+    "ctaPrimary": "Ongeza kwa Chrome — ni bure →",
+    "ctaGhost": "Tazama msimbo kwenye GitHub",
+    "trust": [
+      { "num": "0", "label": "data iliyokusanywa" },
+      { "num": "0", "label": "akaunti zinazohitajika" },
+      { "num": "1-mbofyo", "label": "swichi ya kuwasha/kuzima" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — mlisho wa nyumbani",
+    "tagAfter": "youtube.com — baada ya",
+    "cardTitle": "Leo",
+    "tasks": [
+      "Maliza rasimu ya pendekezo",
+      "Kagua pull request",
+      "Mpigie simu daktari wa meno"
+    ]
+  },
+  "demo": {
+    "kicker": "Iangalie ikifanya kazi",
+    "h2": "Fungua YouTube, tua kwenye orodha yako.",
+    "lede": "Inazuia mlisho wa ukurasa wa nyumbani wa YouTube katika document_start — kabla mlisho haujawahi kuonyeshwa. Hakuna mwako wa mapendekezo, hakuna kusonga bila mwisho, hakuna kishawishi."
+  },
+  "features": {
+    "kicker": "Kwa nini watu wanakisakinisha",
+    "h2": "Kwa umakini, si kwa nguvu ya jumla.",
+    "items": [
+      { "icon": "↳", "title": "Elekeza popote", "desc": "Tuma ukurasa wa nyumbani kwenye URL yoyote — Todoist, Google Calendar, Notion, ukurasa tupu. Wewe unaamua umakini utaanzia wapi." },
+      { "icon": "✓", "title": "Kila kitu kingine kinaendelea kufanya kazi", "desc": "Ni mlisho kamili wa ukurasa wa nyumbani pekee unaozuiwa. Utafutaji, kurasa za kutazama, michango na historia havijaguswa kabisa." },
+      { "icon": "⏻", "title": "Simamisha kwa mbofyo mmoja", "desc": "Unataka mlisho kwa dakika moja? Geuza swichi kwenye popup ya upau wa vidhibiti. Kihesabu huonyesha mara ngapi kilikurudisha kwenye umakini." },
+      { "icon": "⦸", "title": "Hakuna ufuatiliaji kabisa", "desc": "Hakuna uchambuzi, hakuna akaunti, hakuna seva. Mipangilio yako inaishi kwenye hifadhi ya usawazishaji ya Chrome na haitoki kamwe kivinjari chako." },
+      { "icon": "⚡", "title": "Papo hapo na chepesi", "desc": "JavaScript sahili, hakuna mifumo, hakuna upimaji wa mandharinyuma. Inaelekeza kabla ukurasa haujachorwa, kwa hivyo hakuna mtetemo." },
+      { "icon": "⤢", "title": "Husawazisha kwenye vifaa vyote", "desc": "Weka URL yako ya kuelekeza mara moja. Inakufuata kwenye kila kivinjari cha Chrome ulichoingia." }
+    ]
+  },
+  "how": {
+    "kicker": "Usanidi huchukua sekunde 20",
+    "h2": "Hatua tatu. Hakuna mzunguko wa usanidi usioisha.",
+    "steps": [
+      { "title": "Ongeza kwa Chrome", "desc": "Sakinisha kutoka Chrome Web Store. Aikoni huonekana kwenye upau wako wa vidhibiti." },
+      { "title": "Chagua marudio", "desc": "Bofya aikoni, andika URL ungependa kuiona. Kimsingi ni mwonekano wako wa Todoist Leo." },
+      { "title": "Fungua YouTube", "desc": "Nenda youtube.com nawe utua kwenye ukurasa wako badala ya mlisho. Hiyo ndiyo kila kitu." }
+    ]
+  },
+  "faq": {
+    "kicker": "Maswali",
+    "h2": "Ni vizuri kujua.",
+    "items": [
+      { "q": "Ninawezaje kuzuia mlisho wa ukurasa wa nyumbani wa YouTube?", "a": "Sakinisha kiendelezi na kinazuia mlisho wa ukurasa wa nyumbani wa YouTube kiotomatiki: mara tu unapofungua youtube.com, kinakuelekeza kwenye ukurasa unaouchagua, kabla mlisho haujawahi kuonyeshwa. Hakuna cha kusanidi — na utafutaji na video vinaendelea kufanya kazi." },
+      { "q": "Je, inakomesha kusonga bila mwisho na kuficha mapendekezo ya YouTube?", "a": "Ndiyo. Kwa kuondoa mlisho wa nyumbani kabisa — chanzo cha kusonga kusiko na mwisho, Shorts na mapendekezo yaliyobinafsishwa — hakuna kilichobaki cha kusonga kwa hofu. Unaona YouTube tu unapotafuta kwa makusudi au kufungua video." },
+      { "q": "Je, ninaweza kuelekeza ukurasa wa nyumbani wa YouTube kwenye orodha yangu ya kazi au Todoist?", "a": "Ndiyo. Ielekeze kwenye URL yoyote — orodha yako ya kazi, kalenda, dashibodi au kichupo tupu. Uelekezaji chaguomsingi ni mwonekano wako wa Todoist Leo, na unaweza kuubadilisha kwa mbofyo mmoja kutoka popup ya upau wa vidhibiti." },
+      { "q": "Je, hii inatofautianaje na Unhook au viendelezi vya kuficha mlisho?", "a": "Vizuizi vya mlisho huficha vipengele kwenye ukurasa wa nyumbani baada ya kupakia. Hiki kinaelekeza ukurasa wa nyumbani mbali kabisa, kwa hivyo mlisho haupakii kamwe — lakini kinaacha sehemu iliyobaki ya YouTube (utafutaji, video, michango) bila kuguswa kabisa." },
+      { "q": "Je, hii inazuia YouTube yote?", "a": "Hapana. Inaelekeza tu mlisho wa ukurasa wa nyumbani kwenye youtube.com. Utafutaji, kurasa za video za kibinafsi, michango, historia na chaneli vyote vinaendelea kufanya kazi kama kawaida." },
+      { "q": "Je, itapunguza kasi ya YouTube?", "a": "Hapana. Ni kilobaiti chache za JavaScript sahili bila mchakato wa mandharinyuma. Uelekezaji hufanyika kabla ukurasa haujaonyeshwa, kwa hivyo huwahi kuona mlisho ukipakia." },
+      { "q": "Je, inafanya kazi kwenye Chrome, Edge na Brave?", "a": "Ndiyo. Ni kiendelezi cha Manifest V3 kilichoundwa kwa ajili ya Chrome, na kinafanya kazi kwenye kivinjari chochote cha Chromium — pamoja na Microsoft Edge, Brave, Arc na Opera." },
+      { "q": "Je, inakusanya au kutuma data yangu?", "a": "Kamwe. Hakuna ufuatiliaji, hakuna uchambuzi na hakuna akaunti. URL yako ya kuelekeza inahifadhiwa tu kwenye hifadhi ya usawazishaji ya Chrome na haitoki kamwe kivinjari chako. Msimbo kamili uko kwenye GitHub." },
+      { "q": "Vipi ikiwa ninataka mlisho urudi kwa muda?", "a": "Fungua popup na geuza swichi ya kuwasha/kuzima. Uelekezaji husimama hadi uuwashe tena — hakuna kusaidia kuondoa." }
+    ]
+  },
+  "final": {
+    "kicker": "Rejesha kichupo",
+    "h2": "Komesha kusonga. Anza kutenda."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Imeidhinishwa kwa leseni ya MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

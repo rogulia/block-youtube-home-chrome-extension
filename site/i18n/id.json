@@ -1,0 +1,93 @@
+{
+  "langName": "Bahasa Indonesia",
+  "dir": "ltr",
+  "meta": {
+    "title": "Blokir Feed Beranda YouTube — Alihkan & Tetap Fokus",
+    "description": "Ekstensi Chrome gratis yang memblokir feed beranda YouTube dan mengalihkannya ke URL mana pun. Hentikan scroll dan rekomendasi tanpa henti — pencarian dan video tetap berfungsi.",
+    "keywords": "blokir beranda youtube, hapus feed youtube, blokir gangguan youtube, hentikan rekomendasi youtube, ekstensi fokus youtube, sembunyikan feed beranda youtube, alihkan beranda youtube",
+    "ogTitle": "Blokir Feed Beranda YouTube — Alihkan & Tetap Fokus",
+    "ogDescription": "Blokir feed beranda YouTube dan alihkan ke URL mana pun. Hentikan scroll tanpa henti — pencarian dan video tetap berfungsi.",
+    "twitterTitle": "Blokir Feed Beranda YouTube — Alihkan & Fokus",
+    "twitterDescription": "Blokir feed beranda YouTube dan alihkan ke URL mana pun. Hentikan scroll tanpa henti — pencarian dan video tetap berfungsi.",
+    "schemaDescription": "Ekstensi Chrome yang memblokir feed beranda YouTube dan mengalihkannya ke URL pilihan Anda, sehingga Anda melewati rekomendasi tanpa henti sementara halaman pencarian dan video tetap berfungsi."
+  },
+  "switcherLabel": "Bahasa",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Tambahkan ke Chrome"
+  },
+  "hero": {
+    "eyebrow": "Gratis · Manifest V3 · Tanpa pelacakan",
+    "h1_before": "Blokir feed beranda YouTube — ",
+    "h1_em": "pertahankan",
+    "h1_after": " pencarian dan video.",
+    "lede": "Feed beranda adalah penyita waktu terbesar di YouTube. Ekstensi ini mengalihkan youtube.com ke halaman mana pun yang Anda pilih — daftar tugas, kalender, atau tab kosong — begitu halaman itu dimuat. Pencarian dan video berfungsi persis seperti sebelumnya.",
+    "ctaPrimary": "Tambahkan ke Chrome — gratis →",
+    "ctaGhost": "Lihat kode sumber di GitHub",
+    "trust": [
+      { "num": "0", "label": "data dikumpulkan" },
+      { "num": "0", "label": "akun diperlukan" },
+      { "num": "1-klik", "label": "sakelar aktif/nonaktif" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — feed beranda",
+    "tagAfter": "youtube.com — sesudah",
+    "cardTitle": "Hari Ini",
+    "tasks": [
+      "Selesaikan draf proposal",
+      "Tinjau pull request",
+      "Telepon dokter gigi"
+    ]
+  },
+  "demo": {
+    "kicker": "Lihat cara kerjanya",
+    "h2": "Buka YouTube, tiba di daftar Anda.",
+    "lede": "Ekstensi ini memblokir feed beranda YouTube pada document_start — sebelum feed sempat ditampilkan. Tanpa kilasan rekomendasi, tanpa scroll tanpa henti, tanpa godaan."
+  },
+  "features": {
+    "kicker": "Alasan orang memasangnya",
+    "h2": "Tepat sasaran, bukan asal gebuk.",
+    "items": [
+      { "icon": "↳", "title": "Alihkan ke mana saja", "desc": "Kirim beranda ke URL mana pun — Todoist, Google Calendar, Notion, atau halaman kosong. Anda yang menentukan di mana fokus dimulai." },
+      { "icon": "✓", "title": "Yang lain tetap berfungsi", "desc": "Hanya feed beranda yang diblokir. Pencarian, halaman tontonan, langganan, dan riwayat sama sekali tidak tersentuh." },
+      { "icon": "⏻", "title": "Jeda dalam satu klik", "desc": "Ingin melihat feed sebentar? Balikkan sakelar di popup toolbar. Penghitung menunjukkan seberapa sering Anda dikembalikan ke fokus." },
+      { "icon": "⦸", "title": "Tanpa pelacakan", "desc": "Tanpa analitik, tanpa akun, tanpa server. Pengaturan Anda tersimpan di penyimpanan sync Chrome dan tidak pernah meninggalkan browser Anda." },
+      { "icon": "⚡", "title": "Instan & ringan", "desc": "JavaScript murni, tanpa framework, tanpa polling latar belakang. Ekstensi ini mengalihkan sebelum halaman digambar, jadi tanpa kedipan." },
+      { "icon": "⤢", "title": "Tersinkron di semua perangkat", "desc": "Atur URL pengalihan sekali saja. Ia mengikuti Anda ke setiap browser Chrome tempat Anda masuk." }
+    ]
+  },
+  "how": {
+    "kicker": "Penyiapan hanya 20 detik",
+    "h2": "Tiga langkah. Tanpa konfigurasi berbelit-belit.",
+    "steps": [
+      { "title": "Tambahkan ke Chrome", "desc": "Pasang dari Chrome Web Store. Ikonnya muncul di toolbar Anda." },
+      { "title": "Pilih tujuan", "desc": "Klik ikonnya, ketik URL yang lebih ingin Anda lihat. Bawaannya adalah tampilan Todoist Today Anda." },
+      { "title": "Buka YouTube", "desc": "Kunjungi youtube.com dan Anda tiba di halaman Anda alih-alih feed. Hanya itu saja." }
+    ]
+  },
+  "faq": {
+    "kicker": "Pertanyaan",
+    "h2": "Perlu Anda tahu.",
+    "items": [
+      { "q": "Bagaimana cara memblokir feed beranda YouTube?", "a": "Pasang ekstensinya dan ia otomatis memblokir feed beranda YouTube: begitu Anda membuka youtube.com, ia mengalihkan Anda ke halaman pilihan Anda, sebelum feed sempat ditampilkan. Tidak ada yang perlu dikonfigurasi — dan pencarian serta video tetap berfungsi." },
+      { "q": "Apakah ini menghentikan scroll tanpa henti dan menyembunyikan rekomendasi YouTube?", "a": "Ya. Dengan menghapus feed beranda sepenuhnya — sumber scroll tanpa batas, Shorts, dan rekomendasi personal — tidak ada lagi yang bisa di-doom-scroll. Anda hanya melihat YouTube saat sengaja mencari atau membuka video." },
+      { "q": "Bisakah saya mengalihkan beranda YouTube ke daftar tugas atau Todoist?", "a": "Ya. Arahkan ke URL mana pun — daftar tugas, kalender, dasbor, atau tab kosong. Pengalihan bawaannya adalah tampilan Todoist Today Anda, dan Anda bisa mengubahnya dalam satu klik dari popup toolbar." },
+      { "q": "Apa bedanya ini dengan Unhook atau ekstensi penyembunyi feed?", "a": "Pemblokir feed menyembunyikan elemen di beranda setelah halaman dimuat. Yang ini mengalihkan beranda sepenuhnya, jadi feed tidak pernah dimuat sama sekali — namun membiarkan bagian lain YouTube (pencarian, video, langganan) sama sekali tidak tersentuh." },
+      { "q": "Apakah ini memblokir seluruh YouTube?", "a": "Tidak. Ia hanya mengalihkan feed beranda di youtube.com. Pencarian, halaman video individu, langganan, riwayat, dan channel semuanya tetap berfungsi seperti biasa." },
+      { "q": "Apakah ini memperlambat YouTube?", "a": "Tidak. Ia hanya beberapa kilobyte JavaScript murni tanpa proses latar belakang. Pengalihan berjalan sebelum halaman ditampilkan, jadi Anda bahkan tidak pernah melihat feed dimuat." },
+      { "q": "Apakah ini berfungsi di Chrome, Edge, dan Brave?", "a": "Ya. Ini adalah ekstensi Manifest V3 yang dibuat untuk Chrome, dan berjalan di browser berbasis Chromium mana pun — termasuk Microsoft Edge, Brave, Arc, dan Opera." },
+      { "q": "Apakah ini mengumpulkan atau mengirim data saya?", "a": "Tidak pernah. Tanpa pelacakan, tanpa analitik, dan tanpa akun. URL pengalihan Anda hanya disimpan di penyimpanan sync Chrome dan tidak pernah meninggalkan browser Anda. Kode sumber lengkap tersedia di GitHub." },
+      { "q": "Bagaimana jika saya ingin feed kembali untuk sementara?", "a": "Buka popup dan balikkan sakelar aktif/nonaktif. Pengalihan berhenti sampai Anda mengaktifkannya lagi — tanpa perlu menghapus instalasi." }
+    ]
+  },
+  "final": {
+    "kicker": "Rebut kembali tab Anda",
+    "h2": "Berhenti scroll. Mulai bertindak."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Berlisensi MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

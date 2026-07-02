@@ -1,0 +1,93 @@
+{
+  "langName": "Filipino",
+  "dir": "ltr",
+  "meta": {
+    "title": "I-block ang YouTube Homepage Feed — I-redirect at Manatiling Pokado",
+    "description": "Libreng Chrome extension na nagba-block sa YouTube homepage feed at nagre-redirect nito sa kahit anong URL. Ihinto ang walang katapusang pag-scroll at mga rekomendasyon — gumagana pa rin ang search at mga video.",
+    "keywords": "i-block ang youtube homepage, alisin ang youtube feed, panlaban sa distraction sa youtube, ihinto ang mga rekomendasyon sa youtube, extension para sa focus sa youtube, itago ang youtube home feed, i-redirect ang youtube homepage",
+    "ogTitle": "I-block ang YouTube Homepage Feed — I-redirect at Manatiling Pokado",
+    "ogDescription": "I-block ang YouTube homepage feed at i-redirect ito sa kahit anong URL. Ihinto ang walang katapusang pag-scroll — gumagana pa rin ang search at mga video.",
+    "twitterTitle": "I-block ang YouTube Homepage Feed — I-redirect at Mag-focus",
+    "twitterDescription": "I-block ang YouTube homepage feed at i-redirect ito sa kahit anong URL. Ihinto ang walang katapusang pag-scroll — gumagana pa rin ang search at mga video.",
+    "schemaDescription": "Isang Chrome extension na nagba-block sa YouTube homepage feed at nagre-redirect nito sa kahit anong URL na piliin mo, para malampasan mo ang walang katapusang mga rekomendasyon habang patuloy na gumagana ang search at mga pahina ng video."
+  },
+  "switcherLabel": "Wika",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Idagdag sa Chrome"
+  },
+  "hero": {
+    "eyebrow": "Libre · Manifest V3 · Walang tracking",
+    "h1_before": "I-block ang YouTube homepage feed — ",
+    "h1_em": "panatilihin",
+    "h1_after": " ang search at mga video.",
+    "lede": "Ang homepage feed ang pinakamalaking sagabal sa oras sa YouTube. Nire-redirect ng extension na ito ang youtube.com papunta sa kahit anong pahinang pipiliin mo — ang iyong mga gawain, iyong kalendaryo, isang blangkong tab — sa mismong sandaling mag-load ito. Gumagana ang search at mga video nang eksaktong tulad ng dati.",
+    "ctaPrimary": "Idagdag sa Chrome — libre ito →",
+    "ctaGhost": "Tingnan ang source sa GitHub",
+    "trust": [
+      { "num": "0", "label": "datos na kinukuha" },
+      { "num": "0", "label": "account na kailangan" },
+      { "num": "1-click", "label": "on/off na toggle" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — home feed",
+    "tagAfter": "youtube.com — pagkatapos",
+    "cardTitle": "Ngayon",
+    "tasks": [
+      "Tapusin ang draft ng proposal",
+      "Suriin ang pull request",
+      "Tawagan ang dentista"
+    ]
+  },
+  "demo": {
+    "kicker": "Tingnan kung paano gumagana",
+    "h2": "Buksan ang YouTube, dumating sa iyong listahan.",
+    "lede": "Nire-redirect nito ang YouTube homepage feed sa document_start — bago pa man mag-render ang feed. Walang kislap ng mga rekomendasyon, walang katapusang pag-scroll, walang tukso."
+  },
+  "features": {
+    "kicker": "Bakit ito ini-install ng mga tao",
+    "h2": "Tumpak, hindi pamalo.",
+    "items": [
+      { "icon": "↳", "title": "I-redirect saanman", "desc": "Ipadala ang homepage sa kahit anong URL — Todoist, Google Calendar, Notion, isang blangkong pahina. Ikaw ang magpapasya kung saan magsisimula ang focus." },
+      { "icon": "✓", "title": "Gumagana pa rin ang lahat", "desc": "Ang eksaktong homepage feed lang ang naba-block. Ang search, mga watch page, subscription at history ay ganap na hindi nagagalaw." },
+      { "icon": "⏻", "title": "I-pause sa isang click", "desc": "Gusto mo ang feed sandali? I-flip ang toggle sa toolbar popup. May counter na nagpapakita kung gaano kadalas ka nitong ibinalik sa focus." },
+      { "icon": "⦸", "title": "Walang tracking", "desc": "Walang analytics, walang account, walang server. Nananatili ang iyong mga setting sa Chrome sync storage at hindi kailanman umaalis sa iyong browser." },
+      { "icon": "⚡", "title": "Napakabilis at magaan", "desc": "Purong JavaScript, walang framework, walang background polling. Nire-redirect nito bago mag-paint ang pahina, kaya walang pagkislap." },
+      { "icon": "⤢", "title": "Naka-sync sa mga device", "desc": "Itakda ang iyong redirect URL minsan lang. Sinusundan ka nito sa bawat Chrome browser na naka-sign in ka." }
+    ]
+  },
+  "how": {
+    "kicker": "20 segundo lang ang setup",
+    "h2": "Tatlong hakbang. Walang malalim na configuration.",
+    "steps": [
+      { "title": "Idagdag sa Chrome", "desc": "I-install mula sa Chrome Web Store. Lalabas ang icon sa iyong toolbar." },
+      { "title": "Pumili ng destinasyon", "desc": "I-click ang icon, i-type ang URL na mas gusto mong makita. Naka-default sa iyong Todoist Today view." },
+      { "title": "Buksan ang YouTube", "desc": "Pumunta sa youtube.com at dumating ka sa iyong pahina sa halip na sa feed. Iyon na ang buong bagay." }
+    ]
+  },
+  "faq": {
+    "kicker": "Mga Tanong",
+    "h2": "Mabuting malaman.",
+    "items": [
+      { "q": "Paano ko iba-block ang YouTube homepage feed?", "a": "I-install ang extension at awtomatiko nitong iba-block ang YouTube homepage feed: sa sandaling buksan mo ang youtube.com, nire-redirect ka nito sa isang pahinang pipiliin mo, bago pa man mag-render ang feed. Walang kailangang i-configure — at gumagana pa rin ang search at mga video." },
+      { "q": "Pinipigilan ba nito ang walang katapusang pag-scroll at itinatago ang mga rekomendasyon sa YouTube?", "a": "Oo. Sa pamamagitan ng ganap na pag-alis ng home feed — ang pinagmumulan ng walang hanggang scroll, Shorts at mga personalisadong rekomendasyon — wala nang matitira para sa doom-scrolling. Nakikita mo lang ang YouTube kapag sinasadya mong mag-search o magbukas ng video." },
+      { "q": "Puwede ko bang i-redirect ang YouTube homepage sa aking task list o Todoist?", "a": "Oo. Ituro ito sa kahit anong URL — ang iyong task list, kalendaryo, dashboard o isang blangkong tab. Ang default na redirect ay ang iyong Todoist Today view, at mababago mo ito sa isang click mula sa toolbar popup." },
+      { "q": "Paano ito naiiba sa Unhook o mga extension na nagtatago ng feed?", "a": "Itinatago ng mga feed blocker ang mga elemento sa homepage pagkatapos itong mag-load. Ang isang ito ay nire-redirect ang homepage nang buo, kaya hindi na kailanman naglo-load ang feed — ngunit iniiwan ang natitirang bahagi ng YouTube (search, video, subscription) nang ganap na hindi nagagalaw." },
+      { "q": "Nagba-block ba ito ng buong YouTube?", "a": "Hindi. Nire-redirect lang nito ang homepage feed sa youtube.com. Ang search, mga indibidwal na pahina ng video, subscription, history at channel ay patuloy na gumagana nang normal." },
+      { "q": "Pababagalin ba nito ang YouTube?", "a": "Hindi. Ilang kilobyte lang ito ng purong JavaScript na walang background process. Tumatakbo ang redirect bago mag-render ang pahina, kaya hindi mo man lang nakikitang mag-load ang feed." },
+      { "q": "Gumagana ba ito sa Chrome, Edge at Brave?", "a": "Oo. Ito ay isang Manifest V3 na extension na ginawa para sa Chrome, at tumatakbo ito sa kahit anong Chromium browser — kasama ang Microsoft Edge, Brave, Arc at Opera." },
+      { "q": "Kinukuha o ipinapadala ba nito ang aking datos?", "a": "Hindi kailanman. Walang tracking, walang analytics at walang account. Ang iyong redirect URL ay nakaimbak lamang sa Chrome sync storage at hindi kailanman umaalis sa iyong browser. Ang buong source ay nasa GitHub." },
+      { "q": "Paano kung gusto ko ang feed pansamantala?", "a": "Buksan ang popup at i-flip ang on/off na switch. Nagpo-pause ang pag-redirect hanggang buksan mo itong muli — hindi kailangang mag-uninstall." }
+    ]
+  },
+  "final": {
+    "kicker": "Bawiin ang tab",
+    "h2": "Ihinto ang pag-scroll. Simulan ang paggawa."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Naka-lisensya sa MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

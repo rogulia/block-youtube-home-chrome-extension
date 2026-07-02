@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — keskity tehtäviisi"
+  },
+  "extDescription": {
+    "message": "Estä YouTuben etusivun syöte ja ohjaa se mihin tahansa URL-osoitteeseen. Lopeta loputon selaus — haku ja videot toimivat."
+  },
+  "toggleOn": {
+    "message": "Ohjataan etusivun syötettä"
+  },
+  "toggleOff": {
+    "message": "Keskeytetty — syöte on sallittu"
+  },
+  "labelRedirectTo": {
+    "message": "Ohjaa YouTuben etusivu osoitteeseen"
+  },
+  "hintInvalidUrl": {
+    "message": "Anna kelvollinen http(s)-osoite."
+  },
+  "btnSave": {
+    "message": "Tallenna"
+  },
+  "btnSaved": {
+    "message": "Tallennettu ✓"
+  },
+  "statZero": {
+    "message": "Avaa youtube.com nähdäksesi sen toiminnassa."
+  },
+  "statCount": {
+    "message": "Palautettu keskittymiseen: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Kehittäjä:"
+  }
+}

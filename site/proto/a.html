@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variant A — Editorial · YouTube Home Blocker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f8f3; --paper:#ffffff; --ink:#1e2b23; --muted:#5f7266;
+  --line:#d7e6da; --green:#4f9d63; --green-deep:#367049; --green-soft:#e6f2e8;
+  --sun:#eab54e; --sun-soft:#f8e4b0;
+  --serif:"Fraunces",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--green-soft)}
+
+/* atmospheric background */
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(1100px 600px at 82% -8%, #dcefe0 0%, transparent 60%),
+  radial-gradient(900px 500px at -10% 20%, #eaf5ec 0%, transparent 55%);
+  pointer-events:none}
+.grain{position:fixed;inset:0;z-index:-1;opacity:.035;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(10px);background:rgba(243,248,243,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:-.01em}
+.brand .yt{width:30px;height:22px;border-radius:6px;background:var(--green);display:grid;place-items:center}
+.brand .yt::after{content:"";border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+.nav-r{display:flex;align-items:center;gap:26px}
+.nav-r a.link{font-size:14px;color:var(--muted);font-weight:500}
+.nav-r a.link:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;padding:11px 20px;border-radius:999px;background:var(--green);color:#fff;transition:.25s;box-shadow:0 6px 18px -8px rgba(54,112,73,.6)}
+.btn:hover{background:var(--green-deep);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--green);color:var(--green-deep);background:#fff}
+
+/* hero */
+.hero{padding:92px 0 60px;position:relative}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-deep);font-weight:600;display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--green)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,6.4vw,74px);line-height:1.02;letter-spacing:-.025em;margin:22px 0 0;max-width:14ch}
+.hero h1 em{font-style:italic;color:var(--green-deep)}
+.hero .lede{font-size:19px;color:var(--muted);max-width:52ch;margin:26px 0 0}
+.hero-cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.trust{display:flex;gap:38px;margin-top:52px;padding-top:30px;border-top:1px solid var(--line);max-width:560px}
+.trust div{}
+.trust .num{font-family:var(--serif);font-size:34px;font-weight:600;line-height:1;letter-spacing:-.02em}
+.trust .lab{font-size:13px;color:var(--muted);margin-top:6px}
+
+/* decorative leaves + sun */
+.sun{position:absolute;top:74px;right:40px;width:76px;height:76px;border-radius:50%;
+  background:radial-gradient(circle at 40% 35%,#f6d074,var(--sun));box-shadow:0 0 60px 8px rgba(234,181,78,.35);opacity:.9}
+.leaf{position:absolute;color:var(--green);opacity:.5}
+.leaf.l1{top:150px;right:120px;width:120px;transform:rotate(12deg)}
+.leaf.l2{top:230px;right:38px;width:90px;transform:rotate(-22deg);opacity:.35}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* section shell */
+section{padding:74px 0}
+.kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-deep);font-weight:600}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4vw,46px);line-height:1.06;letter-spacing:-.02em;margin:14px 0 0}
+.sec-lede{font-size:17.5px;color:var(--muted);max-width:56ch;margin:16px 0 0}
+
+/* before / after editorial split */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:42px}
+.pane{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(30,43,35,.35)}
+.pane .bar{display:flex;align-items:center;gap:8px;padding:13px 16px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:#e2e8e4}
+.pane .body{padding:20px;min-height:230px}
+.feed-row{height:14px;border-radius:6px;background:#eef3ef;margin-bottom:12px}
+.feed-thumb{display:grid;grid-template-columns:64px 1fr;gap:12px;margin-bottom:16px;filter:grayscale(1);opacity:.65}
+.feed-thumb .t{height:44px;border-radius:8px;background:#e8eeea}
+.feed-thumb .l{display:flex;flex-direction:column;gap:8px;justify-content:center}
+.tasklist .tl-title{font-family:var(--serif);font-size:20px;font-weight:600;margin-bottom:16px}
+.task{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.task:last-child{border-bottom:0}
+.check{width:20px;height:20px;border-radius:50%;border:2px solid var(--green);display:grid;place-items:center;flex:none}
+.check::after{content:"";width:9px;height:5px;border-left:2px solid var(--green);border-bottom:2px solid var(--green);transform:rotate(-45deg);margin-top:-2px}
+.tag{position:absolute;top:14px;left:14px}
+
+/* features editorial list */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:44px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.feat .cell{background:var(--paper);padding:30px 26px;transition:.3s}
+.feat .cell:hover{background:var(--green-soft)}
+.feat .ic{font-size:22px;color:var(--green-deep);width:46px;height:46px;border-radius:12px;background:var(--green-soft);display:grid;place-items:center;margin-bottom:16px}
+.feat h3{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:-.01em}
+.feat p{font-size:14.5px;color:var(--muted);margin-top:8px}
+
+/* how steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:44px}
+.step{position:relative;padding-top:26px;border-top:2px solid var(--green)}
+.step .n{font-family:var(--serif);font-size:15px;font-weight:600;color:var(--green-deep)}
+.step h3{font-family:var(--serif);font-size:22px;font-weight:600;margin:10px 0 6px;letter-spacing:-.01em}
+.step p{font-size:15px;color:var(--muted)}
+
+/* faq */
+.faq{margin-top:40px;border-top:1px solid var(--line)}
+.q{border-bottom:1px solid var(--line);padding:22px 0;cursor:pointer}
+.q summary{list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:-.01em}
+.q summary::-webkit-details-marker{display:none}
+.q .pl{color:var(--green);font-family:var(--sans);font-weight:400;transition:.3s;flex:none}
+.q[open] .pl{transform:rotate(45deg)}
+.q p{font-size:16px;color:var(--muted);margin-top:14px;max-width:70ch}
+
+/* final */
+.final{text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:64px 32px;margin:20px 0 0;position:relative;overflow:hidden;box-shadow:0 30px 60px -40px rgba(30,43,35,.4)}
+.final::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 260px at 50% 0%,var(--green-soft),transparent 70%)}
+.final .in-c{position:relative}
+.final h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4.6vw,52px);letter-spacing:-.02em;margin:12px 0 26px}
+
+footer{border-top:1px solid var(--line);padding:38px 0;margin-top:74px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--muted)}
+footer a{color:var(--green-deep);font-weight:500}
+
+@media(max-width:820px){
+  .ba,.feat,.steps{grid-template-columns:1fr}
+  .sun,.leaf{display:none}
+  .trust{flex-wrap:wrap;gap:22px}
+}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><span class="yt"></span>Home Blocker</a>
+  <div class="nav-r">
+    <a class="link" href="#features">Features</a>
+    <a class="link" href="#how">How</a>
+    <a class="link" href="#faq">FAQ</a>
+    <a class="btn" href="#">Add to Chrome</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="sun"></div>
+  <svg class="leaf l1" viewBox="0 0 100 100" fill="none"><path d="M50 95C20 80 10 40 30 15 55 35 80 30 90 8 88 55 78 88 50 95Z" fill="currentColor"/><path d="M50 95C50 60 62 30 88 10" stroke="#fff" stroke-width="2"/></svg>
+  <svg class="leaf l2" viewBox="0 0 100 100" fill="none"><path d="M50 95C20 80 10 40 30 15 55 35 80 30 90 8 88 55 78 88 50 95Z" fill="currentColor"/></svg>
+  <div class="reveal in">
+    <span class="eyebrow">Free · Manifest V3 · No tracking</span>
+    <h1>Block the YouTube homepage feed — <em>keep</em> search and videos.</h1>
+    <p class="lede">The homepage feed is the single biggest time-sink on YouTube. This extension redirects youtube.com to any page you choose — your tasks, your calendar, a blank tab — the instant it loads. Search and videos work exactly as before.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#">Add to Chrome — it's free →</a>
+      <a class="btn ghost" href="#">View source on GitHub</a>
+    </div>
+    <div class="trust">
+      <div><div class="num">0</div><div class="lab">data collected</div></div>
+      <div><div class="num">0</div><div class="lab">accounts needed</div></div>
+      <div><div class="num">1-click</div><div class="lab">on/off toggle</div></div>
+    </div>
+  </div>
+</div></header>
+
+<section id="demo"><div class="wrap">
+  <div class="reveal"><span class="kicker">See it work</span>
+  <h2 class="h2">Open YouTube, land on your list.</h2>
+  <p class="sec-lede">It blocks the feed at document_start — before it ever renders. No flash of recommendations, no endless scrolling, no temptation.</p></div>
+  <div class="ba reveal">
+    <div class="pane" style="position:relative">
+      <span class="tag" style="position:absolute;top:auto;left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:11.5px;color:var(--muted);top:14px;left:14px;z-index:2">youtube.com — home feed</span>
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      <div class="body">
+        <div class="feed-thumb"><div class="t"></div><div class="l"><div class="feed-row" style="width:80%"></div><div class="feed-row" style="width:50%;margin:0"></div></div></div>
+        <div class="feed-thumb"><div class="t"></div><div class="l"><div class="feed-row" style="width:70%"></div><div class="feed-row" style="width:45%;margin:0"></div></div></div>
+        <div class="feed-thumb" style="margin-bottom:0"><div class="t"></div><div class="l"><div class="feed-row" style="width:85%"></div><div class="feed-row" style="width:55%;margin:0"></div></div></div>
+      </div>
+    </div>
+    <div class="pane" style="position:relative">
+      <span class="tag" style="position:absolute;background:var(--green);color:#fff;border-radius:999px;padding:4px 12px;font-size:11.5px;top:14px;left:14px;z-index:2">youtube.com — after</span>
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      <div class="body tasklist">
+        <div class="tl-title">Today</div>
+        <div class="task"><span class="check"></span>Finish the proposal draft</div>
+        <div class="task"><span class="check"></span>Review pull request</div>
+        <div class="task"><span class="check"></span>Call the dentist</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="reveal"><span class="kicker">Why people install it</span>
+  <h2 class="h2">Surgical, not a sledgehammer.</h2></div>
+  <div class="feat reveal">
+    <div class="cell"><div class="ic">↳</div><h3>Redirect anywhere</h3><p>Send the homepage to any URL — Todoist, Google Calendar, Notion, a blank page. You decide where focus begins.</p></div>
+    <div class="cell"><div class="ic">✓</div><h3>Everything else works</h3><p>Only the exact homepage feed is blocked. Search, watch pages, subscriptions and history are untouched.</p></div>
+    <div class="cell"><div class="ic">⏻</div><h3>Pause in one click</h3><p>Want the feed for a minute? Flip the toggle in the toolbar popup. A counter shows how often it sent you back.</p></div>
+    <div class="cell"><div class="ic">⦸</div><h3>Zero tracking</h3><p>No analytics, no accounts, no servers. Your settings live in Chrome sync storage and never leave your browser.</p></div>
+    <div class="cell"><div class="ic">⚡</div><h3>Instant & weightless</h3><p>Plain JavaScript, no frameworks, no background polling. It redirects before the page paints, so there's no flicker.</p></div>
+    <div class="cell"><div class="ic">⤢</div><h3>Syncs across devices</h3><p>Set your redirect URL once. It follows you to every Chrome browser you're signed into.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="reveal"><span class="kicker">Setup takes 20 seconds</span>
+  <h2 class="h2">Three steps. No rabbit-hole.</h2></div>
+  <div class="steps reveal">
+    <div class="step"><div class="n">01</div><h3>Add to Chrome</h3><p>Install from the Chrome Web Store. The icon appears in your toolbar.</p></div>
+    <div class="step"><div class="n">02</div><h3>Pick a destination</h3><p>Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view.</p></div>
+    <div class="step"><div class="n">03</div><h3>Open YouTube</h3><p>Hit youtube.com and you land on your page instead of the feed. That's the whole thing.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="reveal"><span class="kicker">Questions</span><h2 class="h2">Good to know.</h2>
+  <div class="faq">
+    <details class="q"><summary>How do I block the YouTube homepage feed?<span class="pl">+</span></summary><p>Install the extension and it blocks the feed automatically: the moment you open youtube.com, it redirects you to a page you choose, before the feed ever renders. Search and videos keep working.</p></details>
+    <details class="q"><summary>Does it stop endless scrolling and hide recommendations?<span class="pl">+</span></summary><p>Yes. By removing the home feed entirely — the source of infinite scroll, Shorts and personalised recommendations — there's nothing left to doom-scroll.</p></details>
+    <details class="q"><summary>Can I redirect to my task list or Todoist?<span class="pl">+</span></summary><p>Yes. Point it at any URL — your task list, calendar, dashboard or a blank tab. The default is your Todoist Today view, changeable in one click.</p></details>
+    <details class="q"><summary>Does it collect or send my data?<span class="pl">+</span></summary><p>Never. There's no tracking, no analytics and no accounts. Your redirect URL is stored only in Chrome's sync storage. The full source is on GitHub.</p></details>
+  </div></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="final reveal"><div class="in-c">
+    <span class="kicker">Reclaim the tab</span>
+    <h2>Stop scrolling. Start doing.</h2>
+    <a class="btn" href="#" style="font-size:16px;padding:14px 26px">Add to Chrome — it's free →</a>
+  </div></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>YouTube Home Blocker — Redirect &amp; Focus · MIT licensed</span>
+  <span><a href="#">GitHub</a> · Iurii Rogulia</span>
+</div></footer>
+
+<script>
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

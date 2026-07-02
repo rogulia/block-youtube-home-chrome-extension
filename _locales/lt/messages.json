@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — susitelkite ties savo užduotimis"
+  },
+  "extDescription": {
+    "message": "Blokuokite YouTube pradžios srautą ir nukreipkite jį į bet kurį URL. Baikite begalinį slinkimą — paieška ir vaizdo įrašai veikia."
+  },
+  "toggleOn": {
+    "message": "Nukreipiamas pradžios srautas"
+  },
+  "toggleOff": {
+    "message": "Pristabdyta — srautas leidžiamas"
+  },
+  "labelRedirectTo": {
+    "message": "Nukreipti YouTube pradžią į"
+  },
+  "hintInvalidUrl": {
+    "message": "Įveskite galiojantį http(s) URL."
+  },
+  "btnSave": {
+    "message": "Išsaugoti"
+  },
+  "btnSaved": {
+    "message": "Išsaugota ✓"
+  },
+  "statZero": {
+    "message": "Atidarykite youtube.com ir pamatysite, kaip veikia."
+  },
+  "statCount": {
+    "message": "Grąžinta į susikaupimą: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Kūrėjas:"
+  }
+}

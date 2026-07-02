@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — โฟกัสกับงานของคุณ"
+  },
+  "extDescription": {
+    "message": "บล็อกฟีดหน้าแรกของ YouTube และเปลี่ยนเส้นทางไปยัง URL ใดก็ได้ หยุดการเลื่อนดูไม่รู้จบ — การค้นหาและวิดีโอยังใช้งานได้ตามปกติ"
+  },
+  "toggleOn": {
+    "message": "กำลังเปลี่ยนเส้นทางฟีดหน้าแรก"
+  },
+  "toggleOff": {
+    "message": "หยุดชั่วคราว — อนุญาตให้แสดงฟีด"
+  },
+  "labelRedirectTo": {
+    "message": "เปลี่ยนเส้นทางหน้าแรก YouTube ไปยัง"
+  },
+  "hintInvalidUrl": {
+    "message": "ป้อน URL http(s) ที่ถูกต้อง"
+  },
+  "btnSave": {
+    "message": "บันทึก"
+  },
+  "btnSaved": {
+    "message": "บันทึกแล้ว ✓"
+  },
+  "statZero": {
+    "message": "เปิด youtube.com เพื่อดูการทำงาน"
+  },
+  "statCount": {
+    "message": "พากลับมาโฟกัส: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "นักพัฒนา:"
+  }
+}

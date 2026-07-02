@@ -1,0 +1,93 @@
+{
+  "langName": "Română",
+  "dir": "ltr",
+  "meta": {
+    "title": "Blochează feedul paginii principale YouTube — Redirecționează și rămâi concentrat",
+    "description": "Extensie Chrome gratuită care blochează feedul paginii principale YouTube și îl redirecționează către orice URL. Oprește derularea nesfârșită și recomandările — căutarea și videoclipurile funcționează în continuare.",
+    "keywords": "blochează pagina principală youtube, elimină feedul youtube, blocare distrageri youtube, oprește recomandările youtube, extensie concentrare youtube, ascunde feedul de start youtube, redirecționează pagina principală youtube",
+    "ogTitle": "Blochează feedul paginii principale YouTube — Redirecționează și rămâi concentrat",
+    "ogDescription": "Blochează feedul paginii principale YouTube și redirecționează-l către orice URL. Oprește derularea nesfârșită — căutarea și videoclipurile funcționează în continuare.",
+    "twitterTitle": "Blochează feedul paginii principale YouTube — Redirecționează și concentrează-te",
+    "twitterDescription": "Blochează feedul paginii principale YouTube și redirecționează-l către orice URL. Oprește derularea nesfârșită — căutarea și videoclipurile funcționează în continuare.",
+    "schemaDescription": "O extensie Chrome care blochează feedul paginii principale YouTube și îl redirecționează către orice URL alegi, astfel încât să eviți recomandările nesfârșite, în timp ce căutarea și paginile video funcționează în continuare."
+  },
+  "switcherLabel": "Limbă",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Adaugă în Chrome"
+  },
+  "hero": {
+    "eyebrow": "Gratuit · Manifest V3 · Fără urmărire",
+    "h1_before": "Blochează feedul paginii principale YouTube — ",
+    "h1_em": "păstrează",
+    "h1_after": " căutarea și videoclipurile.",
+    "lede": "Feedul paginii principale este cea mai mare pierdere de timp de pe YouTube. Această extensie redirecționează youtube.com către orice pagină alegi — sarcinile tale, calendarul tău, o filă goală — chiar în momentul în care se încarcă. Căutarea și videoclipurile funcționează exact ca înainte.",
+    "ctaPrimary": "Adaugă în Chrome — e gratuit →",
+    "ctaGhost": "Vezi sursa pe GitHub",
+    "trust": [
+      { "num": "0", "label": "date colectate" },
+      { "num": "0", "label": "conturi necesare" },
+      { "num": "1 clic", "label": "comutator pornit/oprit" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — feed principal",
+    "tagAfter": "youtube.com — după",
+    "cardTitle": "Astăzi",
+    "tasks": [
+      "Finalizează ciorna propunerii",
+      "Verifică pull request-ul",
+      "Sună la dentist"
+    ]
+  },
+  "demo": {
+    "kicker": "Vezi cum funcționează",
+    "h2": "Deschide YouTube, ajungi pe lista ta.",
+    "lede": "Blochează feedul paginii principale YouTube la document_start — înainte ca feedul să fie afișat. Fără sclipiri de recomandări, fără derulare nesfârșită, fără tentație."
+  },
+  "features": {
+    "kicker": "De ce o instalează oamenii",
+    "h2": "Chirurgical, nu cu barosul.",
+    "items": [
+      { "icon": "↳", "title": "Redirecționează oriunde", "desc": "Trimite pagina principală către orice URL — Todoist, Google Calendar, Notion, o pagină goală. Tu decizi unde începe concentrarea." },
+      { "icon": "✓", "title": "Restul funcționează în continuare", "desc": "Doar feedul exact al paginii principale este blocat. Căutarea, paginile video, abonamentele și istoricul rămân complet neatinse." },
+      { "icon": "⏻", "title": "Pauză dintr-un clic", "desc": "Vrei feedul pentru un minut? Comută butonul din fereastra pop-up din bara de instrumente. Un contor arată de câte ori te-a readus la concentrare." },
+      { "icon": "⦸", "title": "Zero urmărire", "desc": "Fără analize, fără conturi, fără servere. Setările tale trăiesc în stocarea sincronizată Chrome și nu părăsesc niciodată browserul." },
+      { "icon": "⚡", "title": "Instantaneu și fără greutate", "desc": "JavaScript simplu, fără framework-uri, fără interogări în fundal. Redirecționează înainte ca pagina să fie desenată, deci nu există pâlpâire." },
+      { "icon": "⤢", "title": "Se sincronizează pe dispozitive", "desc": "Setează o dată URL-ul de redirecționare. Te însoțește pe fiecare browser Chrome în care ești conectat." }
+    ]
+  },
+  "how": {
+    "kicker": "Configurarea durează 20 de secunde",
+    "h2": "Trei pași. Fără labirint de configurări.",
+    "steps": [
+      { "title": "Adaugă în Chrome", "desc": "Instalează din Chrome Web Store. Pictograma apare în bara de instrumente." },
+      { "title": "Alege o destinație", "desc": "Apasă pe pictogramă și tastează URL-ul pe care ai prefera să-l vezi. Implicit, vizualizarea Astăzi din Todoist." },
+      { "title": "Deschide YouTube", "desc": "Intră pe youtube.com și ajungi pe pagina ta în loc de feed. Asta e tot." }
+    ]
+  },
+  "faq": {
+    "kicker": "Întrebări",
+    "h2": "Bine de știut.",
+    "items": [
+      { "q": "Cum blochez feedul paginii principale YouTube?", "a": "Instalează extensia și ea blochează feedul paginii principale YouTube automat: în momentul în care deschizi youtube.com, te redirecționează către o pagină aleasă de tine, înainte ca feedul să fie afișat. Nu ai nimic de configurat — iar căutarea și videoclipurile funcționează în continuare." },
+      { "q": "Oprește derularea nesfârșită și ascunde recomandările YouTube?", "a": "Da. Eliminând complet feedul principal — sursa derulării infinite, a Shorts-urilor și a recomandărilor personalizate — nu mai rămâne nimic de derulat compulsiv. Vezi YouTube doar când cauți sau deschizi în mod deliberat un videoclip." },
+      { "q": "Pot redirecționa pagina principală YouTube către lista mea de sarcini sau către Todoist?", "a": "Da. Îndreapt-o către orice URL — lista ta de sarcini, calendarul, tabloul de bord sau o filă goală. Redirecționarea implicită este vizualizarea Astăzi din Todoist și o poți schimba dintr-un clic din fereastra pop-up a barei de instrumente." },
+      { "q": "Cu ce diferă asta de Unhook sau de extensiile care ascund feedul?", "a": "Blocantele de feed ascund elemente de pe pagina principală după ce aceasta se încarcă. Aceasta redirecționează pagina principală în întregime, astfel încât feedul să nu se încarce deloc — dar lasă restul YouTube (căutare, videoclipuri, abonamente) complet neatins." },
+      { "q": "Blochează asta tot YouTube?", "a": "Nu. Redirecționează doar feedul paginii principale de pe youtube.com. Căutarea, paginile video individuale, abonamentele, istoricul și canalele funcționează exact ca de obicei." },
+      { "q": "Va încetini YouTube?", "a": "Nu. Sunt câțiva kilobiți de JavaScript simplu, fără proces în fundal. Redirecționarea rulează înainte ca pagina să fie afișată, așa că nici măcar nu vezi feedul încărcându-se." },
+      { "q": "Funcționează pe Chrome, Edge și Brave?", "a": "Da. Este o extensie Manifest V3 creată pentru Chrome și rulează pe orice browser Chromium — inclusiv Microsoft Edge, Brave, Arc și Opera." },
+      { "q": "Colectează sau trimite datele mele?", "a": "Niciodată. Nu există urmărire, nici analize, nici conturi. URL-ul tău de redirecționare este stocat doar în stocarea sincronizată Chrome și nu părăsește niciodată browserul. Sursa completă este pe GitHub." },
+      { "q": "Ce fac dacă vreau feedul înapoi temporar?", "a": "Deschide fereastra pop-up și comută butonul pornit/oprit. Redirecționarea se întrerupe până când o repornești — fără să fie nevoie de dezinstalare." }
+    ]
+  },
+  "final": {
+    "kicker": "Recuperează-ți fila",
+    "h2": "Nu mai derula. Începe să acționezi."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Licențiat MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

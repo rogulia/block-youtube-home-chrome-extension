@@ -1,0 +1,93 @@
+{
+  "langName": "Bahasa Melayu",
+  "dir": "ltr",
+  "meta": {
+    "title": "Sekat Suapan Laman Utama YouTube — Ubah Hala & Kekal Fokus",
+    "description": "Sambungan Chrome percuma yang menyekat suapan laman utama YouTube dan mengubah halanya ke mana-mana URL. Hentikan tatal tanpa henti dan cadangan — carian dan video terus berfungsi.",
+    "keywords": "sekat laman utama youtube, buang suapan youtube, penyekat gangguan youtube, hentikan cadangan youtube, sambungan fokus youtube, sembunyi suapan utama youtube, ubah hala laman utama youtube",
+    "ogTitle": "Sekat Suapan Laman Utama YouTube — Ubah Hala & Kekal Fokus",
+    "ogDescription": "Sekat suapan laman utama YouTube dan ubah halanya ke mana-mana URL. Hentikan tatal tanpa henti — carian dan video terus berfungsi.",
+    "twitterTitle": "Sekat Suapan Laman Utama YouTube — Ubah Hala & Fokus",
+    "twitterDescription": "Sekat suapan laman utama YouTube dan ubah halanya ke mana-mana URL. Hentikan tatal tanpa henti — carian dan video terus berfungsi.",
+    "schemaDescription": "Sambungan Chrome yang menyekat suapan laman utama YouTube dan mengubah halanya ke mana-mana URL pilihan anda, supaya anda melangkau cadangan tanpa henti sementara carian dan halaman video terus berfungsi."
+  },
+  "switcherLabel": "Bahasa",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Tambah ke Chrome"
+  },
+  "hero": {
+    "eyebrow": "Percuma · Manifest V3 · Tiada penjejakan",
+    "h1_before": "Sekat suapan laman utama YouTube — ",
+    "h1_em": "kekalkan",
+    "h1_after": " carian dan video.",
+    "lede": "Suapan laman utama ialah pembazir masa terbesar di YouTube. Sambungan ini mengubah hala youtube.com ke mana-mana halaman pilihan anda — tugasan anda, kalendar anda, tab kosong — sebaik sahaja ia dimuatkan. Carian dan video berfungsi seperti biasa.",
+    "ctaPrimary": "Tambah ke Chrome — ia percuma →",
+    "ctaGhost": "Lihat sumber di GitHub",
+    "trust": [
+      { "num": "0", "label": "data dikumpul" },
+      { "num": "0", "label": "akaun diperlukan" },
+      { "num": "1-klik", "label": "togol hidup/mati" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — suapan utama",
+    "tagAfter": "youtube.com — selepas",
+    "cardTitle": "Hari Ini",
+    "tasks": [
+      "Siapkan draf cadangan",
+      "Semak pull request",
+      "Telefon doktor gigi"
+    ]
+  },
+  "demo": {
+    "kicker": "Lihat ia berfungsi",
+    "h2": "Buka YouTube, tiba di senarai anda.",
+    "lede": "Ia menyekat suapan laman utama YouTube pada document_start — sebelum suapan itu dipaparkan. Tiada kilasan cadangan, tiada tatal tanpa henti, tiada godaan."
+  },
+  "features": {
+    "kicker": "Mengapa orang memasangnya",
+    "h2": "Tepat, bukan tukul godam.",
+    "items": [
+      { "icon": "↳", "title": "Ubah hala ke mana-mana", "desc": "Hantar laman utama ke mana-mana URL — Todoist, Google Calendar, Notion, halaman kosong. Anda yang tentukan di mana fokus bermula." },
+      { "icon": "✓", "title": "Segala-galanya lain masih berfungsi", "desc": "Hanya suapan laman utama sahaja yang disekat. Carian, halaman tontonan, langganan dan sejarah kekal tidak tersentuh sepenuhnya." },
+      { "icon": "⏻", "title": "Jeda dalam satu klik", "desc": "Mahukan suapan seketika? Tukar togol dalam pop timbul bar alat. Pembilang menunjukkan berapa kerap ia mengembalikan anda kepada fokus." },
+      { "icon": "⦸", "title": "Sifar penjejakan", "desc": "Tiada analitik, tiada akaun, tiada pelayan. Tetapan anda berada dalam storan penyegerakan Chrome dan tidak pernah meninggalkan pelayar anda." },
+      { "icon": "⚡", "title": "Segera & ringan", "desc": "JavaScript biasa, tiada rangka kerja, tiada tinjauan latar belakang. Ia mengubah hala sebelum halaman dilukis, jadi tiada kelipan." },
+      { "icon": "⤢", "title": "Segerak merentas peranti", "desc": "Tetapkan URL ubah hala anda sekali sahaja. Ia mengikut anda ke setiap pelayar Chrome yang anda log masuk." }
+    ]
+  },
+  "how": {
+    "kicker": "Persediaan mengambil 20 saat",
+    "h2": "Tiga langkah. Tiada lubang tikus konfigurasi.",
+    "steps": [
+      { "title": "Tambah ke Chrome", "desc": "Pasang daripada Chrome Web Store. Ikon muncul di bar alat anda." },
+      { "title": "Pilih destinasi", "desc": "Klik ikon, taip URL yang anda lebih suka lihat. Lalai kepada paparan Todoist Today anda." },
+      { "title": "Buka YouTube", "desc": "Layari youtube.com dan anda tiba di halaman anda, bukan suapan. Itu sahaja keseluruhannya." }
+    ]
+  },
+  "faq": {
+    "kicker": "Soalan",
+    "h2": "Baik untuk diketahui.",
+    "items": [
+      { "q": "Bagaimana saya menyekat suapan laman utama YouTube?", "a": "Pasang sambungan ini dan ia menyekat suapan laman utama YouTube secara automatik: saat anda membuka youtube.com, ia mengubah hala anda ke halaman pilihan anda, sebelum suapan itu dipaparkan. Tiada apa-apa untuk dikonfigurasi — dan carian serta video terus berfungsi." },
+      { "q": "Adakah ia menghentikan tatal tanpa henti dan menyembunyikan cadangan YouTube?", "a": "Ya. Dengan membuang suapan utama sepenuhnya — sumber tatal tak terhingga, Shorts dan cadangan diperibadikan — tiada apa lagi untuk ditatal tanpa henti. Anda hanya melihat YouTube apabila anda dengan sengaja mencari atau membuka video." },
+      { "q": "Bolehkah saya mengubah hala laman utama YouTube ke senarai tugasan atau Todoist saya?", "a": "Ya. Halakan ke mana-mana URL — senarai tugasan, kalendar, papan pemuka atau tab kosong anda. Ubah hala lalai ialah paparan Todoist Today anda, dan anda boleh mengubahnya dalam satu klik dari pop timbul bar alat." },
+      { "q": "Bagaimana ia berbeza daripada Unhook atau sambungan penyembunyi suapan?", "a": "Penyekat suapan menyembunyikan elemen pada laman utama selepas ia dimuatkan. Yang ini mengubah hala laman utama sepenuhnya, jadi suapan tidak pernah dimuatkan langsung — namun membiarkan seluruh YouTube (carian, video, langganan) tidak tersentuh sepenuhnya." },
+      { "q": "Adakah ini menyekat keseluruhan YouTube?", "a": "Tidak. Ia hanya mengubah hala suapan laman utama di youtube.com. Carian, halaman video individu, langganan, sejarah dan saluran semuanya terus berfungsi seperti biasa." },
+      { "q": "Adakah ia melambatkan YouTube?", "a": "Tidak. Ia hanya beberapa kilobait JavaScript biasa tanpa proses latar belakang. Ubah hala berjalan sebelum halaman dipaparkan, jadi anda tidak pernah melihat suapan dimuatkan." },
+      { "q": "Adakah ia berfungsi pada Chrome, Edge dan Brave?", "a": "Ya. Ia sambungan Manifest V3 yang dibina untuk Chrome, dan ia berjalan pada mana-mana pelayar Chromium — termasuk Microsoft Edge, Brave, Arc dan Opera." },
+      { "q": "Adakah ia mengumpul atau menghantar data saya?", "a": "Tidak sekali-kali. Tiada penjejakan, tiada analitik dan tiada akaun. URL ubah hala anda disimpan hanya dalam storan penyegerakan Chrome dan tidak pernah meninggalkan pelayar anda. Sumber penuh ada di GitHub." },
+      { "q": "Bagaimana jika saya mahu suapan kembali buat sementara?", "a": "Buka pop timbul dan tukar suis hidup/mati. Ubah hala dijeda sehingga anda menghidupkannya semula — tiada nyahpasang diperlukan." }
+    ]
+  },
+  "final": {
+    "kicker": "Tuntut semula tab itu",
+    "h2": "Berhenti menatal. Mula bertindak."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Dilesenkan MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

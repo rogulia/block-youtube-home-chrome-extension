@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — зосередься на своїх завданнях"
+  },
+  "extDescription": {
+    "message": "Блокуйте головну стрічку YouTube і перенаправляйте її на будь-який URL. Досить безкінечного гортання — пошук і відео працюють."
+  },
+  "toggleOn": {
+    "message": "Перенаправлення головної стрічки"
+  },
+  "toggleOff": {
+    "message": "Призупинено — стрічку дозволено"
+  },
+  "labelRedirectTo": {
+    "message": "Перенаправляти головну YouTube на"
+  },
+  "hintInvalidUrl": {
+    "message": "Введіть коректну http(s) URL-адресу."
+  },
+  "btnSave": {
+    "message": "Зберегти"
+  },
+  "btnSaved": {
+    "message": "Збережено ✓"
+  },
+  "statZero": {
+    "message": "Відкрийте youtube.com, щоб побачити результат."
+  },
+  "statCount": {
+    "message": "Повернень до зосередження: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Розробник:"
+  }
+}

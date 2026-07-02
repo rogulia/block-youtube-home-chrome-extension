@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — keskendu oma ülesannetele"
+  },
+  "extDescription": {
+    "message": "Blokeeri YouTube'i avalehe voog ja suuna see mis tahes URL-ile. Lõpeta lõputu kerimine — otsing ja videod töötavad edasi."
+  },
+  "toggleOn": {
+    "message": "Avalehe voo ümbersuunamine"
+  },
+  "toggleOff": {
+    "message": "Peatatud — voog on lubatud"
+  },
+  "labelRedirectTo": {
+    "message": "Suuna YouTube'i avaleht aadressile"
+  },
+  "hintInvalidUrl": {
+    "message": "Sisesta kehtiv http(s) URL."
+  },
+  "btnSave": {
+    "message": "Salvesta"
+  },
+  "btnSaved": {
+    "message": "Salvestatud ✓"
+  },
+  "statZero": {
+    "message": "Ava youtube.com, et näha, kuidas see töötab."
+  },
+  "statCount": {
+    "message": "Tagasi fookusesse suunatud: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Arendaja:"
+  }
+}

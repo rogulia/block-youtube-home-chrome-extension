@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — התמקדו במשימות שלכם"
+  },
+  "extDescription": {
+    "message": "חסמו את פיד דף הבית של YouTube והפנו אותו לכל כתובת URL. די לגלילה אינסופית — החיפוש והסרטונים ממשיכים לעבוד."
+  },
+  "toggleOn": {
+    "message": "מפנה את פיד דף הבית"
+  },
+  "toggleOff": {
+    "message": "מושהה — הפיד מותר"
+  },
+  "labelRedirectTo": {
+    "message": "הפניית דף הבית של YouTube אל"
+  },
+  "hintInvalidUrl": {
+    "message": "הזינו כתובת http(s) תקינה."
+  },
+  "btnSave": {
+    "message": "שמירה"
+  },
+  "btnSaved": {
+    "message": "נשמר ✓"
+  },
+  "statZero": {
+    "message": "פתחו את youtube.com כדי לראות את זה פועל."
+  },
+  "statCount": {
+    "message": "חזרות למיקוד: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "מפתח:"
+  }
+}

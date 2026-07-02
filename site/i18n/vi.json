@@ -1,0 +1,93 @@
+{
+  "langName": "Tiếng Việt",
+  "dir": "ltr",
+  "meta": {
+    "title": "Chặn bảng tin trang chủ YouTube — Chuyển hướng & Tập trung",
+    "description": "Tiện ích Chrome miễn phí giúp chặn bảng tin trang chủ YouTube và chuyển hướng nó đến bất kỳ URL nào. Ngừng lướt vô tận và bớt gợi ý — tìm kiếm và video vẫn hoạt động.",
+    "keywords": "chặn trang chủ youtube, gỡ bảng tin youtube, chặn xao nhãng youtube, ngừng gợi ý youtube, tiện ích tập trung youtube, ẩn bảng tin trang chủ youtube, chuyển hướng trang chủ youtube",
+    "ogTitle": "Chặn bảng tin trang chủ YouTube — Chuyển hướng & Tập trung",
+    "ogDescription": "Chặn bảng tin trang chủ YouTube và chuyển hướng nó đến bất kỳ URL nào. Ngừng lướt vô tận — tìm kiếm và video vẫn hoạt động.",
+    "twitterTitle": "Chặn bảng tin trang chủ YouTube — Chuyển hướng & Tập trung",
+    "twitterDescription": "Chặn bảng tin trang chủ YouTube và chuyển hướng nó đến bất kỳ URL nào. Ngừng lướt vô tận — tìm kiếm và video vẫn hoạt động.",
+    "schemaDescription": "Một tiện ích Chrome chặn bảng tin trang chủ YouTube và chuyển hướng nó đến bất kỳ URL nào bạn chọn, để bạn bỏ qua những gợi ý vô tận trong khi tìm kiếm và trang video vẫn hoạt động."
+  },
+  "switcherLabel": "Ngôn ngữ",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Thêm vào Chrome"
+  },
+  "hero": {
+    "eyebrow": "Miễn phí · Manifest V3 · Không theo dõi",
+    "h1_before": "Chặn bảng tin trang chủ YouTube — ",
+    "h1_em": "giữ lại",
+    "h1_after": " tìm kiếm và video.",
+    "lede": "Bảng tin trang chủ là thứ ngốn thời gian nhất trên YouTube. Tiện ích này chuyển hướng youtube.com đến trang bạn chọn — công việc, lịch, hay một tab trống — ngay khi trang vừa tải. Tìm kiếm và video vẫn hoạt động y như trước.",
+    "ctaPrimary": "Thêm vào Chrome — miễn phí →",
+    "ctaGhost": "Xem mã nguồn trên GitHub",
+    "trust": [
+      { "num": "0", "label": "dữ liệu thu thập" },
+      { "num": "0", "label": "tài khoản cần có" },
+      { "num": "1-nhấp", "label": "công tắc bật/tắt" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — bảng tin trang chủ",
+    "tagAfter": "youtube.com — sau khi",
+    "cardTitle": "Hôm nay",
+    "tasks": [
+      "Hoàn thành bản nháp đề xuất",
+      "Duyệt pull request",
+      "Gọi cho nha sĩ"
+    ]
+  },
+  "demo": {
+    "kicker": "Xem nó hoạt động",
+    "h2": "Mở YouTube, mở ra danh sách của bạn.",
+    "lede": "Nó chặn bảng tin trang chủ YouTube tại document_start — trước khi bảng tin kịp hiển thị. Không thoáng thấy gợi ý, không lướt vô tận, không cám dỗ."
+  },
+  "features": {
+    "kicker": "Vì sao mọi người cài đặt",
+    "h2": "Chính xác, không đập phá.",
+    "items": [
+      { "icon": "↳", "title": "Chuyển hướng đến bất cứ đâu", "desc": "Đưa trang chủ đến bất kỳ URL nào — Todoist, Google Calendar, Notion, một trang trống. Bạn quyết định nơi sự tập trung bắt đầu." },
+      { "icon": "✓", "title": "Mọi thứ khác vẫn hoạt động", "desc": "Chỉ đúng bảng tin trang chủ bị chặn. Tìm kiếm, trang xem, kênh đăng ký và lịch sử hoàn toàn không bị đụng đến." },
+      { "icon": "⏻", "title": "Tạm dừng bằng một nhấp", "desc": "Muốn xem bảng tin một chút? Gạt công tắc trong cửa sổ bật lên trên thanh công cụ. Bộ đếm cho thấy nó đã đưa bạn về tập trung bao nhiêu lần." },
+      { "icon": "⦸", "title": "Không theo dõi", "desc": "Không phân tích, không tài khoản, không máy chủ. Cài đặt của bạn nằm trong bộ nhớ đồng bộ của Chrome và không bao giờ rời khỏi trình duyệt." },
+      { "icon": "⚡", "title": "Tức thì & nhẹ tênh", "desc": "JavaScript thuần, không framework, không thăm dò nền. Nó chuyển hướng trước khi trang được vẽ, nên không có nhấp nháy." },
+      { "icon": "⤢", "title": "Đồng bộ trên mọi thiết bị", "desc": "Đặt URL chuyển hướng một lần. Nó theo bạn đến mọi trình duyệt Chrome mà bạn đã đăng nhập." }
+    ]
+  },
+  "how": {
+    "kicker": "Thiết lập mất 20 giây",
+    "h2": "Ba bước. Không lạc vào mê cung cấu hình.",
+    "steps": [
+      { "title": "Thêm vào Chrome", "desc": "Cài từ Chrome Web Store. Biểu tượng xuất hiện trên thanh công cụ của bạn." },
+      { "title": "Chọn điểm đến", "desc": "Nhấp vào biểu tượng, nhập URL bạn muốn thấy hơn. Mặc định là chế độ xem Todoist Hôm nay của bạn." },
+      { "title": "Mở YouTube", "desc": "Truy cập youtube.com và bạn mở ra trang của mình thay vì bảng tin. Chỉ có vậy thôi." }
+    ]
+  },
+  "faq": {
+    "kicker": "Câu hỏi",
+    "h2": "Điều nên biết.",
+    "items": [
+      { "q": "Làm sao để chặn bảng tin trang chủ YouTube?", "a": "Cài tiện ích và nó tự động chặn bảng tin trang chủ YouTube: ngay khi bạn mở youtube.com, nó chuyển hướng bạn đến trang bạn chọn, trước khi bảng tin kịp hiển thị. Không cần cấu hình gì — và tìm kiếm cùng video vẫn hoạt động." },
+      { "q": "Nó có ngừng lướt vô tận và ẩn gợi ý YouTube không?", "a": "Có. Bằng cách loại bỏ hoàn toàn bảng tin trang chủ — nguồn gốc của cuộn vô hạn, Shorts và gợi ý cá nhân hóa — chẳng còn gì để lướt trong vô thức. Bạn chỉ thấy YouTube khi chủ động tìm kiếm hoặc mở một video." },
+      { "q": "Tôi có thể chuyển hướng trang chủ YouTube đến danh sách công việc hay Todoist không?", "a": "Có. Trỏ nó đến bất kỳ URL nào — danh sách công việc, lịch, bảng điều khiển hay một tab trống. Chuyển hướng mặc định là chế độ xem Todoist Hôm nay, và bạn có thể đổi bằng một nhấp từ cửa sổ bật lên trên thanh công cụ." },
+      { "q": "Cái này khác gì so với Unhook hay các tiện ích ẩn bảng tin?", "a": "Các tiện ích chặn bảng tin ẩn phần tử trên trang chủ sau khi nó tải xong. Cái này chuyển hướng trang chủ đi hẳn, nên bảng tin không bao giờ tải — nhưng vẫn giữ nguyên phần còn lại của YouTube (tìm kiếm, video, kênh đăng ký)." },
+      { "q": "Cái này có chặn toàn bộ YouTube không?", "a": "Không. Nó chỉ chuyển hướng bảng tin trang chủ tại youtube.com. Tìm kiếm, các trang video riêng lẻ, kênh đăng ký, lịch sử và kênh đều hoạt động bình thường." },
+      { "q": "Nó có làm YouTube chậm đi không?", "a": "Không. Nó chỉ là vài kilobyte JavaScript thuần, không có tiến trình nền. Việc chuyển hướng chạy trước khi trang hiển thị, nên bạn thậm chí không bao giờ thấy bảng tin tải." },
+      { "q": "Nó có chạy trên Chrome, Edge và Brave không?", "a": "Có. Đây là tiện ích Manifest V3 dựng cho Chrome, và nó chạy trên mọi trình duyệt Chromium — bao gồm Microsoft Edge, Brave, Arc và Opera." },
+      { "q": "Nó có thu thập hay gửi dữ liệu của tôi không?", "a": "Không bao giờ. Không theo dõi, không phân tích và không tài khoản. URL chuyển hướng của bạn chỉ được lưu trong bộ nhớ đồng bộ của Chrome và không bao giờ rời khỏi trình duyệt. Toàn bộ mã nguồn có trên GitHub." },
+      { "q": "Nếu tôi muốn lấy lại bảng tin tạm thời thì sao?", "a": "Mở cửa sổ bật lên và gạt công tắc bật/tắt. Việc chuyển hướng tạm dừng cho đến khi bạn bật lại — không cần gỡ cài đặt." }
+    ]
+  },
+  "final": {
+    "kicker": "Giành lại tab",
+    "h2": "Ngừng lướt. Bắt đầu làm."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · Giấy phép MIT",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

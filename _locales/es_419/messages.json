@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — concéntrate en tus tareas"
+  },
+  "extDescription": {
+    "message": "Bloquea el feed de inicio de YouTube y redirígelo a cualquier URL. Se acabó el scroll infinito: búsqueda y videos siguen activos."
+  },
+  "toggleOn": {
+    "message": "Redirigiendo el feed de inicio"
+  },
+  "toggleOff": {
+    "message": "En pausa: el feed está permitido"
+  },
+  "labelRedirectTo": {
+    "message": "Redirigir el inicio de YouTube a"
+  },
+  "hintInvalidUrl": {
+    "message": "Ingresa una URL http(s) válida."
+  },
+  "btnSave": {
+    "message": "Guardar"
+  },
+  "btnSaved": {
+    "message": "Guardado ✓"
+  },
+  "statZero": {
+    "message": "Abre youtube.com para verlo funcionar."
+  },
+  "statCount": {
+    "message": "De vuelta al enfoque: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Desarrollador:"
+  }
+}

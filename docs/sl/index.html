@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="sl" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
+    <title>Blokirajte vir domače strani YouTuba — ohranite iskanje in videoposnetke.</title>
+    <meta name="description" content="Brezplačna razširitev za Chrome, ki blokira vir domače strani YouTuba in ga preusmeri na poljuben URL. Ustavite neskončno drsenje in priporočila — iskanje in videoposnetki še naprej delujejo." />
+    <meta name="keywords" content="blokiraj domačo stran youtube, odstrani vir youtube, blokator motenj youtube, ustavi priporočila youtube, razširitev za osredotočenost youtube, skrij domači vir youtube, preusmeri domačo stran youtube" />
+    <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sl/" />
+    <meta name="theme-color" content="#eaf3ec" />
+    <link rel="icon" type="image/png" href="/block-youtube-home-chrome-extension/assets/icon-128.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Blokirajte vir domače strani YouTuba — preusmerite in ostanite osredotočeni" />
+    <meta property="og:description" content="Blokirajte vir domače strani YouTuba in ga preusmerite na poljuben URL. Ustavite neskončno drsenje — iskanje in videoposnetki še naprej delujejo." />
+    <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/sl/" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Blokirajte vir domače strani YouTuba — preusmerite in se osredotočite" />
+    <meta name="twitter:description" content="Blokirajte vir domače strani YouTuba in ga preusmerite na poljuben URL. Ustavite neskončno drsenje — iskanje in videoposnetki še naprej delujejo." />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+
+    <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
+    <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
+    <link rel="alternate" hreflang="ar" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ar/" />
+    <link rel="alternate" hreflang="bg" href="https://rogulia.github.io/block-youtube-home-chrome-extension/bg/" />
+    <link rel="alternate" hreflang="bn" href="https://rogulia.github.io/block-youtube-home-chrome-extension/bn/" />
+    <link rel="alternate" hreflang="ca" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ca/" />
+    <link rel="alternate" hreflang="cs" href="https://rogulia.github.io/block-youtube-home-chrome-extension/cs/" />
+    <link rel="alternate" hreflang="da" href="https://rogulia.github.io/block-youtube-home-chrome-extension/da/" />
+    <link rel="alternate" hreflang="de" href="https://rogulia.github.io/block-youtube-home-chrome-extension/de/" />
+    <link rel="alternate" hreflang="el" href="https://rogulia.github.io/block-youtube-home-chrome-extension/el/" />
+    <link rel="alternate" hreflang="en-AU" href="https://rogulia.github.io/block-youtube-home-chrome-extension/en-au/" />
+    <link rel="alternate" hreflang="en-GB" href="https://rogulia.github.io/block-youtube-home-chrome-extension/en-gb/" />
+    <link rel="alternate" hreflang="en-US" href="https://rogulia.github.io/block-youtube-home-chrome-extension/en-us/" />
+    <link rel="alternate" hreflang="es" href="https://rogulia.github.io/block-youtube-home-chrome-extension/es/" />
+    <link rel="alternate" hreflang="es-419" href="https://rogulia.github.io/block-youtube-home-chrome-extension/es-419/" />
+    <link rel="alternate" hreflang="et" href="https://rogulia.github.io/block-youtube-home-chrome-extension/et/" />
+    <link rel="alternate" hreflang="fa" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fa/" />
+    <link rel="alternate" hreflang="fi" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fi/" />
+    <link rel="alternate" hreflang="fil" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fil/" />
+    <link rel="alternate" hreflang="fr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/fr/" />
+    <link rel="alternate" hreflang="gu" href="https://rogulia.github.io/block-youtube-home-chrome-extension/gu/" />
+    <link rel="alternate" hreflang="he" href="https://rogulia.github.io/block-youtube-home-chrome-extension/he/" />
+    <link rel="alternate" hreflang="hi" href="https://rogulia.github.io/block-youtube-home-chrome-extension/hi/" />
+    <link rel="alternate" hreflang="hr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/hr/" />
+    <link rel="alternate" hreflang="hu" href="https://rogulia.github.io/block-youtube-home-chrome-extension/hu/" />
+    <link rel="alternate" hreflang="id" href="https://rogulia.github.io/block-youtube-home-chrome-extension/id/" />
+    <link rel="alternate" hreflang="it" href="https://rogulia.github.io/block-youtube-home-chrome-extension/it/" />
+    <link rel="alternate" hreflang="ja" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ja/" />
+    <link rel="alternate" hreflang="kn" href="https://rogulia.github.io/block-youtube-home-chrome-extension/kn/" />
+    <link rel="alternate" hreflang="ko" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ko/" />
+    <link rel="alternate" hreflang="lt" href="https://rogulia.github.io/block-youtube-home-chrome-extension/lt/" />
+    <link rel="alternate" hreflang="lv" href="https://rogulia.github.io/block-youtube-home-chrome-extension/lv/" />
+    <link rel="alternate" hreflang="ml" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ml/" />
+    <link rel="alternate" hreflang="mr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/mr/" />
+    <link rel="alternate" hreflang="ms" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ms/" />
+    <link rel="alternate" hreflang="nl" href="https://rogulia.github.io/block-youtube-home-chrome-extension/nl/" />
+    <link rel="alternate" hreflang="no" href="https://rogulia.github.io/block-youtube-home-chrome-extension/no/" />
+    <link rel="alternate" hreflang="pl" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pl/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pt-br/" />
+    <link rel="alternate" hreflang="pt-PT" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pt-pt/" />
+    <link rel="alternate" hreflang="ro" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ro/" />
+    <link rel="alternate" hreflang="ru" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ru/" />
+    <link rel="alternate" hreflang="sk" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sk/" />
+    <link rel="alternate" hreflang="sl" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sl/" />
+    <link rel="alternate" hreflang="sr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sr/" />
+    <link rel="alternate" hreflang="sv" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sv/" />
+    <link rel="alternate" hreflang="sw" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sw/" />
+    <link rel="alternate" hreflang="ta" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ta/" />
+    <link rel="alternate" hreflang="te" href="https://rogulia.github.io/block-youtube-home-chrome-extension/te/" />
+    <link rel="alternate" hreflang="th" href="https://rogulia.github.io/block-youtube-home-chrome-extension/th/" />
+    <link rel="alternate" hreflang="tr" href="https://rogulia.github.io/block-youtube-home-chrome-extension/tr/" />
+    <link rel="alternate" hreflang="uk" href="https://rogulia.github.io/block-youtube-home-chrome-extension/uk/" />
+    <link rel="alternate" hreflang="vi" href="https://rogulia.github.io/block-youtube-home-chrome-extension/vi/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://rogulia.github.io/block-youtube-home-chrome-extension/zh-cn/" />
+    <link rel="alternate" hreflang="zh-TW" href="https://rogulia.github.io/block-youtube-home-chrome-extension/zh-tw/" />
+    <link rel="alternate" hreflang="x-default" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "YouTube Home Blocker — Redirect & Focus",
+  "operatingSystem": "Chrome",
+  "applicationCategory": "BrowserApplication",
+  "description": "Razširitev za Chrome, ki blokira vir domače strani YouTuba in ga preusmeri na poljuben URL po vaši izbiri, tako da preskočite neskončna priporočila, medtem ko iskanje in strani z videoposnetki še naprej delujejo.",
+  "url": "https://rogulia.github.io/block-youtube-home-chrome-extension/",
+  "downloadUrl": "https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Iurii Rogulia",
+    "url": "https://iurii.rogulia.fi"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kako blokiram vir domače strani YouTuba?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Namestite razširitev in vir domače strani YouTuba samodejno blokira: v trenutku, ko odprete youtube.com, vas preusmeri na izbrano stran, preden se vir sploh izriše. Nič ni treba nastavljati — iskanje in videoposnetki pa še naprej delujejo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ali ustavi neskončno drsenje in skrije priporočila YouTuba?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. S popolno odstranitvijo domačega vira — vira neskončnega drsenja, Shorts in personaliziranih priporočil — ne ostane nič, kar bi brezciljno prebirali. YouTube vidite le, ko namerno iščete ali odprete videoposnetek."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ali lahko domačo stran YouTuba preusmerim na svoj seznam opravil ali Todoist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Usmerite jo na kateri koli URL — vaš seznam opravil, koledar, nadzorno ploščo ali prazen zavihek. Privzeta preusmeritev je vaš pogled Danes v Todoistu, spremenite pa jo lahko z enim klikom v pojavnem oknu v orodni vrstici."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kako se to razlikuje od Unhooka ali razširitev za skrivanje vira?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Blokatorji vira skrijejo elemente na domači strani, potem ko se naloži. Ta razširitev domačo stran v celoti preusmeri, tako da se vir sploh ne naloži — pri tem pa preostali del YouTuba (iskanje, videoposnetke, naročnine) pusti popolnoma nedotaknjen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ali to blokira celoten YouTube?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Preusmeri samo vir domače strani na youtube.com. Iskanje, posamezne strani z videoposnetki, naročnine, zgodovina in kanali delujejo natanko tako kot običajno."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ali bo upočasnil YouTube?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Gre za nekaj kilobajtov čistega JavaScripta brez procesa v ozadju. Preusmeritev se izvede, preden se stran izriše, tako da niti ne vidite, kako se vir nalaga."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ali deluje v Chromu, Edgu in Bravu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Gre za razširitev Manifest V3, izdelano za Chrome, in deluje v vsakem brskalniku Chromium — vključno z Microsoft Edge, Brave, Arc in Opera."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ali zbira ali pošilja moje podatke?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nikoli. Ni sledenja, ni analitike in ni računov. Vaš URL za preusmeritev je shranjen le v sinhroniziranem pomnilniku Chroma in nikoli ne zapusti vašega brskalnika. Celotna izvorna koda je na GitHubu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kaj če želim vir začasno nazaj?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Odprite pojavno okno in preklopite stikalo vklop/izklop. Preusmerjanje se ustavi, dokler ga znova ne vklopite — brez odstranjevanja."
+      }
+    }
+  ]
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+    :root {
+      --bg: #eaf3ec;
+      --paper: #ffffff;
+      --ink: #213029;
+      --muted: #617468;
+      --line: #dbeadf;
+      --green: #54a468;
+      --green-deep: #3a8250;
+      --green-soft: #e2f1e6;
+      --mint: #d3ebd9;
+      --sun: #f0bd58;
+      --disp: "Bricolage Grotesque", system-ui, sans-serif;
+      --sans: "Hanken Grotesk", system-ui, sans-serif;
+      --wrap: 1140px;
+      --r: 22px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+    a { color: inherit; text-decoration: none; }
+    ::selection { background: var(--mint); }
+    h1, h2, h3 { font-family: var(--disp); letter-spacing: -0.02em; line-height: 1.05; }
+    code {
+      font-family: var(--disp);
+      font-weight: 600;
+      color: var(--green-deep);
+      background: var(--green-soft);
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(700px 500px at 90% -5%, #d6ecdb 0, transparent 60%),
+        radial-gradient(600px 480px at 5% 90%, #e0f0e4 0, transparent 60%);
+    }
+
+    /* ---- nav ---- */
+    nav { position: sticky; top: 16px; z-index: 50; margin-top: 16px; }
+    nav .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 9px 9px 22px;
+      box-shadow: 0 10px 30px -18px rgba(33, 48, 41, 0.4);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--disp);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .brand img { width: 26px; height: 26px; display: block; }
+    .nav-r { display: flex; align-items: center; gap: 12px; }
+    .lang-switch { position: relative; font-size: 13.5px; font-weight: 600; }
+    .lang-switch select {
+      appearance: none;
+      -webkit-appearance: none;
+      font: inherit;
+      color: var(--muted);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 30px 9px 15px;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .lang-switch select:hover { border-color: var(--green); }
+    .lang-switch::after {
+      content: "▾";
+      position: absolute;
+      right: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    [dir="rtl"] .lang-switch select { padding: 9px 15px 9px 30px; }
+    [dir="rtl"] .lang-switch::after { right: auto; left: 13px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--green);
+      color: #fff;
+      transition: 0.22s;
+      box-shadow: 0 10px 24px -12px rgba(58, 130, 80, 0.8);
+    }
+    .btn:hover { background: var(--green-deep); transform: translateY(-2px); }
+    .btn.big { padding: 16px 30px; font-size: 16px; }
+    .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: none; font-weight: 600; }
+    .btn.ghost:hover { border-color: var(--green); color: var(--green-deep); transform: translateY(-2px); }
+
+    /* ---- hero ---- */
+    .hero { padding: 70px 0 40px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 50px; align-items: center; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+    .pill .d { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px var(--green-soft); }
+    .hero h1 { font-size: clamp(38px, 5.6vw, 62px); font-weight: 700; margin: 22px 0 0; max-width: 15ch; }
+    .hero h1 span { color: var(--green-deep); }
+    .hero .lede { font-size: 18.5px; color: var(--muted); max-width: 48ch; margin: 22px 0 0; }
+    .hero-cta { display: flex; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+    .trust { display: flex; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
+    .trust .chip { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; flex: 1; min-width: 120px; }
+    .trust .num { font-family: var(--disp); font-size: 26px; font-weight: 700; line-height: 1; }
+    .trust .lab { font-size: 12.5px; color: var(--muted); margin-top: 5px; }
+
+    /* ---- hero visual: floating cards ---- */
+    .stage { position: relative; height: 440px; }
+    .card {
+      position: absolute;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: 0 30px 60px -30px rgba(33, 48, 41, 0.5);
+    }
+    .card.feed { inset: 20px 90px 60px 0; padding: 16px; transform: rotate(-4deg); }
+    .card.feed .cap { font-size: 11.5px; color: var(--muted); margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
+    .card.feed .cap b { width: 8px; height: 8px; border-radius: 50%; background: #e2e8e4; box-shadow: 14px 0 0 #e2e8e4, 28px 0 0 #e2e8e4; }
+    .thumb { display: grid; grid-template-columns: 56px 1fr; gap: 10px; margin-bottom: 12px; filter: grayscale(1); opacity: 0.6; }
+    .thumb .t { height: 38px; border-radius: 8px; background: #e8eeea; }
+    .thumb .l { display: flex; flex-direction: column; gap: 7px; justify-content: center; }
+    .thumb .l i { height: 9px; border-radius: 5px; background: #eef3ef; display: block; }
+    .card.today { right: 0; top: 70px; width: 290px; padding: 22px; transform: rotate(5deg); z-index: 3; animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: rotate(5deg) translateY(0); } 50% { transform: rotate(5deg) translateY(-12px); } }
+    .card.today .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--green-soft);
+      color: var(--green-deep);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .card.today h4 { font-family: var(--disp); font-size: 20px; font-weight: 700; margin-bottom: 14px; }
+    .task { display: flex; align-items: center; gap: 12px; padding: 10px 0; font-size: 14.5px; border-bottom: 1px solid var(--line); }
+    .task:last-child { border-bottom: 0; }
+    .check { width: 22px; height: 22px; border-radius: 8px; background: var(--green); display: grid; place-items: center; flex: none; }
+    .check::after { content: ""; width: 9px; height: 5px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg); margin-top: -2px; }
+    .sun {
+      position: absolute;
+      top: -6px;
+      right: 14px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 35%, #f7d789, var(--sun));
+      box-shadow: 0 0 40px 6px rgba(240, 189, 88, 0.4);
+      z-index: 4;
+    }
+    .arrow { position: absolute; left: 150px; top: 150px; z-index: 2; color: var(--green); opacity: 0.55; }
+    [dir="rtl"] .arrow { transform: scaleX(-1); }
+
+    /* ---- reveal ---- */
+    .reveal { opacity: 0; transform: translateY(24px); transition: 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* ---- sections ---- */
+    section { padding: 66px 0; position: relative; }
+    .head { text-align: center; max-width: 620px; margin: 0 auto; }
+    .kicker { font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green-deep); font-weight: 700; }
+    .h2 { font-size: clamp(30px, 4.2vw, 44px); font-weight: 700; margin: 12px 0 0; }
+    .sec-lede { font-size: 17px; color: var(--muted); margin: 14px auto 0; max-width: 56ch; }
+
+    /* ---- demo: bare browser-window video; rounding + halo added at embed time ---- */
+    .demo-wrap { max-width: 900px; margin: 40px auto 0; position: relative; }
+    .demo-wrap::before {
+      content: "";
+      position: absolute;
+      inset: -34px -22px;
+      z-index: -1;
+      border-radius: 44px;
+      background: radial-gradient(58% 56% at 50% 46%, rgba(84, 164, 104, 0.22), transparent 72%);
+      filter: blur(10px);
+    }
+    .demo-frame { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 44px 84px -44px rgba(33, 48, 41, 0.5); }
+    .demo-frame video { width: 100%; height: auto; display: block; }
+
+    /* ---- features ---- */
+    .feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+    .fc { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; transition: 0.3s; }
+    .fc:hover { transform: translateY(-4px); box-shadow: 0 24px 44px -28px rgba(33, 48, 41, 0.45); border-color: var(--mint); }
+    .fc .ic {
+      width: 50px;
+      height: 50px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, var(--green-soft), var(--mint));
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      color: var(--green-deep);
+      margin-bottom: 16px;
+    }
+    .fc h3 { font-size: 19px; font-weight: 700; }
+    .fc p { font-size: 14.5px; color: var(--muted); margin-top: 8px; }
+
+    /* ---- how ---- */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+    .st { background: linear-gradient(160deg, #fff, var(--green-soft)); border: 1px solid var(--line); border-radius: var(--r); padding: 28px; }
+    .st .n {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--green);
+      color: #fff;
+      font-family: var(--disp);
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+    .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    .st p { font-size: 15px; color: var(--muted); }
+
+    /* ---- faq ---- */
+    .faq { max-width: 760px; margin: 36px auto 0; }
+    .q { background: #fff; border: 1px solid var(--line); border-radius: 16px; margin-bottom: 12px; padding: 4px 22px; transition: 0.25s; }
+    .q[open] { border-color: var(--mint); box-shadow: 0 16px 34px -26px rgba(33, 48, 41, 0.45); }
+    .q summary {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      font-family: var(--disp);
+      font-weight: 600;
+      font-size: 18px;
+      padding: 16px 0;
+      cursor: pointer;
+    }
+    .q summary::-webkit-details-marker { display: none; }
+    .q .pl { color: var(--green); flex: none; transition: 0.3s; font-family: var(--sans); }
+    .q[open] .pl { transform: rotate(45deg); }
+    .q p { font-size: 15.5px; color: var(--muted); padding: 0 0 18px; max-width: 66ch; }
+
+    /* ---- final ---- */
+    .final {
+      background: linear-gradient(150deg, var(--green), var(--green-deep));
+      border-radius: 30px;
+      text-align: center;
+      padding: 66px 30px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .final::before { content: ""; position: absolute; top: -40px; right: -20px; width: 180px; height: 180px; border-radius: 50%; background: rgba(255, 255, 255, 0.12); }
+    .final::after { content: ""; position: absolute; bottom: -60px; left: -30px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255, 255, 255, 0.08); }
+    .final .in-c { position: relative; }
+    .final .kicker { color: #c9ecd2; }
+    .final h2 { color: #fff; margin: 12px 0 24px; font-size: clamp(30px, 4.4vw, 48px); }
+    .final .btn { background: #fff; color: var(--green-deep); }
+    .final .btn:hover { background: #f2fbf4; }
+
+    /* ---- footer ---- */
+    footer { padding: 40px 0; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 14px; color: var(--muted); }
+    footer a { color: var(--green-deep); font-weight: 600; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .feat, .steps { grid-template-columns: 1fr; }
+      .stage { height: 400px; margin-top: 20px; }
+      .card.today { right: auto; left: 40%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+</style>
+
+
+    <script
+      defer
+      src="https://u.rogulia.fi/script.js"
+      data-website-id="c847002d-fbd1-467f-a1e3-1a7f7a1476e3"
+    ></script>
+  </head>
+
+  <body>
+    <nav>
+      <div class="wrap">
+        <div class="bar">
+          <a class="brand" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sl/">
+            <img src="/block-youtube-home-chrome-extension/assets/icon-128.png" alt="YouTube Home Blocker icon" />YouTube Home Blocker
+          </a>
+          <div class="nav-r">
+            <label class="lang-switch">
+              <span class="sr-only">Jezik</span>
+              <select id="langSwitch" aria-label="Jezik"><option value="/block-youtube-home-chrome-extension/">English</option><option value="/block-youtube-home-chrome-extension/am/">አማርኛ</option><option value="/block-youtube-home-chrome-extension/ar/">العربية</option><option value="/block-youtube-home-chrome-extension/bg/">Български</option><option value="/block-youtube-home-chrome-extension/bn/">বাংলা</option><option value="/block-youtube-home-chrome-extension/ca/">Català</option><option value="/block-youtube-home-chrome-extension/cs/">Čeština</option><option value="/block-youtube-home-chrome-extension/da/">Dansk</option><option value="/block-youtube-home-chrome-extension/de/">Deutsch</option><option value="/block-youtube-home-chrome-extension/el/">Ελληνικά</option><option value="/block-youtube-home-chrome-extension/en-au/">English (AU)</option><option value="/block-youtube-home-chrome-extension/en-gb/">English (UK)</option><option value="/block-youtube-home-chrome-extension/en-us/">English (US)</option><option value="/block-youtube-home-chrome-extension/es/">Español</option><option value="/block-youtube-home-chrome-extension/es-419/">Español (LatAm)</option><option value="/block-youtube-home-chrome-extension/et/">Eesti</option><option value="/block-youtube-home-chrome-extension/fa/">فارسی</option><option value="/block-youtube-home-chrome-extension/fi/">Suomi</option><option value="/block-youtube-home-chrome-extension/fil/">Filipino</option><option value="/block-youtube-home-chrome-extension/fr/">Français</option><option value="/block-youtube-home-chrome-extension/gu/">ગુજરાતી</option><option value="/block-youtube-home-chrome-extension/he/">עברית</option><option value="/block-youtube-home-chrome-extension/hi/">हिन्दी</option><option value="/block-youtube-home-chrome-extension/hr/">Hrvatski</option><option value="/block-youtube-home-chrome-extension/hu/">Magyar</option><option value="/block-youtube-home-chrome-extension/id/">Bahasa Indonesia</option><option value="/block-youtube-home-chrome-extension/it/">Italiano</option><option value="/block-youtube-home-chrome-extension/ja/">日本語</option><option value="/block-youtube-home-chrome-extension/kn/">ಕನ್ನಡ</option><option value="/block-youtube-home-chrome-extension/ko/">한국어</option><option value="/block-youtube-home-chrome-extension/lt/">Lietuvių</option><option value="/block-youtube-home-chrome-extension/lv/">Latviešu</option><option value="/block-youtube-home-chrome-extension/ml/">മലയാളം</option><option value="/block-youtube-home-chrome-extension/mr/">मराठी</option><option value="/block-youtube-home-chrome-extension/ms/">Bahasa Melayu</option><option value="/block-youtube-home-chrome-extension/nl/">Nederlands</option><option value="/block-youtube-home-chrome-extension/no/">Norsk</option><option value="/block-youtube-home-chrome-extension/pl/">Polski</option><option value="/block-youtube-home-chrome-extension/pt-br/">Português (BR)</option><option value="/block-youtube-home-chrome-extension/pt-pt/">Português (PT)</option><option value="/block-youtube-home-chrome-extension/ro/">Română</option><option value="/block-youtube-home-chrome-extension/ru/">Русский</option><option value="/block-youtube-home-chrome-extension/sk/">Slovenčina</option><option value="/block-youtube-home-chrome-extension/sl/" selected>Slovenščina</option><option value="/block-youtube-home-chrome-extension/sr/">Српски</option><option value="/block-youtube-home-chrome-extension/sv/">Svenska</option><option value="/block-youtube-home-chrome-extension/sw/">Kiswahili</option><option value="/block-youtube-home-chrome-extension/ta/">தமிழ்</option><option value="/block-youtube-home-chrome-extension/te/">తెలుగు</option><option value="/block-youtube-home-chrome-extension/th/">ไทย</option><option value="/block-youtube-home-chrome-extension/tr/">Türkçe</option><option value="/block-youtube-home-chrome-extension/uk/">Українська</option><option value="/block-youtube-home-chrome-extension/vi/">Tiếng Việt</option><option value="/block-youtube-home-chrome-extension/zh-cn/">简体中文</option><option value="/block-youtube-home-chrome-extension/zh-tw/">繁體中文</option></select>
+            </label>
+            <a class="btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="nav">Dodaj v Chrome</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="reveal">
+            <span class="pill"><span class="d"></span>Brezplačno · Manifest V3 · Brez sledenja</span>
+            <h1>Blokirajte vir domače strani YouTuba — <span>ohranite</span> iskanje in videoposnetke.</h1>
+            <p class="lede">Vir domače strani je največji požiralec časa na YouTubu. Ta razširitev preusmeri youtube.com na katero koli stran, ki jo izberete — vaša opravila, vaš koledar, prazen zavihek — v trenutku, ko se naloži. Iskanje in videoposnetki delujejo natanko tako kot prej.</p>
+            <div class="hero-cta">
+              <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Dodaj v Chrome — brezplačno je →</a>
+              <a class="btn ghost big" href="https://github.com/rogulia/block-youtube-home-chrome-extension" data-umami-event="view-source-github">Ogled izvorne kode na GitHubu</a>
+            </div>
+            <div class="trust">
+              <div class="chip"><div class="num">0</div><div class="lab">zbranih podatkov</div></div>
+        <div class="chip"><div class="num">0</div><div class="lab">potrebnih računov</div></div>
+        <div class="chip"><div class="num">1 klik</div><div class="lab">stikalo vklop/izklop</div></div>
+            </div>
+          </div>
+          <div class="stage reveal" aria-hidden="true">
+            <div class="card feed">
+              <div class="cap"><b></b>youtube.com — domači vir</div>
+              <div class="thumb"><div class="t"></div><div class="l"><i style="width: 85%"></i><i style="width: 55%"></i></div></div>
+              <div class="thumb"><div class="t"></div><div class="l"><i style="width: 70%"></i><i style="width: 45%"></i></div></div>
+              <div class="thumb" style="margin: 0"><div class="t"></div><div class="l"><i style="width: 80%"></i><i style="width: 50%"></i></div></div>
+            </div>
+            <svg class="arrow" width="120" height="90" viewBox="0 0 120 90" fill="none">
+              <path d="M5 15C55 5 110 25 108 78" stroke="currentColor" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round" />
+              <path d="M96 66l14 14 14-16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="rotate(30 108 78)" />
+            </svg>
+            <div class="card today">
+              <div class="sun"></div>
+              <span class="badge">✓ Danes</span>
+              <h4>Danes</h4>
+              <div class="task"><span class="check"></span>Dokončaj osnutek predloga</div>
+        <div class="task"><span class="check"></span>Preglej pull request</div>
+        <div class="task"><span class="check"></span>Pokliči zobozdravnika</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="demo">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Poglejte, kako deluje</span>
+          <h2 class="h2">Odprete YouTube, pristanete na svojem seznamu.</h2>
+          <p class="sec-lede">Vir domače strani YouTuba blokira pri <code>document_start</code> — preden se vir sploh izriše. Brez bliska priporočil, brez neskončnega drsenja, brez skušnjave.</p>
+        </div>
+        <div class="demo-wrap reveal">
+          <div class="demo-frame">
+            <video
+              src="/block-youtube-home-chrome-extension/assets/demo.mp4"
+              poster="/block-youtube-home-chrome-extension/assets/demo-poster.png"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Odprete YouTube, pristanete na svojem seznamu."
+            ></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Zakaj si jo ljudje namestijo</span>
+          <h2 class="h2">Kirurško natančno, ne s kladivom.</h2>
+        </div>
+        <div class="feat reveal">
+          <div class="fc"><div class="ic">↳</div><h3>Preusmerite kamor koli</h3><p>Domačo stran pošljite na kateri koli URL — Todoist, Google Calendar, Notion, prazno stran. Vi odločate, kje se začne osredotočenost.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Vse ostalo še naprej deluje</h3><p>Blokiran je samo natančno določen vir domače strani. Iskanje, strani za predvajanje, naročnine in zgodovina ostanejo popolnoma nedotaknjeni.</p></div>
+        <div class="fc"><div class="ic">⏻</div><h3>Premor z enim klikom</h3><p>Želite vir za trenutek? Preklopite stikalo v pojavnem oknu v orodni vrstici. Števec prikazuje, kolikokrat vas je vrnil k osredotočenosti.</p></div>
+        <div class="fc"><div class="ic">⦸</div><h3>Nič sledenja</h3><p>Brez analitike, brez računov, brez strežnikov. Vaše nastavitve živijo v sinhroniziranem pomnilniku Chroma in nikoli ne zapustijo vašega brskalnika.</p></div>
+        <div class="fc"><div class="ic">⚡</div><h3>Takojšnje in breztežno</h3><p>Čisti JavaScript, brez ogrodij, brez poizvedovanja v ozadju. Preusmeri, preden se stran izriše, zato ni utripanja.</p></div>
+        <div class="fc"><div class="ic">⤢</div><h3>Sinhronizira se med napravami</h3><p>URL za preusmeritev nastavite enkrat. Sledi vam v vsak brskalnik Chrome, v katerega ste prijavljeni.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Nastavitev traja 20 sekund</span>
+          <h2 class="h2">Trije koraki. Brez labirinta nastavitev.</h2>
+        </div>
+        <div class="steps reveal">
+          <div class="st"><div class="n">1</div><h3>Dodaj v Chrome</h3><p>Namestite iz trgovine Chrome Web Store. Ikona se pojavi v vaši orodni vrstici.</p></div>
+        <div class="st"><div class="n">2</div><h3>Izberite cilj</h3><p>Kliknite ikono in vnesite URL, ki bi ga raje videli. Privzeto je to vaš pogled Danes v Todoistu.</p></div>
+        <div class="st"><div class="n">3</div><h3>Odprite YouTube</h3><p>Obiščite youtube.com in namesto vira pristanete na svoji strani. To je vse.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Vprašanja</span>
+          <h2 class="h2">Dobro je vedeti.</h2>
+        </div>
+        <div class="faq reveal">
+          <details class="q" open><summary>Kako blokiram vir domače strani YouTuba?<span class="pl">+</span></summary><p>Namestite razširitev in vir domače strani YouTuba samodejno blokira: v trenutku, ko odprete youtube.com, vas preusmeri na izbrano stran, preden se vir sploh izriše. Nič ni treba nastavljati — iskanje in videoposnetki pa še naprej delujejo.</p></details>
+        <details class="q"><summary>Ali ustavi neskončno drsenje in skrije priporočila YouTuba?<span class="pl">+</span></summary><p>Da. S popolno odstranitvijo domačega vira — vira neskončnega drsenja, Shorts in personaliziranih priporočil — ne ostane nič, kar bi brezciljno prebirali. YouTube vidite le, ko namerno iščete ali odprete videoposnetek.</p></details>
+        <details class="q"><summary>Ali lahko domačo stran YouTuba preusmerim na svoj seznam opravil ali Todoist?<span class="pl">+</span></summary><p>Da. Usmerite jo na kateri koli URL — vaš seznam opravil, koledar, nadzorno ploščo ali prazen zavihek. Privzeta preusmeritev je vaš pogled Danes v Todoistu, spremenite pa jo lahko z enim klikom v pojavnem oknu v orodni vrstici.</p></details>
+        <details class="q"><summary>Kako se to razlikuje od Unhooka ali razširitev za skrivanje vira?<span class="pl">+</span></summary><p>Blokatorji vira skrijejo elemente na domači strani, potem ko se naloži. Ta razširitev domačo stran v celoti preusmeri, tako da se vir sploh ne naloži — pri tem pa preostali del YouTuba (iskanje, videoposnetke, naročnine) pusti popolnoma nedotaknjen.</p></details>
+        <details class="q"><summary>Ali to blokira celoten YouTube?<span class="pl">+</span></summary><p>Ne. Preusmeri samo vir domače strani na youtube.com. Iskanje, posamezne strani z videoposnetki, naročnine, zgodovina in kanali delujejo natanko tako kot običajno.</p></details>
+        <details class="q"><summary>Ali bo upočasnil YouTube?<span class="pl">+</span></summary><p>Ne. Gre za nekaj kilobajtov čistega JavaScripta brez procesa v ozadju. Preusmeritev se izvede, preden se stran izriše, tako da niti ne vidite, kako se vir nalaga.</p></details>
+        <details class="q"><summary>Ali deluje v Chromu, Edgu in Bravu?<span class="pl">+</span></summary><p>Da. Gre za razširitev Manifest V3, izdelano za Chrome, in deluje v vsakem brskalniku Chromium — vključno z Microsoft Edge, Brave, Arc in Opera.</p></details>
+        <details class="q"><summary>Ali zbira ali pošilja moje podatke?<span class="pl">+</span></summary><p>Nikoli. Ni sledenja, ni analitike in ni računov. Vaš URL za preusmeritev je shranjen le v sinhroniziranem pomnilniku Chroma in nikoli ne zapusti vašega brskalnika. Celotna izvorna koda je na GitHubu.</p></details>
+        <details class="q"><summary>Kaj če želim vir začasno nazaj?<span class="pl">+</span></summary><p>Odprite pojavno okno in preklopite stikalo vklop/izklop. Preusmerjanje se ustavi, dokler ga znova ne vklopite — brez odstranjevanja.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="final reveal">
+          <div class="in-c">
+            <span class="kicker">Vzemite si zavihek nazaj</span>
+            <h2>Nehajte drseti. Začnite delati.</h2>
+            <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="final-cta">Dodaj v Chrome — brezplačno je →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <span>YouTube Home Blocker — Redirect &amp; Focus · Licenca MIT</span>
+        <span>
+          <a href="https://github.com/rogulia/block-youtube-home-chrome-extension">GitHub</a>
+          &nbsp;·&nbsp;
+          <a href="https://iurii.rogulia.fi/projects/block-youtube-home">Iurii Rogulia</a>
+        </span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var sel = document.getElementById("langSwitch");
+        if (sel) {
+          sel.addEventListener("change", function () {
+            var v = this.value;
+            var code = v.replace("/block-youtube-home-chrome-extension/", "").replace(/\/$/, "") || "en";
+            try { localStorage.setItem("yhb_lang", code); } catch (e) {}
+            location.href = v;
+          });
+        }
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+      })();
+    </script>
+
+  </body>
+</html>

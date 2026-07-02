@@ -1,0 +1,93 @@
+{
+  "langName": "繁體中文",
+  "dir": "ltr",
+  "meta": {
+    "title": "封鎖 YouTube 首頁動態消息 — 自動轉址，保持專注",
+    "description": "免費的 Chrome 擴充功能，封鎖 YouTube 首頁動態消息並轉址到任何網址。告別無止盡的滑動與推薦——搜尋和影片照常可用。",
+    "keywords": "封鎖 youtube 首頁, 移除 youtube 動態消息, youtube 防干擾擴充, 關閉 youtube 推薦, youtube 專注擴充功能, 隱藏 youtube 首頁動態, 轉址 youtube 首頁",
+    "ogTitle": "封鎖 YouTube 首頁動態消息 — 自動轉址，保持專注",
+    "ogDescription": "封鎖 YouTube 首頁動態消息並轉址到任何網址。告別無止盡的滑動——搜尋和影片照常可用。",
+    "twitterTitle": "封鎖 YouTube 首頁動態消息 — 自動轉址，保持專注",
+    "twitterDescription": "封鎖 YouTube 首頁動態消息並轉址到任何網址。告別無止盡的滑動——搜尋和影片照常可用。",
+    "schemaDescription": "一款 Chrome 擴充功能，封鎖 YouTube 首頁動態消息並轉址到你選擇的任何網址，讓你跳過無止盡的推薦，同時搜尋和影片頁面照常可用。"
+  },
+  "switcherLabel": "語言",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "加到 Chrome"
+  },
+  "hero": {
+    "eyebrow": "免費 · Manifest V3 · 無追蹤",
+    "h1_before": "封鎖 YouTube 首頁動態消息——",
+    "h1_em": "保留",
+    "h1_after": "搜尋和影片。",
+    "lede": "首頁動態消息是 YouTube 上最耗時間的東西。這款擴充功能會在 youtube.com 載入的瞬間，把它轉址到你選擇的任何頁面——你的任務、行事曆，或一個空白分頁。搜尋和影片與以往完全一樣。",
+    "ctaPrimary": "加到 Chrome——完全免費 →",
+    "ctaGhost": "在 GitHub 查看原始碼",
+    "trust": [
+      { "num": "0", "label": "收集的資料" },
+      { "num": "0", "label": "需要的帳號" },
+      { "num": "1鍵", "label": "開關切換" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — 首頁動態消息",
+    "tagAfter": "youtube.com — 之後",
+    "cardTitle": "今天",
+    "tasks": [
+      "完成提案草稿",
+      "審查 pull request",
+      "預約牙醫"
+    ]
+  },
+  "demo": {
+    "kicker": "看它如何運作",
+    "h2": "打開 YouTube，直接進入你的清單。",
+    "lede": "它在 document_start 階段就封鎖 YouTube 首頁動態消息——趕在動態消息渲染之前。沒有一閃而過的推薦，沒有無止盡的滑動，沒有誘惑。"
+  },
+  "features": {
+    "kicker": "人們為何安裝它",
+    "h2": "精準如手術刀，而非一味蠻幹。",
+    "items": [
+      { "icon": "↳", "title": "轉址到任何頁面", "desc": "把首頁轉址到任何網址——Todoist、Google Calendar、Notion，或一個空白頁面。由你決定專注從哪裡開始。" },
+      { "icon": "✓", "title": "其他一切照常可用", "desc": "只封鎖首頁動態消息本身。搜尋、觀看頁面、訂閱和觀看紀錄完全不受影響。" },
+      { "icon": "⏻", "title": "一鍵暫停", "desc": "想看一下動態消息？在工具列彈出視窗裡撥動開關。計數器會顯示它把你送回專注狀態的次數。" },
+      { "icon": "⦸", "title": "零追蹤", "desc": "無分析、無帳號、無伺服器。你的設定存放在 Chrome 同步儲存空間中，絕不會離開你的瀏覽器。" },
+      { "icon": "⚡", "title": "即時且輕盈", "desc": "純 JavaScript，無框架，無背景輪詢。它在頁面繪製之前就完成轉址，因此沒有閃爍。" },
+      { "icon": "⤢", "title": "跨裝置同步", "desc": "只需設定一次轉址網址。它會跟隨你登入的每一個 Chrome 瀏覽器。" }
+    ]
+  },
+  "how": {
+    "kicker": "20 秒即可完成設定",
+    "h2": "三步搞定，不必陷入設定的無底洞。",
+    "steps": [
+      { "title": "加到 Chrome", "desc": "從 Chrome Web Store 安裝。圖示會出現在你的工具列上。" },
+      { "title": "選擇目標頁面", "desc": "點擊圖示，輸入你更想看到的網址。預設是你的 Todoist 今天檢視。" },
+      { "title": "打開 YouTube", "desc": "前往 youtube.com，你會進入自己的頁面而不是動態消息。就這麼簡單。" }
+    ]
+  },
+  "faq": {
+    "kicker": "常見問題",
+    "h2": "值得一看。",
+    "items": [
+      { "q": "我該如何封鎖 YouTube 首頁動態消息？", "a": "安裝擴充功能後，它會自動封鎖 YouTube 首頁動態消息：當你打開 youtube.com 的那一刻，它就會在動態消息渲染之前把你轉址到你選擇的頁面。無需任何設定——搜尋和影片照常可用。" },
+      { "q": "它能阻止無止盡滑動、隱藏 YouTube 推薦嗎？", "a": "能。透過徹底移除首頁動態消息——無限滑動、Shorts 和個人化推薦的源頭——就再也沒有可供沉迷刷屏的內容了。只有當你主動搜尋或打開某支影片時，才會看到 YouTube。" },
+      { "q": "我能把 YouTube 首頁轉址到我的任務清單或 Todoist 嗎？", "a": "可以。把它指向任何網址——你的任務清單、行事曆、儀表板或一個空白分頁。預設轉址到你的 Todoist 今天檢視，你也可以在工具列彈出視窗裡一鍵更改。" },
+      { "q": "它和 Unhook 或隱藏動態消息的擴充功能有何不同？", "a": "動態消息封鎖器是在首頁載入之後隱藏頁面元素。而這款擴充功能會把首頁整個轉址走，因此動態消息根本不會載入——同時 YouTube 的其餘部分（搜尋、影片、訂閱）完全不受影響。" },
+      { "q": "它會封鎖整個 YouTube 嗎？", "a": "不會。它只轉址 youtube.com 的首頁動態消息。搜尋、個別影片頁面、訂閱、觀看紀錄和頻道都照常運作。" },
+      { "q": "它會讓 YouTube 變慢嗎？", "a": "不會。它只是幾 KB 的純 JavaScript，沒有背景程序。轉址在頁面渲染之前就完成了，你甚至根本看不到動態消息載入。" },
+      { "q": "它能在 Chrome、Edge 和 Brave 上運作嗎？", "a": "能。這是一款為 Chrome 打造的 Manifest V3 擴充功能，可在任何 Chromium 瀏覽器上運作——包括 Microsoft Edge、Brave、Arc 和 Opera。" },
+      { "q": "它會收集或傳送我的資料嗎？", "a": "絕不會。沒有追蹤、沒有分析、沒有帳號。你的轉址網址只儲存在 Chrome 的同步儲存空間中，絕不會離開你的瀏覽器。完整原始碼在 GitHub 上。" },
+      { "q": "如果我想暫時找回動態消息怎麼辦？", "a": "打開彈出視窗，撥動開關即可。轉址會暫停，直到你重新開啟——無需解除安裝。" }
+    ]
+  },
+  "final": {
+    "kicker": "奪回這個分頁",
+    "h2": "停止滑動，開始行動。"
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · 採用 MIT 授權",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

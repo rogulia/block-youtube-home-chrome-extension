@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — concentra't en les teves tasques"
+  },
+  "extDescription": {
+    "message": "Bloqueja el feed d'inici de YouTube i redirigeix-lo a qualsevol URL. Prou de scroll infinit: cerca i vídeos segueixen actius."
+  },
+  "toggleOn": {
+    "message": "S'està redirigint el feed d'inici"
+  },
+  "toggleOff": {
+    "message": "En pausa: el feed està permès"
+  },
+  "labelRedirectTo": {
+    "message": "Redirigeix l'inici de YouTube a"
+  },
+  "hintInvalidUrl": {
+    "message": "Introdueix un URL http(s) vàlid."
+  },
+  "btnSave": {
+    "message": "Desa"
+  },
+  "btnSaved": {
+    "message": "Desat ✓"
+  },
+  "statZero": {
+    "message": "Obre youtube.com per veure-ho funcionar."
+  },
+  "statCount": {
+    "message": "Tornades al focus: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Desenvolupador:"
+  }
+}

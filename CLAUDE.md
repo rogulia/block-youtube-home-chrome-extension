@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Communication
+
+- Always respond to the user in Russian.
+
 ## Overview
 
 "YouTube Home Blocker — Redirect & Focus" is a Manifest V3 Chrome extension that

@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — skup się na swoich zadaniach"
+  },
+  "extDescription": {
+    "message": "Zablokuj kanał główny YouTube i przekieruj go na dowolny URL. Koniec z nieskończonym przewijaniem — wyszukiwanie i filmy działają."
+  },
+  "toggleOn": {
+    "message": "Przekierowywanie kanału głównego"
+  },
+  "toggleOff": {
+    "message": "Wstrzymano — kanał jest dozwolony"
+  },
+  "labelRedirectTo": {
+    "message": "Przekieruj stronę główną YouTube do"
+  },
+  "hintInvalidUrl": {
+    "message": "Wprowadź prawidłowy adres http(s)."
+  },
+  "btnSave": {
+    "message": "Zapisz"
+  },
+  "btnSaved": {
+    "message": "Zapisano ✓"
+  },
+  "statZero": {
+    "message": "Otwórz youtube.com, aby zobaczyć, jak działa."
+  },
+  "statCount": {
+    "message": "Powroty do skupienia: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Deweloper:"
+  }
+}

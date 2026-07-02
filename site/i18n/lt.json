@@ -1,0 +1,93 @@
+{
+  "langName": "Lietuvių",
+  "dir": "ltr",
+  "meta": {
+    "title": "Blokuokite „YouTube“ pradžios srautą — nukreipkite ir susikaupkite",
+    "description": "Nemokamas „Chrome“ plėtinys, blokuojantis „YouTube“ pradžios srautą ir nukreipiantis jį į bet kurį URL. Sustabdykite begalinį slinkimą ir rekomendacijas — paieška ir vaizdo įrašai veikia toliau.",
+    "keywords": "blokuoti youtube pradžią, pašalinti youtube srautą, youtube blaškymosi blokatorius, sustabdyti youtube rekomendacijas, youtube susikaupimo plėtinys, slėpti youtube pradžios srautą, nukreipti youtube pradžią",
+    "ogTitle": "Blokuokite „YouTube“ pradžios srautą — nukreipkite ir susikaupkite",
+    "ogDescription": "Blokuokite „YouTube“ pradžios srautą ir nukreipkite jį į bet kurį URL. Sustabdykite begalinį slinkimą — paieška ir vaizdo įrašai veikia toliau.",
+    "twitterTitle": "Blokuokite „YouTube“ pradžios srautą — nukreipkite ir susikaupkite",
+    "twitterDescription": "Blokuokite „YouTube“ pradžios srautą ir nukreipkite jį į bet kurį URL. Sustabdykite begalinį slinkimą — paieška ir vaizdo įrašai veikia toliau.",
+    "schemaDescription": "„Chrome“ plėtinys, blokuojantis „YouTube“ pradžios srautą ir nukreipiantis jį į jūsų pasirinktą URL, kad praleistumėte begalines rekomendacijas, o paieška ir vaizdo įrašų puslapiai veiktų toliau."
+  },
+  "switcherLabel": "Kalba",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Pridėti prie „Chrome“"
+  },
+  "hero": {
+    "eyebrow": "Nemokama · Manifest V3 · Jokio sekimo",
+    "h1_before": "Blokuokite „YouTube“ pradžios srautą — ",
+    "h1_em": "išsaugokite",
+    "h1_after": " paiešką ir vaizdo įrašus.",
+    "lede": "Pradžios srautas yra didžiausias laiko ėdikas „YouTube“ platformoje. Šis plėtinys nukreipia youtube.com į bet kurį jūsų pasirinktą puslapį — jūsų užduotis, kalendorių, tuščią skirtuką — vos jam įsikrovus. Paieška ir vaizdo įrašai veikia lygiai taip pat kaip anksčiau.",
+    "ctaPrimary": "Pridėti prie „Chrome“ — nemokamai →",
+    "ctaGhost": "Peržiūrėti kodą „GitHub“",
+    "trust": [
+      { "num": "0", "label": "surinkta duomenų" },
+      { "num": "0", "label": "reikalingų paskyrų" },
+      { "num": "1 paspaudimo", "label": "įjungimo / išjungimo jungiklis" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — pradžios srautas",
+    "tagAfter": "youtube.com — po",
+    "cardTitle": "Šiandien",
+    "tasks": [
+      "Užbaigti pasiūlymo juodraštį",
+      "Peržiūrėti „pull request“",
+      "Paskambinti odontologui"
+    ]
+  },
+  "demo": {
+    "kicker": "Pažiūrėkite, kaip veikia",
+    "h2": "Atverkite „YouTube“ ir atsidurkite savo sąraše.",
+    "lede": "Jis blokuoja „YouTube“ pradžios srautą ties document_start — dar prieš srautui atsivaizduojant. Jokio rekomendacijų blyksnio, jokio begalinio slinkimo, jokios pagundos."
+  },
+  "features": {
+    "kicker": "Kodėl žmonės jį įsidiegia",
+    "h2": "Chirurgiškai tiksliai, o ne kūju.",
+    "items": [
+      { "icon": "↳", "title": "Nukreipkite bet kur", "desc": "Nusiųskite pradžios puslapį į bet kurį URL — „Todoist“, „Google Calendar“, „Notion“, tuščią puslapį. Jūs sprendžiate, kur prasideda susikaupimas." },
+      { "icon": "✓", "title": "Visa kita ir toliau veikia", "desc": "Blokuojamas tik tikslusis pradžios srautas. Paieška, žiūrėjimo puslapiai, prenumeratos ir istorija lieka visiškai nepaliesti." },
+      { "icon": "⏻", "title": "Pristabdykite vienu paspaudimu", "desc": "Norite minutei srauto? Perjunkite jungiklį įrankių juostos iškylančiajame lange. Skaitiklis rodo, kiek kartų jis grąžino jus prie susikaupimo." },
+      { "icon": "⦸", "title": "Jokio sekimo", "desc": "Jokios analitikos, jokių paskyrų, jokių serverių. Jūsų nuostatos saugomos „Chrome“ sinchronizavimo saugykloje ir niekada nepalieka jūsų naršyklės." },
+      { "icon": "⚡", "title": "Akimirksniu ir be svorio", "desc": "Grynas „JavaScript“, jokių karkasų, jokio fono apklausų. Jis nukreipia dar prieš puslapiui atsivaizduojant, todėl nėra jokio mirgėjimo." },
+      { "icon": "⤢", "title": "Sinchronizuojama tarp įrenginių", "desc": "Nustatykite nukreipimo URL vieną kartą. Jis seka jus į kiekvieną „Chrome“ naršyklę, kurioje esate prisijungę." }
+    ]
+  },
+  "how": {
+    "kicker": "Sąranka trunka 20 sekundžių",
+    "h2": "Trys žingsniai. Jokio konfigūracijos labirinto.",
+    "steps": [
+      { "title": "Pridėti prie „Chrome“", "desc": "Įdiekite iš „Chrome Web Store“. Piktograma atsiras jūsų įrankių juostoje." },
+      { "title": "Pasirinkite paskirties vietą", "desc": "Spustelėkite piktogramą ir įveskite URL, kurį norėtumėte matyti. Numatytoji reikšmė — jūsų „Todoist Today“ rodinys." },
+      { "title": "Atverkite „YouTube“", "desc": "Įeikite į youtube.com ir atsidursite savo puslapyje, o ne sraute. Tai ir viskas." }
+    ]
+  },
+  "faq": {
+    "kicker": "Klausimai",
+    "h2": "Verta žinoti.",
+    "items": [
+      { "q": "Kaip užblokuoti „YouTube“ pradžios srautą?", "a": "Įdiekite plėtinį ir jis automatiškai blokuos „YouTube“ pradžios srautą: vos atvėrus youtube.com, jis nukreips jus į pasirinktą puslapį dar prieš srautui atsivaizduojant. Nieko konfigūruoti nereikia — o paieška ir vaizdo įrašai veikia toliau." },
+      { "q": "Ar jis sustabdo begalinį slinkimą ir slepia „YouTube“ rekomendacijas?", "a": "Taip. Visiškai pašalinus pradžios srautą — begalinio slinkimo, „Shorts“ ir personalizuotų rekomendacijų šaltinį — nebelieka ko be galo slinkti. „YouTube“ matote tik tada, kai sąmoningai ieškote arba atveriate vaizdo įrašą." },
+      { "q": "Ar galiu nukreipti „YouTube“ pradžią į savo užduočių sąrašą ar „Todoist“?", "a": "Taip. Nukreipkite į bet kurį URL — užduočių sąrašą, kalendorių, valdymo skydelį ar tuščią skirtuką. Numatytasis nukreipimas — jūsų „Todoist Today“ rodinys, o pakeisti jį galite vienu paspaudimu įrankių juostos iškylančiajame lange." },
+      { "q": "Kuo tai skiriasi nuo „Unhook“ ar srautą slepiančių plėtinių?", "a": "Srauto blokatoriai slepia elementus pradžios puslapyje jam įsikrovus. Šis visiškai nukreipia pradžios puslapį kitur, todėl srautas išvis neįsikrauna — tačiau visa kita „YouTube“ dalis (paieška, vaizdo įrašai, prenumeratos) lieka visiškai nepaliesta." },
+      { "q": "Ar tai užblokuoja visą „YouTube“?", "a": "Ne. Jis nukreipia tik pradžios srautą svetainėje youtube.com. Paieška, atskiri vaizdo įrašų puslapiai, prenumeratos, istorija ir kanalai veikia lygiai taip pat kaip įprastai." },
+      { "q": "Ar jis sulėtins „YouTube“?", "a": "Ne. Tai keli kilobaitai gryno „JavaScript“ be jokio fono proceso. Nukreipimas įvyksta dar prieš puslapiui atsivaizduojant, todėl net nematote, kaip srautas kraunasi." },
+      { "q": "Ar jis veikia „Chrome“, „Edge“ ir „Brave“?", "a": "Taip. Tai Manifest V3 plėtinys, sukurtas „Chrome“, ir jis veikia bet kurioje „Chromium“ naršyklėje — įskaitant „Microsoft Edge“, „Brave“, „Arc“ ir „Opera“." },
+      { "q": "Ar jis renka arba siunčia mano duomenis?", "a": "Niekada. Jokio sekimo, jokios analitikos ir jokių paskyrų. Jūsų nukreipimo URL saugomas tik „Chrome“ sinchronizavimo saugykloje ir niekada nepalieka jūsų naršyklės. Visas kodas yra „GitHub“." },
+      { "q": "O jei laikinai norėčiau srauto atgal?", "a": "Atverkite iškylantįjį langą ir perjunkite įjungimo / išjungimo jungiklį. Nukreipimas pristabdomas, kol vėl jį įjungsite — nereikia nieko šalinti." }
+    ]
+  },
+  "final": {
+    "kicker": "Atgaukite skirtuką",
+    "h2": "Liaukitės slinkti. Pradėkite veikti."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT licencija",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

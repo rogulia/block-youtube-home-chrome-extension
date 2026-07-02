@@ -1,0 +1,93 @@
+{
+  "langName": "Latviešu",
+  "dir": "ltr",
+  "meta": {
+    "title": "Bloķē “YouTube” sākumlapas plūsmu — novirzi un saglabā fokusu",
+    "description": "Bezmaksas “Chrome” paplašinājums, kas bloķē “YouTube” sākumlapas plūsmu un novirza to uz jebkuru URL. Aptur bezgalīgo ritināšanu un ieteikumus — meklēšana un video turpina darboties.",
+    "keywords": "bloķēt youtube sākumlapu, noņemt youtube plūsmu, youtube uzmanības novēršanas bloķētājs, apturēt youtube ieteikumus, youtube fokusa paplašinājums, slēpt youtube sākumlapas plūsmu, novirzīt youtube sākumlapu",
+    "ogTitle": "Bloķē “YouTube” sākumlapas plūsmu — novirzi un saglabā fokusu",
+    "ogDescription": "Bloķē “YouTube” sākumlapas plūsmu un novirza to uz jebkuru URL. Aptur bezgalīgo ritināšanu — meklēšana un video turpina darboties.",
+    "twitterTitle": "Bloķē “YouTube” sākumlapas plūsmu — novirzi un fokusējies",
+    "twitterDescription": "Bloķē “YouTube” sākumlapas plūsmu un novirza to uz jebkuru URL. Aptur bezgalīgo ritināšanu — meklēšana un video turpina darboties.",
+    "schemaDescription": "“Chrome” paplašinājums, kas bloķē “YouTube” sākumlapas plūsmu un novirza to uz jebkuru tavu izvēlētu URL, lai tu izlaistu bezgalīgos ieteikumus, kamēr meklēšana un video lapas turpina darboties."
+  },
+  "switcherLabel": "Valoda",
+  "nav": {
+    "brand": "Home Blocker",
+    "cta": "Pievienot “Chrome”"
+  },
+  "hero": {
+    "eyebrow": "Bezmaksas · Manifest V3 · Bez izsekošanas",
+    "h1_before": "Bloķē “YouTube” sākumlapas plūsmu — ",
+    "h1_em": "saglabā",
+    "h1_after": " meklēšanu un video.",
+    "lede": "Sākumlapas plūsma ir lielākais laika patērētājs vietnē “YouTube”. Šis paplašinājums novirza youtube.com uz jebkuru tavu izvēlētu lapu — taviem uzdevumiem, kalendāru, tukšu cilni — tiklīdz tā ielādējas. Meklēšana un video darbojas tieši tāpat kā iepriekš.",
+    "ctaPrimary": "Pievienot “Chrome” — bez maksas →",
+    "ctaGhost": "Skatīt kodu vietnē “GitHub”",
+    "trust": [
+      { "num": "0", "label": "savākti dati" },
+      { "num": "0", "label": "nepieciešami konti" },
+      { "num": "1 klikšķa", "label": "ieslēgšanas/izslēgšanas slēdzis" }
+    ]
+  },
+  "ba": {
+    "tagBefore": "youtube.com — sākumlapas plūsma",
+    "tagAfter": "youtube.com — pēc",
+    "cardTitle": "Šodien",
+    "tasks": [
+      "Pabeigt priekšlikuma melnrakstu",
+      "Pārskatīt “pull request”",
+      "Piezvanīt zobārstam"
+    ]
+  },
+  "demo": {
+    "kicker": "Redzi, kā tas strādā",
+    "h2": "Atver “YouTube”, nokļūsti savā sarakstā.",
+    "lede": "Tas bloķē “YouTube” sākumlapas plūsmu jau document_start brīdī — pirms plūsma vispār tiek atveidota. Nekāda ieteikumu uzplaiksnījuma, nekādas bezgalīgas ritināšanas, nekāda kārdinājuma."
+  },
+  "features": {
+    "kicker": "Kāpēc cilvēki to instalē",
+    "h2": "Ķirurģiski precīzi, nevis ar āmuru.",
+    "items": [
+      { "icon": "↳", "title": "Novirzi jebkur", "desc": "Nosūti sākumlapu uz jebkuru URL — “Todoist”, “Google Calendar”, “Notion”, tukšu lapu. Tu izlem, kur sākas fokuss." },
+      { "icon": "✓", "title": "Viss pārējais joprojām strādā", "desc": "Tiek bloķēta tikai tieši sākumlapas plūsma. Meklēšana, skatīšanās lapas, abonementi un vēsture paliek pilnīgi neskarti." },
+      { "icon": "⏻", "title": "Aptur ar vienu klikšķi", "desc": "Vēlies plūsmu uz minūti? Pārslēdz slēdzi rīkjoslas uznirstošajā logā. Skaitītājs rāda, cik bieži tas tevi atgriezis pie fokusa." },
+      { "icon": "⦸", "title": "Nulle izsekošanas", "desc": "Nekādas analītikas, nekādu kontu, nekādu serveru. Tavi iestatījumi glabājas “Chrome” sinhronizācijas krātuvē un nekad nepamet tavu pārlūku." },
+      { "icon": "⚡", "title": "Uzreiz un bez svara", "desc": "Tīrs “JavaScript”, bez ietvariem, bez fona aptaujām. Tas novirza pirms lapas atveidošanas, tāpēc nav nekāda mirgošana." },
+      { "icon": "⤢", "title": "Sinhronizējas starp ierīcēm", "desc": "Iestati novirzīšanas URL vienu reizi. Tas seko tev uz katru “Chrome” pārlūku, kurā esi pierakstījies." }
+    ]
+  },
+  "how": {
+    "kicker": "Iestatīšana aizņem 20 sekundes",
+    "h2": "Trīs soļi. Nekāda konfigurācijas labirinta.",
+    "steps": [
+      { "title": "Pievienot “Chrome”", "desc": "Instalē no “Chrome Web Store”. Ikona parādās tavā rīkjoslā." },
+      { "title": "Izvēlies galamērķi", "desc": "Noklikšķini uz ikonas un ievadi URL, ko labprātāk redzētu. Pēc noklusējuma tas ir tavs “Todoist Today” skats." },
+      { "title": "Atver “YouTube”", "desc": "Ieej youtube.com, un tu nokļūsti savā lapā, nevis plūsmā. Tas arī viss." }
+    ]
+  },
+  "faq": {
+    "kicker": "Jautājumi",
+    "h2": "Noderīgi zināt.",
+    "items": [
+      { "q": "Kā es varu bloķēt “YouTube” sākumlapas plūsmu?", "a": "Instalē paplašinājumu, un tas automātiski bloķē “YouTube” sākumlapas plūsmu: tiklīdz atver youtube.com, tas novirza tevi uz tavu izvēlēto lapu, pirms plūsma vispār tiek atveidota. Nav nekas jākonfigurē — un meklēšana un video turpina darboties." },
+      { "q": "Vai tas aptur bezgalīgo ritināšanu un slēpj “YouTube” ieteikumus?", "a": "Jā. Pilnībā noņemot sākumlapas plūsmu — bezgalīgās ritināšanas, “Shorts” un personalizēto ieteikumu avotu — vairs nav nekā, ko bezgalīgi ritināt. Tu redzi “YouTube” tikai tad, kad apzināti meklē vai atver video." },
+      { "q": "Vai es varu novirzīt “YouTube” sākumlapu uz savu uzdevumu sarakstu vai “Todoist”?", "a": "Jā. Norādi uz jebkuru URL — savu uzdevumu sarakstu, kalendāru, informācijas paneli vai tukšu cilni. Noklusējuma novirzīšana ir tavs “Todoist Today” skats, un to var mainīt ar vienu klikšķi rīkjoslas uznirstošajā logā." },
+      { "q": "Ar ko tas atšķiras no “Unhook” vai plūsmu slēpjošiem paplašinājumiem?", "a": "Plūsmu bloķētāji slēpj elementus sākumlapā pēc tās ielādes. Šis novirza sākumlapu pilnībā prom, tāpēc plūsma vispār netiek ielādēta — tomēr pārējā “YouTube” daļa (meklēšana, video, abonementi) paliek pilnīgi neskarta." },
+      { "q": "Vai tas bloķē visu “YouTube”?", "a": "Nē. Tas novirza tikai sākumlapas plūsmu vietnē youtube.com. Meklēšana, atsevišķas video lapas, abonementi, vēsture un kanāli turpina darboties tieši tāpat kā parasti." },
+      { "q": "Vai tas palēninās “YouTube”?", "a": "Nē. Tie ir daži kilobaiti tīra “JavaScript” bez fona procesa. Novirzīšana notiek pirms lapas atveidošanas, tāpēc tu pat neredzi, kā plūsma ielādējas." },
+      { "q": "Vai tas darbojas ar “Chrome”, “Edge” un “Brave”?", "a": "Jā. Tas ir Manifest V3 paplašinājums, veidots “Chrome”, un tas darbojas jebkurā “Chromium” pārlūkā — tostarp “Microsoft Edge”, “Brave”, “Arc” un “Opera”." },
+      { "q": "Vai tas vāc vai sūta manus datus?", "a": "Nekad. Nekādas izsekošanas, nekādas analītikas un nekādu kontu. Tavs novirzīšanas URL tiek glabāts tikai “Chrome” sinhronizācijas krātuvē un nekad nepamet tavu pārlūku. Pilns pirmkods ir vietnē “GitHub”." },
+      { "q": "Ko darīt, ja uz brīdi vēlos plūsmu atpakaļ?", "a": "Atver uznirstošo logu un pārslēdz ieslēgšanas/izslēgšanas slēdzi. Novirzīšana tiek apturēta, līdz to atkal ieslēdz — nekas nav jāatinstalē." }
+    ]
+  },
+  "final": {
+    "kicker": "Atgūsti cilni",
+    "h2": "Beidz ritināt. Sāc darīt."
+  },
+  "footer": {
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT licence",
+    "github": "GitHub",
+    "author": "Iurii Rogulia"
+  }
+}

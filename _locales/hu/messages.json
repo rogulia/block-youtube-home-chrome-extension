@@ -1,0 +1,40 @@
+{
+  "extName": {
+    "message": "YouTube Home Blocker — összpontosíts a feladataidra"
+  },
+  "extDescription": {
+    "message": "Blokkold a YouTube kezdőlap hírfolyamát, és irányítsd át bármely URL-re. Vége a végtelen görgetésnek — keresés és videók működnek."
+  },
+  "toggleOn": {
+    "message": "Kezdőlap hírfolyamának átirányítása"
+  },
+  "toggleOff": {
+    "message": "Szüneteltetve — a hírfolyam engedélyezett"
+  },
+  "labelRedirectTo": {
+    "message": "A YouTube kezdőlap átirányítása ide"
+  },
+  "hintInvalidUrl": {
+    "message": "Adj meg egy érvényes http(s) URL-t."
+  },
+  "btnSave": {
+    "message": "Mentés"
+  },
+  "btnSaved": {
+    "message": "Mentve ✓"
+  },
+  "statZero": {
+    "message": "Nyisd meg a youtube.com oldalt, hogy lásd működés közben."
+  },
+  "statCount": {
+    "message": "Visszairányítva a fókuszhoz: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerDeveloper": {
+    "message": "Fejlesztő:"
+  }
+}
