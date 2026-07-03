@@ -2,14 +2,14 @@
   "langName": "Français",
   "dir": "ltr",
   "meta": {
-    "title": "Bloquez le fil d'accueil de YouTube — Redirigez et restez concentré",
-    "description": "Extension Chrome gratuite qui bloque le fil d'accueil de YouTube et le redirige vers l'URL de votre choix. Fini le défilement sans fin et les recommandations — la recherche et les vidéos continuent de fonctionner.",
-    "keywords": "bloquer la page d'accueil youtube, supprimer le fil youtube, bloqueur de distraction youtube, arrêter les recommandations youtube, extension de concentration youtube, masquer le fil d'accueil youtube, rediriger la page d'accueil youtube",
-    "ogTitle": "Bloquez le fil d'accueil de YouTube — Redirigez et restez concentré",
-    "ogDescription": "Bloquez le fil d'accueil de YouTube et redirigez-le vers l'URL de votre choix. Fini le défilement sans fin — la recherche et les vidéos continuent de fonctionner.",
-    "twitterTitle": "Bloquez le fil d'accueil de YouTube — Redirigez et concentrez-vous",
-    "twitterDescription": "Bloquez le fil d'accueil de YouTube et redirigez-le vers l'URL de votre choix. Fini le défilement sans fin — la recherche et les vidéos continuent de fonctionner.",
-    "schemaDescription": "Une extension Chrome qui bloque le fil d'accueil de YouTube et le redirige vers l'URL de votre choix, pour éviter les recommandations sans fin tout en gardant la recherche et les pages vidéo fonctionnelles."
+    "title": "Bloquez la page d'accueil YouTube et arrêtez de procrastiner",
+    "description": "Extension Chrome gratuite qui bloque le fil d'accueil YouTube et le redirige vers l'URL de votre choix. Fini le défilement sans fin et les recommandations — la recherche et les vidéos continuent de fonctionner.",
+    "keywords": "bloquer page d'accueil youtube, supprimer fil youtube, bloqueur de distraction youtube, arrêter recommandations youtube, extension concentration youtube, masquer fil accueil youtube, rediriger page d'accueil youtube",
+    "ogTitle": "Bloquez la page d'accueil YouTube et arrêtez de procrastiner",
+    "ogDescription": "Bloquez le fil d'accueil YouTube et redirigez-le vers l'URL de votre choix. Fini le défilement sans fin — la recherche et les vidéos continuent de fonctionner.",
+    "twitterTitle": "Bloquez la page d'accueil YouTube — Redirigez et restez concentré",
+    "twitterDescription": "Bloquez le fil d'accueil YouTube et redirigez-le vers l'URL de votre choix. Fini le défilement sans fin — la recherche et les vidéos continuent de fonctionner.",
+    "schemaDescription": "Une extension Chrome qui bloque le fil d'accueil YouTube et le redirige vers l'URL de votre choix, pour échapper aux recommandations sans fin tout en gardant la recherche et les pages vidéo pleinement accessibles."
   },
   "switcherLabel": "Langue",
   "nav": {
@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Gratuit · Manifest V3 · Aucun suivi",
-    "h1_before": "Bloquez le fil d'accueil de YouTube — ",
-    "h1_em": "gardez",
-    "h1_after": " la recherche et les vidéos.",
+    "h1_before": "Bloquez la page d'accueil YouTube et ",
+    "h1_em": "arrêtez de procrastiner",
+    "h1_after": ".",
     "lede": "Le fil d'accueil est le plus grand gouffre à temps de YouTube. Cette extension redirige youtube.com vers la page de votre choix — vos tâches, votre agenda, un onglet vierge — dès son chargement. La recherche et les vidéos fonctionnent exactement comme avant.",
     "ctaPrimary": "Ajouter à Chrome — c'est gratuit →",
     "ctaGhost": "Voir le code source sur GitHub",
@@ -42,19 +42,19 @@
   },
   "demo": {
     "kicker": "Voyez-la à l'œuvre",
-    "h2": "Ouvrez YouTube, arrivez sur votre liste.",
-    "lede": "Elle bloque le fil d'accueil de YouTube dès document_start — avant même que le fil ne s'affiche. Aucun éclair de recommandations, aucun défilement sans fin, aucune tentation."
+    "h2": "Ouvrez YouTube, atterrissez sur Todoist — ou la page de votre choix.",
+    "lede": "Elle redirige le fil d'accueil YouTube dès document_start — avant même que le fil ne s'affiche. Aucun éclair de recommandations, aucun défilement sans fin, aucune tentation."
   },
   "features": {
     "kicker": "Pourquoi les gens l'installent",
     "h2": "Précise, pas expéditive.",
     "items": [
-      { "icon": "↳", "title": "Rediriger n'importe où", "desc": "Envoyez la page d'accueil vers n'importe quelle URL — Todoist, Google Calendar, Notion, une page vierge. C'est vous qui décidez où commence la concentration." },
-      { "icon": "✓", "title": "Tout le reste fonctionne", "desc": "Seul le fil d'accueil exact est bloqué. La recherche, les pages de visionnage, les abonnements et l'historique restent totalement intacts." },
-      { "icon": "⏻", "title": "Mettre en pause en un clic", "desc": "Envie du fil un instant ? Basculez l'interrupteur dans la fenêtre de la barre d'outils. Un compteur indique combien de fois il vous a ramené à la concentration." },
-      { "icon": "⦸", "title": "Aucun suivi", "desc": "Aucune analytique, aucun compte, aucun serveur. Vos réglages restent dans le stockage synchronisé de Chrome et ne quittent jamais votre navigateur." },
-      { "icon": "⚡", "title": "Instantanée et légère", "desc": "Du JavaScript pur, aucun framework, aucune interrogation en arrière-plan. Elle redirige avant l'affichage de la page, donc sans aucun scintillement." },
-      { "icon": "⤢", "title": "Synchronisée entre appareils", "desc": "Définissez votre URL de redirection une seule fois. Elle vous suit sur chaque navigateur Chrome où vous êtes connecté." }
+      { "icon": "↳", "title": "Redirigez où vous voulez", "desc": "Envoyez la page d'accueil vers n'importe quelle URL — Todoist, Google Calendar, Notion, une page vierge. C'est vous qui décidez où commence la concentration." },
+      { "icon": "✓", "title": "Tout le reste continue de fonctionner", "desc": "Seule la page d'accueil est redirigée — la recherche, les pages de visionnage, les abonnements et l'historique restent totalement intacts." },
+      { "icon": "⏻", "title": "Mettez en pause en un clic", "desc": "Envie du fil un instant ? Basculez l'interrupteur dans la fenêtre de la barre d'outils. Un compteur indique combien de fois l'extension vous a ramené à la concentration." },
+      { "icon": "⦸", "title": "Zéro suivi", "desc": "Aucune analytique, aucun compte, aucun serveur. Vos réglages restent dans le stockage synchronisé de Chrome et ne quittent jamais votre navigateur." },
+      { "icon": "⚡", "title": "Instantanée et légère", "desc": "Du JavaScript pur, aucun framework, aucun processus en arrière-plan. La redirection se déclenche avant l'affichage de la page — sans le moindre scintillement." },
+      { "icon": "⤢", "title": "Synchronisée entre vos appareils", "desc": "Définissez votre URL de redirection une seule fois. Elle vous suit sur chaque navigateur Chrome où vous êtes connecté." }
     ]
   },
   "how": {
@@ -62,8 +62,8 @@
     "h2": "Trois étapes. Aucune configuration interminable.",
     "steps": [
       { "title": "Ajouter à Chrome", "desc": "Installez depuis le Chrome Web Store. L'icône apparaît dans votre barre d'outils." },
-      { "title": "Choisir une destination", "desc": "Cliquez sur l'icône, saisissez l'URL que vous préférez voir. Par défaut, votre vue Todoist Today." },
-      { "title": "Ouvrir YouTube", "desc": "Allez sur youtube.com et vous arrivez sur votre page au lieu du fil. C'est tout." }
+      { "title": "Saisissez l'URL cible", "desc": "Cliquez sur l'icône, entrez l'URL que vous souhaitez voir à la place. Par défaut : votre vue Todoist Today." },
+      { "title": "Ouvrez YouTube", "desc": "Allez sur youtube.com et vous atterrissez sur votre page, pas sur le fil. C'est tout." }
     ]
   },
   "faq": {
@@ -71,22 +71,22 @@
     "h2": "Bon à savoir.",
     "items": [
       { "q": "Comment bloquer le fil d'accueil de YouTube ?", "a": "Installez l'extension et elle bloque automatiquement le fil d'accueil de YouTube : dès que vous ouvrez youtube.com, elle vous redirige vers une page de votre choix, avant même que le fil ne s'affiche. Rien à configurer — et la recherche et les vidéos continuent de fonctionner." },
-      { "q": "Arrête-t-elle le défilement sans fin et masque-t-elle les recommandations YouTube ?", "a": "Oui. En supprimant entièrement le fil d'accueil — la source du défilement infini, des Shorts et des recommandations personnalisées — il ne reste plus rien à parcourir compulsivement. Vous ne voyez YouTube que lorsque vous cherchez ou ouvrez une vidéo délibérément." },
-      { "q": "Puis-je rediriger la page d'accueil de YouTube vers ma liste de tâches ou Todoist ?", "a": "Oui. Pointez-la vers n'importe quelle URL — votre liste de tâches, votre agenda, un tableau de bord ou un onglet vierge. La redirection par défaut est votre vue Todoist Today, et vous pouvez la modifier en un clic depuis la fenêtre de la barre d'outils." },
-      { "q": "En quoi est-ce différent d'Unhook ou des extensions qui masquent le fil ?", "a": "Les bloqueurs de fil masquent des éléments de la page d'accueil après son chargement. Celle-ci redirige entièrement la page d'accueil, de sorte que le fil ne se charge jamais — tout en laissant le reste de YouTube (recherche, vidéos, abonnements) parfaitement intact." },
-      { "q": "Cela bloque-t-il tout YouTube ?", "a": "Non. Elle redirige uniquement le fil d'accueil sur youtube.com. La recherche, les pages vidéo individuelles, les abonnements, l'historique et les chaînes continuent de fonctionner tout à fait normalement." },
-      { "q": "Cela ralentira-t-il YouTube ?", "a": "Non. Ce sont quelques kilo-octets de JavaScript pur, sans aucun processus en arrière-plan. La redirection s'exécute avant l'affichage de la page, si bien que vous ne voyez jamais le fil se charger." },
+      { "q": "Arrête-t-elle le défilement sans fin et masque-t-elle les recommandations YouTube ?", "a": "Oui. En supprimant entièrement le fil d'accueil — source du défilement infini, des Shorts et des recommandations personnalisées — il ne reste plus rien à parcourir compulsivement. Vous n'accédez à YouTube que lorsque vous cherchez ou ouvrez une vidéo délibérément." },
+      { "q": "Puis-je rediriger la page d'accueil YouTube vers ma liste de tâches ou Todoist ?", "a": "Oui. Pointez-la vers n'importe quelle URL — votre liste de tâches, votre agenda, un tableau de bord ou un onglet vierge. La redirection par défaut mène à votre vue Todoist Today, et vous pouvez la modifier en un clic depuis la fenêtre de la barre d'outils." },
+      { "q": "En quoi est-ce différent d'Unhook ou des extensions qui masquent le fil ?", "a": "Les bloqueurs de fil masquent des éléments sur la page d'accueil après son chargement. Cette extension redirige entièrement la page d'accueil, de sorte que le fil ne se charge jamais — tout en laissant le reste de YouTube (recherche, vidéos, abonnements) parfaitement intact." },
+      { "q": "Cela bloque-t-il tout YouTube ?", "a": "Non. Elle redirige uniquement la page d'accueil sur youtube.com. La recherche, les pages vidéo individuelles, les abonnements, l'historique et les chaînes continuent de fonctionner tout à fait normalement." },
+      { "q": "Cela ralentira-t-il YouTube ?", "a": "Non. Ce sont quelques kilo-octets de JavaScript pur, sans aucun processus en arrière-plan. La redirection se déclenche avant l'affichage de la page — vous ne voyez jamais le fil se charger." },
       { "q": "Fonctionne-t-elle sur Chrome, Edge et Brave ?", "a": "Oui. C'est une extension Manifest V3 conçue pour Chrome, et elle fonctionne sur tout navigateur Chromium — y compris Microsoft Edge, Brave, Arc et Opera." },
-      { "q": "Collecte-t-elle ou envoie-t-elle mes données ?", "a": "Jamais. Aucun suivi, aucune analytique et aucun compte. Votre URL de redirection est stockée uniquement dans le stockage synchronisé de Chrome et ne quitte jamais votre navigateur. Le code source complet est sur GitHub." },
-      { "q": "Et si je veux retrouver le fil temporairement ?", "a": "Ouvrez la fenêtre et basculez l'interrupteur activer/désactiver. La redirection se met en pause jusqu'à ce que vous la réactiviez — aucune désinstallation nécessaire." }
+      { "q": "Collecte-t-elle ou envoie-t-elle mes données ?", "a": "Jamais. Aucun suivi, aucune analytique, aucun compte. Votre URL de redirection est stockée uniquement dans le stockage synchronisé de Chrome et ne quitte jamais votre navigateur. Le code source complet est disponible sur GitHub." },
+      { "q": "Et si je veux retrouver le fil temporairement ?", "a": "Ouvrez la fenêtre contextuelle et basculez l'interrupteur marche/arrêt. La redirection se met en pause jusqu'à ce que vous la réactiviez — aucune désinstallation nécessaire." }
     ]
   },
   "final": {
-    "kicker": "Reprenez l'onglet",
+    "kicker": "Reprenez le contrôle",
     "h2": "Arrêtez de défiler. Commencez à agir."
   },
   "footer": {
-    "text": "YouTube Home Blocker — Redirect & Focus · Sous licence MIT",
+    "text": "YouTube Home Blocker — Redirect & Focus · Licence MIT",
     "github": "GitHub",
     "author": "Iurii Rogulia"
   }

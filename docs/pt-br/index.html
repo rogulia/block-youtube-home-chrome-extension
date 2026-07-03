@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Bloqueie o feed da página inicial do YouTube — mantenha a busca e os vídeos.</title>
+    <title>Bloqueie o feed da página inicial do YouTube e pare de procrastinar.</title>
     <meta name="description" content="Extensão gratuita para Chrome que bloqueia o feed da página inicial do YouTube e o redireciona para qualquer URL. Acabe com a rolagem infinita e as recomendações — a busca e os vídeos continuam funcionando." />
     <meta name="keywords" content="bloquear página inicial do youtube, remover feed do youtube, bloqueador de distração do youtube, parar recomendações do youtube, extensão de foco do youtube, ocultar feed inicial do youtube, redirecionar página inicial do youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pt-br/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Bloqueie o feed da página inicial do YouTube — Redirecione e mantenha o foco" />
     <meta property="og:description" content="Bloqueie o feed da página inicial do YouTube e redirecione-o para qualquer URL. Acabe com a rolagem infinita — a busca e os vídeos continuam funcionando." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/pt-br/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Bloqueie o feed da página inicial do YouTube — Redirecione e foque" />
     <meta name="twitter:description" content="Bloqueie o feed da página inicial do YouTube e redirecione-o para qualquer URL. Acabe com a rolagem infinita — a busca e os vídeos continuam funcionando." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -127,7 +127,7 @@
       "name": "Posso redirecionar a página inicial do YouTube para minha lista de tarefas ou Todoist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Aponte para qualquer URL — sua lista de tarefas, agenda, painel ou uma aba em branco. O redirecionamento padrão é a sua visão Todoist Today, e você pode alterá-lo com um clique no pop-up da barra de ferramentas."
+        "text": "Sim. Aponte para qualquer URL — sua lista de tarefas, agenda, painel ou uma aba em branco. O redirecionamento padrão é a sua página Hoje no Todoist, e você pode alterá-lo com um clique no pop-up da barra de ferramentas."
       }
     },
     {
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Grátis · Manifest V3 · Sem rastreamento</span>
-            <h1>Bloqueie o feed da página inicial do YouTube — <span>mantenha</span> a busca e os vídeos.</h1>
+            <h1>Bloqueie o feed da página inicial do YouTube e <span>pare de procrastinar</span>.</h1>
             <p class="lede">O feed da página inicial é, de longe, o maior consumidor de tempo no YouTube. Esta extensão redireciona o youtube.com para qualquer página que você escolher — suas tarefas, sua agenda, uma aba em branco — no instante em que ele carrega. A busca e os vídeos funcionam exatamente como antes.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Adicionar ao Chrome — é grátis →</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Veja funcionando</span>
-          <h2 class="h2">Abra o YouTube, chegue na sua lista.</h2>
+          <h2 class="h2">Abra o YouTube, caia no Todoist — ou em qualquer página que você escolher.</h2>
           <p class="sec-lede">Ela bloqueia o feed da página inicial do YouTube no <code>document_start</code> — antes que o feed seja renderizado. Sem lampejo de recomendações, sem rolagem infinita, sem tentação.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Abra o YouTube, chegue na sua lista."
+              aria-label="Abra o YouTube, caia no Todoist — ou em qualquer página que você escolher."
             ></video>
           </div>
         </div>
@@ -607,10 +608,10 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Redirecione para qualquer lugar</h3><p>Envie a página inicial para qualquer URL — Todoist, Google Calendar, Notion, uma página em branco. Você decide onde o foco começa.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Todo o resto continua funcionando</h3><p>Apenas o feed exato da página inicial é bloqueado. Busca, páginas de vídeo, inscrições e histórico permanecem completamente intactos.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Todo o resto continua funcionando</h3><p>Só a página inicial em si é redirecionada — busca, páginas de vídeo, inscrições e histórico permanecem completamente intactos.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Pause com um clique</h3><p>Quer o feed por um minuto? Vire o botão no pop-up da barra de ferramentas. Um contador mostra quantas vezes ele te trouxe de volta ao foco.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Zero rastreamento</h3><p>Sem análises, sem contas, sem servidores. Suas configurações ficam no armazenamento de sincronização do Chrome e nunca saem do seu navegador.</p></div>
-        <div class="fc"><div class="ic">⚡</div><h3>Instantâneo e leve</h3><p>JavaScript puro, sem frameworks, sem consultas em segundo plano. Redireciona antes de a página ser pintada, então não há tremulação.</p></div>
+        <div class="fc"><div class="ic">⚡</div><h3>Instantâneo e leve</h3><p>JavaScript puro, sem frameworks, sem consultas em segundo plano. Redireciona antes de a página ser renderizada, então não há tremulação.</p></div>
         <div class="fc"><div class="ic">⤢</div><h3>Sincroniza entre dispositivos</h3><p>Defina sua URL de redirecionamento uma vez. Ela te acompanha em todos os navegadores Chrome em que você estiver conectado.</p></div>
         </div>
       </div>
@@ -623,9 +624,9 @@
           <h2 class="h2">Três passos. Sem labirinto de configuração.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Adicionar ao Chrome</h3><p>Instale pela Chrome Web Store. O ícone aparece na sua barra de ferramentas.</p></div>
-        <div class="st"><div class="n">2</div><h3>Escolha um destino</h3><p>Clique no ícone e digite a URL que você prefere ver. O padrão é a sua visão Todoist Today.</p></div>
-        <div class="st"><div class="n">3</div><h3>Abra o YouTube</h3><p>Acesse o youtube.com e você chega na sua página em vez do feed. É só isso.</p></div>
+          <div class="st"><div class="n">1</div><h3>Adicionar ao Chrome</h3><p>Instale pela Chrome Web Store. O ícone aparece na sua barra de ferramentas.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Adicionar ao Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Escolha a URL de destino</h3><p>Clique no ícone e digite a URL que você prefere ver. O padrão é a sua página Hoje no Todoist.</p></div>
+        <div class="st"><div class="n">3</div><h3>Abra o YouTube</h3><p>Acesse o youtube.com e você cai na sua página em vez do feed. É só isso.</p></div>
         </div>
       </div>
     </section>
@@ -639,7 +640,7 @@
         <div class="faq reveal">
           <details class="q" open><summary>Como bloqueio o feed da página inicial do YouTube?<span class="pl">+</span></summary><p>Instale a extensão e ela bloqueia o feed da página inicial do YouTube automaticamente: no momento em que você abre o youtube.com, ela te redireciona para uma página que você escolher, antes que o feed seja renderizado. Não há nada para configurar — e a busca e os vídeos continuam funcionando.</p></details>
         <details class="q"><summary>Ela acaba com a rolagem infinita e oculta as recomendações do YouTube?<span class="pl">+</span></summary><p>Sim. Ao remover o feed inicial por completo — a fonte da rolagem infinita, dos Shorts e das recomendações personalizadas — não sobra nada para você ficar rolando sem parar. Você só vê o YouTube quando busca ou abre um vídeo de propósito.</p></details>
-        <details class="q"><summary>Posso redirecionar a página inicial do YouTube para minha lista de tarefas ou Todoist?<span class="pl">+</span></summary><p>Sim. Aponte para qualquer URL — sua lista de tarefas, agenda, painel ou uma aba em branco. O redirecionamento padrão é a sua visão Todoist Today, e você pode alterá-lo com um clique no pop-up da barra de ferramentas.</p></details>
+        <details class="q"><summary>Posso redirecionar a página inicial do YouTube para minha lista de tarefas ou Todoist?<span class="pl">+</span></summary><p>Sim. Aponte para qualquer URL — sua lista de tarefas, agenda, painel ou uma aba em branco. O redirecionamento padrão é a sua página Hoje no Todoist, e você pode alterá-lo com um clique no pop-up da barra de ferramentas.</p></details>
         <details class="q"><summary>Como isso é diferente do Unhook ou de extensões que ocultam o feed?<span class="pl">+</span></summary><p>Bloqueadores de feed ocultam elementos na página inicial depois que ela carrega. Esta redireciona a página inicial por completo, então o feed nunca chega a carregar — e ainda deixa o resto do YouTube (busca, vídeos, inscrições) completamente intacto.</p></details>
         <details class="q"><summary>Isso bloqueia todo o YouTube?<span class="pl">+</span></summary><p>Não. Ela apenas redireciona o feed da página inicial no youtube.com. Busca, páginas individuais de vídeo, inscrições, histórico e canais continuam funcionando exatamente como o normal.</p></details>
         <details class="q"><summary>Vai deixar o YouTube mais lento?<span class="pl">+</span></summary><p>Não. São poucos kilobytes de JavaScript puro, sem processo em segundo plano. O redirecionamento acontece antes de a página ser renderizada, então você nem chega a ver o feed carregar.</p></details>

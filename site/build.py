@@ -377,6 +377,7 @@ CSS = """
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -505,14 +506,22 @@ def build_features(items):
     return "\n        ".join(out)
 
 
-def build_steps(steps):
+def build_steps(steps, cta_label):
     out = []
     for i, s in enumerate(steps, 1):
+        cta = ""
+        if i == 1:
+            cta = (
+                f'<a class="btn st-btn" href="{STORE_URL}" '
+                'data-umami-event="add-to-chrome" data-umami-event-placement="how">'
+                f'{et(cta_label)}</a>'
+            )
         out.append(
             '<div class="st">'
             f'<div class="n">{i}</div>'
             f'<h3>{et(s["title"])}</h3>'
             f'<p>{et(s["desc"])}</p>'
+            f'{cta}'
             "</div>"
         )
     return "\n        ".join(out)
@@ -621,10 +630,10 @@ def render(code, native, direction, d):
         "__OG_TITLE__": ea(d["meta"]["ogTitle"]),
         "__OG_DESC__": ea(d["meta"]["ogDescription"]),
         "__OG_URL__": page_url(code),
-        "__OG_IMAGE__": SITE + "assets/screenshot.png",
+        "__OG_IMAGE__": SITE + "assets/og.png",
         "__TW_TITLE__": ea(d["meta"]["twitterTitle"]),
         "__TW_DESC__": ea(d["meta"]["twitterDescription"]),
-        "__TW_IMAGE__": SITE + "assets/screenshot.png",
+        "__TW_IMAGE__": SITE + "assets/og.png",
         "__APP_SCHEMA__": build_app_schema(d, native),
         "__FAQ_SCHEMA__": build_faq_schema(d["faq"]["items"]),
         "__HREFLANG__": build_hreflang(),
@@ -654,7 +663,7 @@ def render(code, native, direction, d):
         "__FEATURES__": build_features(d["features"]["items"]),
         "__HOW_KICKER__": et(d["how"]["kicker"]),
         "__HOW_H2__": et(d["how"]["h2"]),
-        "__STEPS__": build_steps(d["how"]["steps"]),
+        "__STEPS__": build_steps(d["how"]["steps"], d["nav"]["cta"]),
         "__FAQ_KICKER__": et(d["faq"]["kicker"]),
         "__FAQ_H2__": et(d["faq"]["h2"]),
         "__FAQ_ITEMS__": build_faq_items(d["faq"]["items"]),

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Заблокируйте ленту главной страницы YouTube — сохраните поиск и видео.</title>
+    <title>Заблокируйте ленту главной страницы YouTube и перестаньте прокрастинировать.</title>
     <meta name="description" content="Бесплатное расширение для Chrome, которое блокирует ленту главной страницы YouTube и перенаправляет её на любой URL. Остановите бесконечную прокрутку и рекомендации — поиск и видео продолжают работать." />
     <meta name="keywords" content="заблокировать главную youtube, убрать ленту youtube, блокировщик отвлечений youtube, отключить рекомендации youtube, расширение для фокуса youtube, скрыть ленту youtube, перенаправить главную страницу youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ru/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Заблокируйте ленту главной страницы YouTube — перенаправление и фокус" />
     <meta property="og:description" content="Заблокируйте ленту главной страницы YouTube и перенаправьте её на любой URL. Остановите бесконечную прокрутку — поиск и видео продолжают работать." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/ru/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Заблокируйте ленту главной страницы YouTube — перенаправление и фокус" />
     <meta name="twitter:description" content="Заблокируйте ленту главной страницы YouTube и перенаправьте её на любой URL. Остановите бесконечную прокрутку — поиск и видео продолжают работать." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,8 +540,8 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Бесплатно · Manifest V3 · Без слежки</span>
-            <h1>Заблокируйте ленту главной страницы YouTube — <span>сохраните</span> поиск и видео.</h1>
-            <p class="lede">Лента главной страницы — главный пожиратель времени на YouTube. Это расширение перенаправляет youtube.com на любую выбранную вами страницу — ваши задачи, ваш календарь, пустую вкладку — в момент загрузки. Поиск и видео работают точно так же, как раньше.</p>
+            <h1>Заблокируйте ленту главной страницы YouTube и <span>перестаньте прокрастинировать</span>.</h1>
+            <p class="lede">Лента главной страницы — главный пожиратель времени на YouTube. Это расширение в момент загрузки перенаправляет youtube.com на любую выбранную вами страницу — ваши задачи, календарь или пустую вкладку. Поиск и видео при этом работают как обычно.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Добавить в Chrome — бесплатно →</a>
               <a class="btn ghost big" href="https://github.com/rogulia/block-youtube-home-chrome-extension" data-umami-event="view-source-github">Посмотреть исходный код на GitHub</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Посмотрите в действии</span>
-          <h2 class="h2">Откройте YouTube — попадёте в свой список.</h2>
+          <h2 class="h2">Откройте YouTube — попадёте на Todoist или любую другую выбранную страницу.</h2>
           <p class="sec-lede">Оно блокирует ленту главной страницы YouTube на этапе <code>document_start</code> — ещё до того, как лента отрисуется. Никаких вспышек рекомендаций, никакой бесконечной прокрутки, никакого соблазна.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Откройте YouTube — попадёте в свой список."
+              aria-label="Откройте YouTube — попадёте на Todoist или любую другую выбранную страницу."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Перенаправление куда угодно</h3><p>Отправьте главную страницу на любой URL — Todoist, Google Calendar, Notion, пустую страницу. Вы решаете, где начинается фокус.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Всё остальное продолжает работать</h3><p>Блокируется только сама лента главной страницы. Поиск, страницы просмотра, подписки и история остаются полностью нетронутыми.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Всё остальное продолжает работать</h3><p>Перенаправляется только сама главная страница — поиск, страницы просмотра, подписки и история остаются полностью нетронутыми.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Пауза в один клик</h3><p>Хотите ленту на минутку? Переключите тумблер во всплывающем окне на панели инструментов. Счётчик показывает, сколько раз оно вернуло вас к фокусу.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Ноль слежки</h3><p>Никакой аналитики, никаких аккаунтов, никаких серверов. Ваши настройки хранятся в синхронизируемом хранилище Chrome и никогда не покидают браузер.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Мгновенно и невесомо</h3><p>Чистый JavaScript, без фреймворков, без фоновых опросов. Перенаправление срабатывает до отрисовки страницы, поэтому нет мерцания.</p></div>
@@ -623,8 +624,8 @@
           <h2 class="h2">Три шага. Без лабиринта настроек.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Добавить в Chrome</h3><p>Установите из Chrome Web Store. Значок появится на панели инструментов.</p></div>
-        <div class="st"><div class="n">2</div><h3>Выберите пункт назначения</h3><p>Нажмите на значок и введите URL, который хотите видеть вместо ленты. По умолчанию — ваш вид «Сегодня» в Todoist.</p></div>
+          <div class="st"><div class="n">1</div><h3>Добавить в Chrome</h3><p>Установите из Chrome Web Store. Значок появится на панели инструментов.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Добавить в Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Укажите целевой URL</h3><p>Нажмите на значок и введите адрес, который хотите видеть вместо ленты. По умолчанию — ваш раздел «Сегодня» в Todoist.</p></div>
         <div class="st"><div class="n">3</div><h3>Откройте YouTube</h3><p>Зайдите на youtube.com — и вы попадёте на свою страницу вместо ленты. Вот и всё.</p></div>
         </div>
       </div>

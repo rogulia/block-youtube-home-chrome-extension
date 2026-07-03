@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Blokeeri YouTube'i avalehe voog — säilita otsing ja videod.</title>
+    <title>Blokeeri YouTube'i avalehe voog ja lõpeta venitamine.</title>
     <meta name="description" content="Tasuta Chrome&#x27;i laiendus, mis blokeerib YouTube&#x27;i avalehe voo ja suunab selle ümber ükskõik millisele URL-ile. Lõpeta lõputu kerimine ja soovitused — otsing ja videod töötavad edasi." />
     <meta name="keywords" content="blokeeri youtube&#x27;i avaleht, eemalda youtube&#x27;i voog, youtube&#x27;i tähelepanuhajutaja blokeerija, peata youtube&#x27;i soovitused, youtube&#x27;i fookuse laiendus, peida youtube&#x27;i avalehe voog, suuna youtube&#x27;i avaleht ümber" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/et/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Blokeeri YouTube&#x27;i avalehe voog — suuna ümber ja püsi fookuses" />
     <meta property="og:description" content="Blokeeri YouTube&#x27;i avalehe voog ja suuna see ümber ükskõik millisele URL-ile. Lõpeta lõputu kerimine — otsing ja videod töötavad edasi." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/et/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Blokeeri YouTube&#x27;i avalehe voog — suuna ümber ja keskendu" />
     <meta name="twitter:description" content="Blokeeri YouTube&#x27;i avalehe voog ja suuna see ümber ükskõik millisele URL-ile. Lõpeta lõputu kerimine — otsing ja videod töötavad edasi." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Tasuta · Manifest V3 · Ei jälgi</span>
-            <h1>Blokeeri YouTube'i avalehe voog — <span>säilita</span> otsing ja videod.</h1>
+            <h1>Blokeeri YouTube'i avalehe voog ja <span>lõpeta venitamine</span>.</h1>
             <p class="lede">Avalehe voog on YouTube'is suurim ajaneelaja. See laiendus suunab youtube.com'i ümber sinu valitud lehele — sinu ülesanded, sinu kalender, tühi vaheleht — hetkel, mil see laadib. Otsing ja videod töötavad täpselt nagu varem.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Lisa Chrome'i — see on tasuta →</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Vaata, kuidas see töötab</span>
-          <h2 class="h2">Ava YouTube, jõua oma nimekirja.</h2>
+          <h2 class="h2">Ava YouTube, jõua Todoisti — või ükskõik millisele lehele, mille ise valid.</h2>
           <p class="sec-lede">See blokeerib YouTube'i avalehe voo <code>document_start</code> ajal — enne kui voog üldse renderdatakse. Ei mingit soovituste välgatust, lõputut kerimist ega kiusatust.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Ava YouTube, jõua oma nimekirja."
+              aria-label="Ava YouTube, jõua Todoisti — või ükskõik millisele lehele, mille ise valid."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Suuna kuhu tahes</h3><p>Saada avaleht ükskõik millisele URL-ile — Todoist, Google Calendar, Notion, tühi leht. Sina otsustad, kus fookus algab.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Kõik muu töötab edasi</h3><p>Blokeeritakse ainult täpne avalehe voog. Otsing, vaatamislehed, tellimused ja ajalugu jäävad täiesti puutumata.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Kõik muu töötab edasi</h3><p>Ümber suunatakse ainult avaleht ise — otsing, videolehed, tellimused ja ajalugu jäävad täiesti puutumata.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Peata ühe klõpsuga</h3><p>Tahad voogu hetkeks? Lülita nupp tööriistariba hüpikaknas. Loendur näitab, kui tihti see sind fookuse juurde tagasi saatis.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Ei mingit jälgimist</h3><p>Ei mingit analüütikat, kontosid ega servereid. Sinu seaded elavad Chrome'i sünkroonimissalvestuses ega lahku kunagi sinu brauserist.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Kohene ja kaalutu</h3><p>Puhas JavaScript, ilma raamistike ja taustaküsitlusteta. See suunab ümber enne, kui leht joonistatakse, seega pole ühtegi vilkumist.</p></div>
@@ -623,8 +624,8 @@
           <h2 class="h2">Kolm sammu. Ei mingit seadistamise küülikuauku.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Lisa Chrome'i</h3><p>Paigalda Chrome Web Store'ist. Ikoon ilmub sinu tööriistaribale.</p></div>
-        <div class="st"><div class="n">2</div><h3>Vali sihtkoht</h3><p>Klõpsa ikoonil ja sisesta URL, mida eelistaksid näha. Vaikimisi sinu Todoisti Täna vaade.</p></div>
+          <div class="st"><div class="n">1</div><h3>Lisa Chrome'i</h3><p>Paigalda Chrome Web Store'ist. Ikoon ilmub sinu tööriistaribale.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Lisa Chrome'i</a></div>
+        <div class="st"><div class="n">2</div><h3>Sisesta siht-URL</h3><p>Klõpsa ikoonil ja sisesta veebiaadress, kuhu soovid jõuda. Vaikimisi on selleks Todoisti Täna vaade.</p></div>
         <div class="st"><div class="n">3</div><h3>Ava YouTube</h3><p>Mine youtube.com'i ja jõuad voo asemel oma lehele. See ongi kõik.</p></div>
         </div>
       </div>

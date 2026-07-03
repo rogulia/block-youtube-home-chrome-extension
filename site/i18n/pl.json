@@ -18,16 +18,16 @@
   },
   "hero": {
     "eyebrow": "Za darmo · Manifest V3 · Bez śledzenia",
-    "h1_before": "Zablokuj feed strony głównej YouTube — ",
-    "h1_em": "zachowaj",
-    "h1_after": " wyszukiwanie i filmy.",
+    "h1_before": "Zablokuj feed strony głównej YouTube i ",
+    "h1_em": "przestań prokrastynować",
+    "h1_after": ".",
     "lede": "Feed strony głównej to zdecydowanie największy pożeracz czasu na YouTube. To rozszerzenie przekierowuje youtube.com na dowolną wybraną przez Ciebie stronę — Twoje zadania, kalendarz, pustą kartę — w momencie jej wczytania. Wyszukiwanie i filmy działają dokładnie tak jak wcześniej.",
     "ctaPrimary": "Dodaj do Chrome — to za darmo →",
     "ctaGhost": "Zobacz kod źródłowy na GitHub",
     "trust": [
       { "num": "0", "label": "zebranych danych" },
       { "num": "0", "label": "wymaganych kont" },
-      { "num": "1-kliknięcie", "label": "przełącznik wł./wył." }
+      { "num": "1 klik", "label": "przełącznik wł./wył." }
     ]
   },
   "ba": {
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "Zobacz, jak działa",
-    "h2": "Otwórz YouTube, wyląduj na swojej liście.",
+    "h2": "Otwórz YouTube, wyląduj na Todoist — albo na dowolnej stronie, którą wybierzesz.",
     "lede": "Blokuje feed strony głównej YouTube na etapie document_start — zanim feed w ogóle się wyrenderuje. Bez błysku rekomendacji, bez niekończącego się przewijania, bez pokusy."
   },
   "features": {
@@ -50,19 +50,19 @@
     "h2": "Precyzyjnie, a nie młotem.",
     "items": [
       { "icon": "↳", "title": "Przekieruj gdziekolwiek", "desc": "Wyślij stronę główną na dowolny adres URL — Todoist, Google Calendar, Notion, pustą stronę. To Ty decydujesz, gdzie zaczyna się skupienie." },
-      { "icon": "✓", "title": "Cała reszta nadal działa", "desc": "Blokowany jest wyłącznie sam feed strony głównej. Wyszukiwanie, strony filmów, subskrypcje i historia pozostają całkowicie nietknięte." },
+      { "icon": "✓", "title": "Cała reszta nadal działa", "desc": "Przekierowywana jest tylko sama strona główna — wyszukiwanie, strony filmów, subskrypcje i historia pozostają całkowicie nienaruszone." },
       { "icon": "⏻", "title": "Wstrzymaj jednym kliknięciem", "desc": "Chcesz feed na chwilę? Przełącz przełącznik w wyskakującym okienku na pasku narzędzi. Licznik pokazuje, jak często przywrócił Cię do skupienia." },
-      { "icon": "⦸", "title": "Zero śledzenia", "desc": "Bez analityki, bez kont, bez serwerów. Twoje ustawienia żyją w pamięci synchronizacji Chrome i nigdy nie opuszczają przeglądarki." },
-      { "icon": "⚡", "title": "Natychmiastowe i lekkie", "desc": "Czysty JavaScript, bez frameworków, bez odpytywania w tle. Przekierowuje, zanim strona się wyrysuje, więc nie ma migotania." },
+      { "icon": "⦸", "title": "Zero śledzenia", "desc": "Bez analityki, bez kont, bez serwerów. Twoje ustawienia są przechowywane w synchronizacji Chrome i nigdy nie opuszczają przeglądarki." },
+      { "icon": "⚡", "title": "Natychmiastowe i lekkie", "desc": "Czysty JavaScript, bez frameworków, bez odpytywania w tle. Przekierowuje zanim strona się wyrenderuje, więc nie ma żadnego migotania." },
       { "icon": "⤢", "title": "Synchronizacja między urządzeniami", "desc": "Ustaw swój adres przekierowania raz. Podąża za Tobą do każdej przeglądarki Chrome, do której jesteś zalogowany." }
     ]
   },
   "how": {
     "kicker": "Konfiguracja zajmuje 20 sekund",
-    "h2": "Trzy kroki. Żadnej króliczej nory konfiguracji.",
+    "h2": "Trzy kroki. Zero grzebania w ustawieniach.",
     "steps": [
       { "title": "Dodaj do Chrome", "desc": "Zainstaluj z Chrome Web Store. Ikona pojawi się na pasku narzędzi." },
-      { "title": "Wybierz miejsce docelowe", "desc": "Kliknij ikonę, wpisz adres URL, który wolisz widzieć. Domyślnie jest to widok Todoist Today." },
+      { "title": "Podaj docelowy adres URL", "desc": "Kliknij ikonę, wpisz adres URL, który chcesz widzieć zamiast feedu. Domyślnie jest to widok Todoist Today." },
       { "title": "Otwórz YouTube", "desc": "Wejdź na youtube.com i wylądujesz na swojej stronie zamiast na feedzie. To wszystko." }
     ]
   },

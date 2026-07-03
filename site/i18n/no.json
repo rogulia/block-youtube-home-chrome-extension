@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Gratis · Manifest V3 · Ingen sporing",
-    "h1_before": "Blokker YouTube-startsidefeeden — ",
-    "h1_em": "behold",
-    "h1_after": " søk og videoer.",
+    "h1_before": "Blokker YouTube-startsidefeeden og ",
+    "h1_em": "slutt å prokrastinere",
+    "h1_after": ".",
     "lede": "Startsidefeeden er den desidert største tidstyven på YouTube. Denne utvidelsen omdirigerer youtube.com til hvilken som helst side du velger — oppgavene dine, kalenderen din, en tom fane — i det øyeblikket den lastes. Søk og videoer fungerer akkurat som før.",
     "ctaPrimary": "Legg til i Chrome — det er gratis →",
     "ctaGhost": "Se kildekoden på GitHub",
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "Se det i praksis",
-    "h2": "Åpne YouTube, land på listen din.",
+    "h2": "Åpne YouTube, land på Todoist — eller en hvilken som helst side du velger.",
     "lede": "Den blokkerer YouTube-startsidefeeden ved document_start — før feeden i det hele tatt vises. Ingen glimt av anbefalinger, ingen endeløs skrolling, ingen fristelse."
   },
   "features": {
@@ -50,7 +50,7 @@
     "h2": "Kirurgisk, ikke slegge.",
     "items": [
       { "icon": "↳", "title": "Omdiriger hvor som helst", "desc": "Send startsiden til hvilken som helst URL — Todoist, Google Calendar, Notion, en tom side. Du bestemmer hvor fokuset begynner." },
-      { "icon": "✓", "title": "Alt annet fungerer fortsatt", "desc": "Bare selve startsidefeeden blokkeres. Søk, videosider, abonnementer og historikk forblir helt urørt." },
+      { "icon": "✓", "title": "Alt annet fungerer fortsatt", "desc": "Det er bare selve startsiden som omdirigeres — søk, videosider, abonnementer og historikk forblir helt urørt." },
       { "icon": "⏻", "title": "Sett på pause med ett klikk", "desc": "Vil du ha feeden et øyeblikk? Vipp bryteren i verktøylinje-popupen. En teller viser hvor ofte den sendte deg tilbake til fokus." },
       { "icon": "⦸", "title": "Null sporing", "desc": "Ingen analyse, ingen kontoer, ingen servere. Innstillingene dine ligger i Chromes synkroniseringslager og forlater aldri nettleseren din." },
       { "icon": "⚡", "title": "Umiddelbar & vektløs", "desc": "Ren JavaScript, ingen rammeverk, ingen bakgrunnspolling. Den omdirigerer før siden tegnes, så det er ingen flimring." },
@@ -62,7 +62,7 @@
     "h2": "Tre trinn. Ingen konfigurasjonsfelle.",
     "steps": [
       { "title": "Legg til i Chrome", "desc": "Installer fra Chrome Web Store. Ikonet dukker opp i verktøylinjen din." },
-      { "title": "Velg et mål", "desc": "Klikk på ikonet, skriv inn URL-en du heller vil se. Standard er din Todoist Today-visning." },
+      { "title": "Velg en mål-URL", "desc": "Klikk på ikonet og skriv inn URL-en du vil landes på. Standard er din Todoist Today-visning." },
       { "title": "Åpne YouTube", "desc": "Gå til youtube.com, og du lander på siden din i stedet for feeden. Det er hele greia." }
     ]
   },

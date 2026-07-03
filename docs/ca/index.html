@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Bloqueja el feed de la pàgina d'inici de YouTube — conserva la cerca i els vídeos.</title>
+    <title>Bloqueja el feed de la pàgina d'inici de YouTube i deixa de procrastinar.</title>
     <meta name="description" content="Extensió gratuïta de Chrome que bloqueja el feed de la pàgina d&#x27;inici de YouTube i el redirigeix a qualsevol URL. Atura el desplaçament infinit i les recomanacions — la cerca i els vídeos continuen funcionant." />
     <meta name="keywords" content="bloquejar pàgina d&#x27;inici de youtube, treure el feed de youtube, bloquejador de distraccions youtube, aturar recomanacions de youtube, extensió de concentració youtube, amagar el feed d&#x27;inici de youtube, redirigir la pàgina d&#x27;inici de youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/ca/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Bloqueja el feed de la pàgina d&#x27;inici de YouTube — redirigeix i concentra&#x27;t" />
     <meta property="og:description" content="Bloqueja el feed de la pàgina d&#x27;inici de YouTube i redirigeix-lo a qualsevol URL. Atura el desplaçament infinit — la cerca i els vídeos continuen funcionant." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/ca/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Bloqueja el feed de la pàgina d&#x27;inici de YouTube — redirigeix i concentra&#x27;t" />
     <meta name="twitter:description" content="Bloqueja el feed de la pàgina d&#x27;inici de YouTube i redirigeix-lo a qualsevol URL. Atura el desplaçament infinit — la cerca i els vídeos continuen funcionant." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -135,7 +135,7 @@
       "name": "En què es diferencia d'Unhook o de les extensions que amaguen el feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Els bloquejadors de feed amaguen elements de la pàgina d'inici després que es carregui. Aquesta redirigeix la pàgina d'inici del tot, així que el feed no es carrega mai — però deixa la resta de YouTube (cerca, vídeos, subscripcions) completament intacta."
+        "text": "Les extensions que amaguen el feed oculten elements de la pàgina d'inici després que es carregui. Aquesta redirigeix la pàgina d'inici del tot, de manera que el feed no es carrega mai — però deixa la resta de YouTube (cerca, vídeos, subscripcions) completament intacta."
       }
     },
     {
@@ -167,7 +167,7 @@
       "name": "Recull o envia les meves dades?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mai. No hi ha seguiment, ni analítiques, ni comptes. El teu URL de redirecció es desa només a l'emmagatzematge sync de Chrome i mai surt del navegador. El codi font complet és a GitHub."
+        "text": "Mai. No hi ha seguiment, ni analítiques, ni comptes. L'URL de redirecció es desa només a l'emmagatzematge sync de Chrome i mai surt del navegador. El codi font complet és a GitHub."
       }
     },
     {
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Gratuït · Manifest V3 · Sense seguiment</span>
-            <h1>Bloqueja el feed de la pàgina d'inici de YouTube — <span>conserva</span> la cerca i els vídeos.</h1>
+            <h1>Bloqueja el feed de la pàgina d'inici de YouTube i <span>deixa de procrastinar</span>.</h1>
             <p class="lede">El feed de la pàgina d'inici és el que més temps roba a YouTube. Aquesta extensió redirigeix youtube.com a qualsevol pàgina que triïs — les teves tasques, el teu calendari, una pestanya en blanc — en l'instant en què es carrega. La cerca i els vídeos funcionen exactament igual que abans.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Afegeix a Chrome — és gratuït →</a>
@@ -579,8 +580,8 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Mira com funciona</span>
-          <h2 class="h2">Obre YouTube i arriba a la teva llista.</h2>
-          <p class="sec-lede">Bloqueja el feed de la pàgina d'inici de YouTube en el <code>document_start</code> — abans que el feed es renderitzi. Sense flaix de recomanacions, sense desplaçament infinit, sense temptació.</p>
+          <h2 class="h2">Obre YouTube i aterra a Todoist — o a qualsevol pàgina que triïs.</h2>
+          <p class="sec-lede">Redirigeix el feed de la pàgina d'inici de YouTube en el <code>document_start</code> — abans que el feed es renderitzi. Sense cap flaix de recomanacions, sense desplaçament infinit, sense temptació.</p>
         </div>
         <div class="demo-wrap reveal">
           <div class="demo-frame">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Obre YouTube i arriba a la teva llista."
+              aria-label="Obre YouTube i aterra a Todoist — o a qualsevol pàgina que triïs."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Redirigeix on vulguis</h3><p>Envia la pàgina d'inici a qualsevol URL — Todoist, Google Calendar, Notion, una pàgina en blanc. Tu decideixes on comença la concentració.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Tota la resta continua funcionant</h3><p>Només es bloqueja el feed exacte de la pàgina d'inici. La cerca, les pàgines de vídeo, les subscripcions i l'historial queden completament intactes.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Tota la resta continua funcionant</h3><p>Només es redirigeix la pàgina d'inici — la cerca, les pàgines de vídeo, les subscripcions i l'historial queden completament intactes.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Pausa amb un clic</h3><p>Vols el feed un moment? Canvia l'interruptor a la finestra emergent de la barra d'eines. Un comptador mostra quantes vegades t'ha retornat a la concentració.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Zero seguiment</h3><p>Sense analítiques, sense comptes, sense servidors. La teva configuració viu a l'emmagatzematge sync de Chrome i mai surt del navegador.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Instantani i lleuger</h3><p>JavaScript senzill, sense frameworks, sense consultes en segon pla. Redirigeix abans que la pàgina es pinti, així que no hi ha parpelleig.</p></div>
@@ -623,8 +624,8 @@
           <h2 class="h2">Tres passos. Sense laberints de configuració.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Afegeix a Chrome</h3><p>Instal·la-la des de la Chrome Web Store. La icona apareix a la teva barra d'eines.</p></div>
-        <div class="st"><div class="n">2</div><h3>Tria una destinació</h3><p>Fes clic a la icona i escriu l'URL que preferiries veure. Per defecte és la vista Todoist Avui.</p></div>
+          <div class="st"><div class="n">1</div><h3>Afegeix a Chrome</h3><p>Instal·la-la des de la Chrome Web Store. La icona apareix a la teva barra d'eines.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Afegeix a Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Tria l'URL de destinació</h3><p>Fes clic a la icona i escriu l'URL que vols veure. Per defecte és la vista Todoist Avui.</p></div>
         <div class="st"><div class="n">3</div><h3>Obre YouTube</h3><p>Entra a youtube.com i arribes a la teva pàgina en lloc del feed. Això és tot.</p></div>
         </div>
       </div>
@@ -640,11 +641,11 @@
           <details class="q" open><summary>Com bloquejo el feed de la pàgina d'inici de YouTube?<span class="pl">+</span></summary><p>Instal·la l'extensió i bloqueja el feed de la pàgina d'inici de YouTube automàticament: en el moment en què obres youtube.com, et redirigeix a una pàgina que tries, abans que el feed es renderitzi. No hi ha res a configurar — i la cerca i els vídeos continuen funcionant.</p></details>
         <details class="q"><summary>Atura el desplaçament infinit i amaga les recomanacions de YouTube?<span class="pl">+</span></summary><p>Sí. En eliminar completament el feed d'inici — la font del desplaçament infinit, els Shorts i les recomanacions personalitzades — no queda res per fer scroll compulsiu. Només veus YouTube quan cerques o obres un vídeo deliberadament.</p></details>
         <details class="q"><summary>Puc redirigir la pàgina d'inici de YouTube a la meva llista de tasques o a Todoist?<span class="pl">+</span></summary><p>Sí. Apunta-la a qualsevol URL — la teva llista de tasques, calendari, tauler o una pestanya en blanc. La redirecció per defecte és la vista Todoist Avui, i la pots canviar amb un clic des de la finestra emergent de la barra d'eines.</p></details>
-        <details class="q"><summary>En què es diferencia d'Unhook o de les extensions que amaguen el feed?<span class="pl">+</span></summary><p>Els bloquejadors de feed amaguen elements de la pàgina d'inici després que es carregui. Aquesta redirigeix la pàgina d'inici del tot, així que el feed no es carrega mai — però deixa la resta de YouTube (cerca, vídeos, subscripcions) completament intacta.</p></details>
+        <details class="q"><summary>En què es diferencia d'Unhook o de les extensions que amaguen el feed?<span class="pl">+</span></summary><p>Les extensions que amaguen el feed oculten elements de la pàgina d'inici després que es carregui. Aquesta redirigeix la pàgina d'inici del tot, de manera que el feed no es carrega mai — però deixa la resta de YouTube (cerca, vídeos, subscripcions) completament intacta.</p></details>
         <details class="q"><summary>Això bloqueja tot YouTube?<span class="pl">+</span></summary><p>No. Només redirigeix el feed de la pàgina d'inici de youtube.com. La cerca, les pàgines de vídeo individuals, les subscripcions, l'historial i els canals continuen funcionant exactament com sempre.</p></details>
         <details class="q"><summary>Alentirà YouTube?<span class="pl">+</span></summary><p>No. Són uns pocs kilobytes de JavaScript senzill sense cap procés en segon pla. La redirecció s'executa abans que la pàgina es renderitzi, així que ni tan sols veus carregar-se el feed.</p></details>
         <details class="q"><summary>Funciona a Chrome, Edge i Brave?<span class="pl">+</span></summary><p>Sí. És una extensió Manifest V3 creada per a Chrome, i funciona en qualsevol navegador Chromium — inclosos Microsoft Edge, Brave, Arc i Opera.</p></details>
-        <details class="q"><summary>Recull o envia les meves dades?<span class="pl">+</span></summary><p>Mai. No hi ha seguiment, ni analítiques, ni comptes. El teu URL de redirecció es desa només a l'emmagatzematge sync de Chrome i mai surt del navegador. El codi font complet és a GitHub.</p></details>
+        <details class="q"><summary>Recull o envia les meves dades?<span class="pl">+</span></summary><p>Mai. No hi ha seguiment, ni analítiques, ni comptes. L'URL de redirecció es desa només a l'emmagatzematge sync de Chrome i mai surt del navegador. El codi font complet és a GitHub.</p></details>
         <details class="q"><summary>I si vull recuperar el feed temporalment?<span class="pl">+</span></summary><p>Obre la finestra emergent i canvia l'interruptor d'activació. La redirecció es posa en pausa fins que la tornes a activar — sense necessitat de desinstal·lar res.</p></details>
         </div>
       </div>

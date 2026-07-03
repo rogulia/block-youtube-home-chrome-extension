@@ -2,28 +2,28 @@
   "langName": "Magyar",
   "dir": "ltr",
   "meta": {
-    "title": "Blokkold a YouTube kezdőlap feedjét — irányítsd át és maradj fókuszban",
-    "description": "Ingyenes Chrome-bővítmény, amely blokkolja a YouTube kezdőlap feedjét, és bármilyen URL-re átirányítja. Állítsd meg a végtelen görgetést és az ajánlásokat — a keresés és a videók továbbra is működnek.",
+    "title": "Blokkold a YouTube kezdőlapját — irányítsd át és maradj fókuszban",
+    "description": "Ingyenes Chrome-bővítmény, amely blokkolja a YouTube kezdőlap feedjét, és bármely URL-re átirányítja. Állítsd meg a végtelen görgetést és az ajánlásokat — a keresés és a videók továbbra is működnek.",
     "keywords": "youtube kezdőlap blokkolása, youtube feed eltávolítása, youtube figyelemelterelés blokkoló, youtube ajánlások leállítása, youtube fókusz bővítmény, youtube kezdőlap feed elrejtése, youtube kezdőlap átirányítása",
-    "ogTitle": "Blokkold a YouTube kezdőlap feedjét — irányítsd át és maradj fókuszban",
-    "ogDescription": "Blokkold a YouTube kezdőlap feedjét, és irányítsd át bármilyen URL-re. Állítsd meg a végtelen görgetést — a keresés és a videók továbbra is működnek.",
-    "twitterTitle": "Blokkold a YouTube kezdőlap feedjét — irányítsd át és fókuszálj",
-    "twitterDescription": "Blokkold a YouTube kezdőlap feedjét, és irányítsd át bármilyen URL-re. Állítsd meg a végtelen görgetést — a keresés és a videók továbbra is működnek.",
-    "schemaDescription": "Chrome-bővítmény, amely blokkolja a YouTube kezdőlap feedjét, és az általad választott bármely URL-re átirányítja, így elkerülöd a végtelen ajánlásokat, miközben a keresés és a videóoldalak továbbra is működnek."
+    "ogTitle": "Blokkold a YouTube kezdőlapját — irányítsd át és maradj fókuszban",
+    "ogDescription": "Blokkold a YouTube kezdőlap feedjét, és irányítsd át bármely URL-re. Állítsd meg a végtelen görgetést — a keresés és a videók továbbra is működnek.",
+    "twitterTitle": "Blokkold a YouTube kezdőlapját — irányítsd át és fókuszálj",
+    "twitterDescription": "Blokkold a YouTube kezdőlap feedjét, és irányítsd át bármely URL-re. Állítsd meg a végtelen görgetést — a keresés és a videók továbbra is működnek.",
+    "schemaDescription": "Chrome-bővítmény, amely blokkolja a YouTube kezdőlap feedjét, és az általad választott bármely URL-re átirányítja — így elkerülöd a végtelen ajánlásokat, miközben a keresés és a videóoldalak zavartalanul működnek."
   },
   "switcherLabel": "Nyelv",
   "nav": {
     "brand": "Home Blocker",
-    "cta": "Hozzáadás a Chrome-hoz"
+    "cta": "Hozzáadás Chrome-hoz"
   },
   "hero": {
     "eyebrow": "Ingyenes · Manifest V3 · Nyomkövetés nélkül",
-    "h1_before": "Blokkold a YouTube kezdőlap feedjét — ",
-    "h1_em": "tartsd meg",
-    "h1_after": " a keresést és a videókat.",
+    "h1_before": "Blokkold a YouTube kezdőlapját, és ",
+    "h1_em": "hagyj fel a halogatással",
+    "h1_after": ".",
     "lede": "A kezdőlap feedje a YouTube legnagyobb időrablója. Ez a bővítmény betöltéskor azonnal átirányítja a youtube.com-ot az általad választott oldalra — a feladataidra, a naptáradra, egy üres lapra. A keresés és a videók pontosan úgy működnek, mint korábban.",
-    "ctaPrimary": "Hozzáadás a Chrome-hoz — ingyenes →",
-    "ctaGhost": "Forráskód megtekintése a GitHubon",
+    "ctaPrimary": "Hozzáadás Chrome-hoz — ingyenes →",
+    "ctaGhost": "Forráskód megtekintése GitHubon",
     "trust": [
       { "num": "0", "label": "gyűjtött adat" },
       { "num": "0", "label": "szükséges fiók" },
@@ -42,27 +42,27 @@
   },
   "demo": {
     "kicker": "Nézd meg működés közben",
-    "h2": "Nyisd meg a YouTube-ot, a listádon landolsz.",
-    "lede": "A YouTube kezdőlap feedjét már a document_start pillanatában blokkolja — mielőtt a feed egyáltalán megjelenne. Nincs felvillanó ajánlás, nincs végtelen görgetés, nincs kísértés."
+    "h2": "Megnyitod a YouTube-ot, a Todoistra kerülsz — vagy bármely más oldalra, amit választottál.",
+    "lede": "A bővítmény a document_start pillanatában átirányítja a YouTube kezdőlapját — még mielőtt a feed egyáltalán megjelenhetne. Nincs felvillanó ajánlás, nincs végtelen görgetés, nincs kísértés."
   },
   "features": {
     "kicker": "Miért telepítik az emberek",
     "h2": "Sebészi pontosság, nem pöröly.",
     "items": [
-      { "icon": "↳", "title": "Átirányítás bárhová", "desc": "Küldd a kezdőlapot bármilyen URL-re — Todoist, Google Calendar, Notion, egy üres oldal. Te döntöd el, hol kezdődik a fókusz." },
-      { "icon": "✓", "title": "Minden más továbbra is működik", "desc": "Csak a konkrét kezdőlap feed van blokkolva. A keresés, a lejátszóoldalak, a feliratkozások és az előzmények teljesen érintetlenek maradnak." },
+      { "icon": "↳", "title": "Átirányítás bárhová", "desc": "Küldd a kezdőlapot bármely URL-re — Todoist, Google Calendar, Notion, egy üres oldal. Te döntöd el, hol kezdődik a fókusz." },
+      { "icon": "✓", "title": "Minden más zavartalanul működik", "desc": "Kizárólag a kezdőlap kerül átirányításra — a keresés, a videóoldalak, a feliratkozások és az előzmények teljesen érintetlenek maradnak." },
       { "icon": "⏻", "title": "Szüneteltetés egy kattintással", "desc": "Egy percre kellene a feed? Kapcsold át a kapcsolót az eszköztár előugró ablakában. Egy számláló mutatja, hányszor terelt vissza a fókuszhoz." },
-      { "icon": "⦸", "title": "Nulla nyomkövetés", "desc": "Nincs analitika, nincs fiók, nincs szerver. A beállításaid a Chrome szinkronizált tárhelyén élnek, és soha nem hagyják el a böngésződet." },
+      { "icon": "⦸", "title": "Nulla nyomkövetés", "desc": "Nincs analitika, nincs fiók, nincs szerver. A beállításaid a Chrome szinkronizált tárhelyén tárolódnak, és soha nem hagyják el a böngésződet." },
       { "icon": "⚡", "title": "Azonnali és pehelykönnyű", "desc": "Egyszerű JavaScript, keretrendszerek nélkül, háttérfigyelés nélkül. Az oldal kirajzolása előtt átirányít, így nincs villódzás." },
-      { "icon": "⤢", "title": "Szinkronizál az eszközök között", "desc": "Állítsd be az átirányítási URL-t egyszer. Elkísér minden Chrome böngészőbe, ahová bejelentkeztél." }
+      { "icon": "⤢", "title": "Szinkronizál az eszközök között", "desc": "Add meg az átirányítási URL-t egyszer. Elkísér minden Chrome-böngészőbe, ahová be vagy jelentkezve." }
     ]
   },
   "how": {
     "kicker": "A beállítás 20 másodperc",
     "h2": "Három lépés. Semmi konfigurációs útvesztő.",
     "steps": [
-      { "title": "Hozzáadás a Chrome-hoz", "desc": "Telepítsd a Chrome Web Store-ból. Az ikon megjelenik az eszköztáradon." },
-      { "title": "Válassz célt", "desc": "Kattints az ikonra, írd be az URL-t, amit inkább látnál. Alapértelmezés szerint a Todoist Today nézeted." },
+      { "title": "Hozzáadás Chrome-hoz", "desc": "Telepítsd a Chrome Web Store-ból. Az ikon megjelenik az eszköztáradon." },
+      { "title": "Add meg a célcímet", "desc": "Kattints az ikonra, írd be a kívánt URL-t. Alapértelmezés szerint a Todoist Today nézeted." },
       { "title": "Nyisd meg a YouTube-ot", "desc": "Menj a youtube.com-ra, és a feed helyett a saját oldaladon landolsz. Ennyi az egész." }
     ]
   },
@@ -70,15 +70,15 @@
     "kicker": "Kérdések",
     "h2": "Jó tudni.",
     "items": [
-      { "q": "Hogyan blokkolhatom a YouTube kezdőlap feedjét?", "a": "Telepítsd a bővítményt, és az automatikusan blokkolja a YouTube kezdőlap feedjét: abban a pillanatban, amikor megnyitod a youtube.com-ot, átirányít egy általad választott oldalra, mielőtt a feed egyáltalán megjelenne. Nincs mit beállítani — a keresés és a videók pedig továbbra is működnek." },
-      { "q": "Megállítja a végtelen görgetést és elrejti a YouTube-ajánlásokat?", "a": "Igen. A kezdőlap feed teljes eltávolításával — amely a végtelen görgetés, a Shorts és a személyre szabott ajánlások forrása — nem marad semmi, amit kényszeresen görgethetnél. A YouTube-ot csak akkor látod, ha szándékosan keresel vagy megnyitsz egy videót." },
-      { "q": "Átirányíthatom a YouTube kezdőlapját a feladatlistámra vagy a Todoistra?", "a": "Igen. Irányítsd bármilyen URL-re — a feladatlistádra, naptáradra, irányítópultodra vagy egy üres lapra. Az alapértelmezett átirányítás a Todoist Today nézeted, és egyetlen kattintással megváltoztathatod az eszköztár előugró ablakából." },
-      { "q": "Miben különbözik ez az Unhooktól vagy a feedet elrejtő bővítményektől?", "a": "A feed-blokkolók az elemeket a kezdőlap betöltése után rejtik el. Ez teljesen átirányítja a kezdőlapot, így a feed soha nem is töltődik be — a YouTube többi részét (keresés, videók, feliratkozások) viszont teljesen érintetlenül hagyja." },
-      { "q": "Ez az egész YouTube-ot blokkolja?", "a": "Nem. Csak a youtube.com kezdőlap feedjét irányítja át. A keresés, az egyes videóoldalak, a feliratkozások, az előzmények és a csatornák mind pontosan úgy működnek, mint általában." },
-      { "q": "Lelassítja a YouTube-ot?", "a": "Nem. Néhány kilobájtnyi egyszerű JavaScript, háttérfolyamat nélkül. Az átirányítás az oldal kirajzolása előtt fut le, így sosem is látod betöltődni a feedet." },
-      { "q": "Működik Chrome-on, Edge-en és Brave-en?", "a": "Igen. Ez egy Chrome-hoz készült Manifest V3 bővítmény, és bármely Chromium-alapú böngészőn fut — köztük a Microsoft Edge-en, a Brave-en, az Arcon és az Operán." },
-      { "q": "Gyűjti vagy elküldi az adataimat?", "a": "Soha. Nincs nyomkövetés, nincs analitika és nincs fiók. Az átirányítási URL-ed csak a Chrome szinkronizált tárhelyén tárolódik, és soha nem hagyja el a böngésződet. A teljes forráskód a GitHubon található." },
-      { "q": "Mi van, ha átmenetileg visszaszeretném a feedet?", "a": "Nyisd meg az előugró ablakot, és kapcsold át a be/ki kapcsolót. Az átirányítás szünetel, amíg vissza nem kapcsolod — nem kell eltávolítanod." }
+      { "q": "Hogyan blokkolhatom a YouTube kezdőlap feedjét?", "a": "Telepítsd a bővítményt, és az automatikusan blokkolja a YouTube kezdőlap feedjét: amint megnyitod a youtube.com-ot, átirányít egy általad választott oldalra, még mielőtt a feed megjelenhetne. Nincs mit beállítani — a keresés és a videók pedig továbbra is működnek." },
+      { "q": "Megállítja a végtelen görgetést, és eltünteti a YouTube-ajánlásokat?", "a": "Igen. A kezdőlap feed teljes eltávolításával — amely a végtelen görgetés, a Shorts és a személyre szabott ajánlások forrása — nem marad semmi, amit kényszeresen görgethetnél. A YouTube-ot csak akkor látod, ha szándékosan keresel, vagy megnyitsz egy videót." },
+      { "q": "Átirányíthatom a YouTube kezdőlapját a feladatlistámra vagy a Todoistra?", "a": "Igen. Irányítsd bármely URL-re — a feladatlistádra, a naptáradra, egy irányítópultra vagy egy üres lapra. Az alapértelmezett átirányítás a Todoist Today nézetedre mutat, és egyetlen kattintással megváltoztathatod az eszköztár előugró ablakából." },
+      { "q": "Miben különbözik ez az Unhooktól vagy a feedet elrejtő bővítményektől?", "a": "A feed-blokkolók az elemeket a kezdőlap betöltése után rejtik el. Ez a bővítmény a kezdőlapot egészben átirányítja, így a feed egyáltalán nem töltődik be — a YouTube többi része (keresés, videók, feliratkozások) viszont teljesen érintetlen marad." },
+      { "q": "Ez az egész YouTube-ot blokkolja?", "a": "Nem. Kizárólag a youtube.com kezdőlapját irányítja át. A keresés, az egyes videóoldalak, a feliratkozások, az előzmények és a csatornák mind pontosan úgy működnek, mint korábban." },
+      { "q": "Lelassítja a YouTube-ot?", "a": "Nem. Néhány kilobájtnyi egyszerű JavaScript, háttérfolyamat nélkül. Az átirányítás az oldal kirajzolása előtt fut le, így sosem látod betöltődni a feedet." },
+      { "q": "Működik Chrome-on, Edge-en és Brave-en?", "a": "Igen. Ez egy Chrome-hoz készült Manifest V3 bővítmény, amely bármely Chromium-alapú böngészőn fut — köztük a Microsoft Edge-en, a Brave-en, az Arcon és az Operán." },
+      { "q": "Gyűjti vagy elküldi az adataimat?", "a": "Soha. Nincs nyomkövetés, nincs analitika, nincs fiók. Az átirányítási URL-ed kizárólag a Chrome szinkronizált tárhelyén tárolódik, és soha nem hagyja el a böngésződet. A teljes forráskód elérhető GitHubon." },
+      { "q": "Mi van, ha átmenetileg visszaszeretném a feedet?", "a": "Nyisd meg az előugró ablakot, és kapcsold át a be/ki kapcsolót. Az átirányítás szünetel, amíg vissza nem kapcsolod — eltávolítani nem kell." }
     ]
   },
   "final": {
@@ -86,7 +86,7 @@
     "h2": "Ne görgess tovább. Kezdj el cselekedni."
   },
   "footer": {
-    "text": "YouTube Home Blocker — Redirect & Focus · MIT licenc alatt",
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT licenc",
     "github": "GitHub",
     "author": "Iurii Rogulia"
   }

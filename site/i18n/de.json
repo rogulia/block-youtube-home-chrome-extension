@@ -2,14 +2,14 @@
   "langName": "Deutsch",
   "dir": "ltr",
   "meta": {
-    "title": "YouTube-Startseiten-Feed blockieren — umleiten & fokussiert bleiben",
-    "description": "Kostenlose Chrome-Erweiterung, die den YouTube-Startseiten-Feed blockiert und auf eine beliebige URL umleitet. Schluss mit endlosem Scrollen und Empfehlungen — Suche und Videos funktionieren weiter.",
-    "keywords": "youtube startseite blockieren, youtube feed entfernen, youtube ablenkung blocker, youtube empfehlungen ausschalten, youtube fokus erweiterung, youtube startseite ausblenden, youtube startseite umleiten",
-    "ogTitle": "YouTube-Startseiten-Feed blockieren — umleiten & fokussiert bleiben",
-    "ogDescription": "Blockiere den YouTube-Startseiten-Feed und leite ihn auf eine beliebige URL um. Schluss mit endlosem Scrollen — Suche und Videos funktionieren weiter.",
-    "twitterTitle": "YouTube-Startseiten-Feed blockieren — umleiten & fokussieren",
-    "twitterDescription": "Blockiere den YouTube-Startseiten-Feed und leite ihn auf eine beliebige URL um. Schluss mit endlosem Scrollen — Suche und Videos funktionieren weiter.",
-    "schemaDescription": "Eine Chrome-Erweiterung, die den YouTube-Startseiten-Feed blockiert und auf eine URL deiner Wahl umleitet, damit du endlose Empfehlungen überspringst, während Suche und Videoseiten weiter funktionieren."
+    "title": "YouTube-Startseite blockieren — Umleitung & Fokus",
+    "description": "Kostenlose Chrome-Erweiterung, die den YouTube-Startseiten-Feed blockiert und auf eine beliebige URL umleitet. Schluss mit endlosem Scrollen und Empfehlungen — Suche und Videos funktionieren weiterhin.",
+    "keywords": "youtube startseite blockieren, youtube feed entfernen, youtube ablenkung blocker, youtube empfehlungen abschalten, youtube fokus erweiterung, youtube startseiten-feed ausblenden, youtube startseite umleiten",
+    "ogTitle": "YouTube-Startseite blockieren — Umleitung & Fokus",
+    "ogDescription": "Blockiere den YouTube-Startseiten-Feed und leite ihn auf eine beliebige URL um. Schluss mit endlosem Scrollen — Suche und Videos funktionieren weiterhin.",
+    "twitterTitle": "YouTube-Startseite blockieren — Umleitung & Fokus",
+    "twitterDescription": "Blockiere den YouTube-Startseiten-Feed und leite ihn auf eine beliebige URL um. Schluss mit endlosem Scrollen — Suche und Videos funktionieren weiterhin.",
+    "schemaDescription": "Eine Chrome-Erweiterung, die den YouTube-Startseiten-Feed blockiert und auf eine URL deiner Wahl umleitet, damit du endlose Empfehlungen übersiehst, während Suche und Videoseiten weiterhin funktionieren."
   },
   "switcherLabel": "Sprache",
   "nav": {
@@ -18,15 +18,15 @@
   },
   "hero": {
     "eyebrow": "Kostenlos · Manifest V3 · Kein Tracking",
-    "h1_before": "Blockiere den YouTube-Startseiten-Feed — ",
-    "h1_em": "behalte",
-    "h1_after": " Suche und Videos.",
-    "lede": "Der Startseiten-Feed ist der größte Zeitfresser auf YouTube. Diese Erweiterung leitet youtube.com in dem Moment, in dem es lädt, auf eine beliebige Seite um — deine Aufgaben, deinen Kalender, einen leeren Tab. Suche und Videos funktionieren genau wie zuvor.",
+    "h1_before": "Blockiere den YouTube-Startseiten-Feed und ",
+    "h1_em": "hör auf zu prokrastinieren",
+    "h1_after": ".",
+    "lede": "Der Startseiten-Feed ist der größte Zeitfresser auf YouTube. Diese Erweiterung leitet youtube.com sofort beim Laden auf eine Seite deiner Wahl um — deine Aufgaben, deinen Kalender oder einen leeren Tab. Suche und Videos funktionieren genau wie zuvor.",
     "ctaPrimary": "Zu Chrome hinzufügen — kostenlos →",
     "ctaGhost": "Quellcode auf GitHub ansehen",
     "trust": [
       { "num": "0", "label": "gesammelte Daten" },
-      { "num": "0", "label": "Konten nötig" },
+      { "num": "0", "label": "Konten erforderlich" },
       { "num": "1-Klick", "label": "Ein-/Aus-Schalter" }
     ]
   },
@@ -35,58 +35,58 @@
     "tagAfter": "youtube.com — danach",
     "cardTitle": "Heute",
     "tasks": [
-      "Entwurf des Angebots fertigstellen",
+      "Angebotsentwurf fertigstellen",
       "Pull Request prüfen",
       "Beim Zahnarzt anrufen"
     ]
   },
   "demo": {
     "kicker": "So funktioniert es",
-    "h2": "YouTube öffnen, auf deiner Liste landen.",
-    "lede": "Es blockiert den YouTube-Startseiten-Feed bei document_start — bevor der Feed überhaupt gerendert wird. Kein Aufblitzen von Empfehlungen, kein endloses Scrollen, keine Versuchung."
+    "h2": "YouTube öffnen, auf Todoist landen — oder auf einer Seite deiner Wahl.",
+    "lede": "Die Erweiterung leitet den YouTube-Startseiten-Feed bei document_start um — bevor der Feed überhaupt erscheint. Kein Aufblitzen von Empfehlungen, kein endloses Scrollen, keine Versuchung."
   },
   "features": {
     "kicker": "Warum Leute es installieren",
     "h2": "Präzise, kein Vorschlaghammer.",
     "items": [
-      { "icon": "↳", "title": "Überallhin umleiten", "desc": "Leite die Startseite auf eine beliebige URL — Todoist, Google Calendar, Notion, eine leere Seite. Du entscheidest, wo der Fokus beginnt." },
-      { "icon": "✓", "title": "Alles andere funktioniert weiter", "desc": "Nur der eigentliche Startseiten-Feed wird blockiert. Suche, Videoseiten, Abos und Verlauf bleiben völlig unberührt." },
-      { "icon": "⏻", "title": "Mit einem Klick pausieren", "desc": "Du willst den Feed für einen Moment? Kipp den Schalter im Toolbar-Popup. Ein Zähler zeigt, wie oft er dich zum Fokus zurückgebracht hat." },
-      { "icon": "⦸", "title": "Kein Tracking", "desc": "Keine Analyse, keine Konten, keine Server. Deine Einstellungen leben im Chrome-Sync-Speicher und verlassen nie deinen Browser." },
-      { "icon": "⚡", "title": "Sofort & leichtgewichtig", "desc": "Reines JavaScript, keine Frameworks, kein Hintergrund-Polling. Es leitet um, bevor die Seite gezeichnet wird, ganz ohne Flackern." },
-      { "icon": "⤢", "title": "Synchronisiert über Geräte hinweg", "desc": "Lege deine Weiterleitungs-URL einmal fest. Sie folgt dir in jeden Chrome-Browser, in dem du angemeldet bist." }
+      { "icon": "↳", "title": "Überallhin umleiten", "desc": "Leite die Startseite auf eine beliebige URL weiter — Todoist, Google Calendar, Notion oder eine leere Seite. Du entscheidest, wo dein Fokus beginnt." },
+      { "icon": "✓", "title": "Alles andere funktioniert weiter", "desc": "Nur die Startseite selbst wird umgeleitet — Suche, Videoseiten, Abonnements und Verlauf bleiben völlig unberührt." },
+      { "icon": "⏻", "title": "Mit einem Klick pausieren", "desc": "Feed kurz mal ansehen? Kipp den Schalter im Toolbar-Popup. Ein Zähler zeigt, wie oft die Erweiterung dich zurück zum Fokus gebracht hat." },
+      { "icon": "⦸", "title": "Kein Tracking", "desc": "Keine Analyse, keine Konten, keine Server. Deine Einstellungen werden im Chrome-Sync-Speicher abgelegt und verlassen nie deinen Browser." },
+      { "icon": "⚡", "title": "Sofort & leichtgewichtig", "desc": "Reines JavaScript, keine Frameworks, kein Hintergrund-Polling. Die Umleitung greift, bevor die Seite gerendert wird — kein Flackern." },
+      { "icon": "⤢", "title": "Geräteübergreifende Synchronisierung", "desc": "Lege deine Ziel-URL einmal fest. Sie folgt dir in jeden Chrome-Browser, in dem du angemeldet bist." }
     ]
   },
   "how": {
     "kicker": "Einrichtung in 20 Sekunden",
-    "h2": "Drei Schritte. Kein Konfigurations-Kaninchenbau.",
+    "h2": "Drei Schritte. Kein Konfigurations-Labyrinth.",
     "steps": [
-      { "title": "Zu Chrome hinzufügen", "desc": "Aus dem Chrome Web Store installieren. Das Symbol erscheint in deiner Toolbar." },
-      { "title": "Ziel auswählen", "desc": "Klicke auf das Symbol und tippe die URL ein, die du lieber sehen würdest. Standard ist deine Todoist-Heute-Ansicht." },
-      { "title": "YouTube öffnen", "desc": "Ruf youtube.com auf und du landest auf deiner Seite statt auf dem Feed. Das ist alles." }
+      { "title": "Zu Chrome hinzufügen", "desc": "Installiere die Erweiterung aus dem Chrome Web Store. Das Symbol erscheint in deiner Toolbar." },
+      { "title": "Ziel-URL festlegen", "desc": "Klick auf das Symbol und trag die URL ein, auf die du weitergeleitet werden möchtest. Standard ist deine Todoist-Heute-Ansicht." },
+      { "title": "YouTube öffnen", "desc": "Ruf youtube.com auf und du landest auf deiner Seite — statt auf dem Feed. Das war's." }
     ]
   },
   "faq": {
     "kicker": "Fragen",
     "h2": "Gut zu wissen.",
     "items": [
-      { "q": "Wie blockiere ich den YouTube-Startseiten-Feed?", "a": "Installiere die Erweiterung und sie blockiert den YouTube-Startseiten-Feed automatisch: In dem Moment, in dem du youtube.com öffnest, leitet sie dich auf eine von dir gewählte Seite um, bevor der Feed überhaupt gerendert wird. Es gibt nichts zu konfigurieren — und Suche und Videos funktionieren weiter." },
-      { "q": "Stoppt es endloses Scrollen und blendet es YouTube-Empfehlungen aus?", "a": "Ja. Indem der Startseiten-Feed komplett entfernt wird — die Quelle für endloses Scrollen, Shorts und personalisierte Empfehlungen — bleibt nichts mehr zum Doom-Scrollen übrig. Du siehst YouTube nur, wenn du bewusst suchst oder ein Video öffnest." },
-      { "q": "Kann ich die YouTube-Startseite auf meine Aufgabenliste oder Todoist umleiten?", "a": "Ja. Richte sie auf eine beliebige URL — deine Aufgabenliste, deinen Kalender, ein Dashboard oder einen leeren Tab. Die Standard-Weiterleitung ist deine Todoist-Heute-Ansicht, und du kannst sie mit einem Klick im Toolbar-Popup ändern." },
-      { "q": "Wie unterscheidet sich das von Unhook oder Feed-Ausblendern?", "a": "Feed-Blocker verstecken Elemente auf der Startseite, nachdem sie geladen ist. Diese hier leitet die Startseite komplett weg, sodass der Feed gar nicht erst lädt — und lässt den Rest von YouTube (Suche, Videos, Abos) dabei völlig unberührt." },
-      { "q": "Blockiert das ganz YouTube?", "a": "Nein. Es leitet nur den Startseiten-Feed auf youtube.com um. Suche, einzelne Videoseiten, Abos, Verlauf und Kanäle funktionieren alle genau wie gewohnt." },
-      { "q": "Verlangsamt es YouTube?", "a": "Nein. Es sind ein paar Kilobyte reines JavaScript ohne Hintergrundprozess. Die Umleitung läuft, bevor die Seite gerendert wird, sodass du den Feed nie laden siehst." },
-      { "q": "Funktioniert es auf Chrome, Edge und Brave?", "a": "Ja. Es ist eine Manifest-V3-Erweiterung für Chrome und läuft auf jedem Chromium-Browser — darunter Microsoft Edge, Brave, Arc und Opera." },
-      { "q": "Sammelt oder sendet es meine Daten?", "a": "Niemals. Es gibt kein Tracking, keine Analyse und keine Konten. Deine Weiterleitungs-URL wird nur im Sync-Speicher von Chrome abgelegt und verlässt nie deinen Browser. Der vollständige Quellcode liegt auf GitHub." },
-      { "q": "Was, wenn ich den Feed vorübergehend zurück will?", "a": "Öffne das Popup und kipp den Ein-/Aus-Schalter. Die Umleitung pausiert, bis du sie wieder einschaltest — kein Deinstallieren nötig." }
+      { "q": "Wie blockiere ich den YouTube-Startseiten-Feed?", "a": "Installiere die Erweiterung — sie blockiert den YouTube-Startseiten-Feed automatisch: Sobald du youtube.com öffnest, wirst du auf eine Seite deiner Wahl umgeleitet, bevor der Feed überhaupt erscheint. Es gibt nichts zu konfigurieren — und Suche sowie Videos funktionieren weiterhin." },
+      { "q": "Stoppt es endloses Scrollen und blendet YouTube-Empfehlungen aus?", "a": "Ja. Indem der Startseiten-Feed vollständig entfernt wird — die Quelle für endloses Scrollen, Shorts und personalisierte Empfehlungen — gibt es nichts mehr, in dem man sich verlieren könnte. Du siehst YouTube nur, wenn du bewusst suchst oder ein Video öffnest." },
+      { "q": "Kann ich die YouTube-Startseite auf meine Aufgabenliste oder Todoist umleiten?", "a": "Ja. Gib eine beliebige URL ein — deine Aufgabenliste, deinen Kalender, ein Dashboard oder einen leeren Tab. Standardmäßig wirst du auf deine Todoist-Heute-Ansicht umgeleitet, und du kannst das mit einem Klick im Toolbar-Popup ändern." },
+      { "q": "Was ist der Unterschied zu Unhook oder Feed-ausblendenden Erweiterungen?", "a": "Feed-Blocker verstecken Elemente auf der Startseite, nachdem diese geladen ist. Diese Erweiterung leitet die Startseite komplett weg, sodass der Feed gar nicht erst geladen wird — und lässt den Rest von YouTube (Suche, Videos, Abonnements) völlig unberührt." },
+      { "q": "Blockiert das ganz YouTube?", "a": "Nein. Es wird nur die Startseite auf youtube.com umgeleitet. Suche, einzelne Videoseiten, Abonnements, Verlauf und Kanäle funktionieren alle genauso wie gewohnt." },
+      { "q": "Verlangsamt es YouTube?", "a": "Nein. Es handelt sich um ein paar Kilobyte reines JavaScript ohne Hintergrundprozess. Die Umleitung greift, bevor die Seite gerendert wird — du siehst den Feed nie laden." },
+      { "q": "Funktioniert es auf Chrome, Edge und Brave?", "a": "Ja. Es ist eine Manifest V3-Erweiterung für Chrome und läuft in jedem Chromium-Browser — darunter Microsoft Edge, Brave, Arc und Opera." },
+      { "q": "Werden meine Daten gesammelt oder übertragen?", "a": "Nein, niemals. Kein Tracking, keine Analyse, keine Konten. Deine Ziel-URL wird ausschließlich im Sync-Speicher von Chrome abgelegt und verlässt nie deinen Browser. Der vollständige Quellcode ist auf GitHub einsehbar." },
+      { "q": "Was, wenn ich den Feed vorübergehend zurückhaben möchte?", "a": "Öffne das Popup und kipp den Ein-/Aus-Schalter. Die Umleitung pausiert, bis du sie wieder einschaltest — kein Deinstallieren nötig." }
     ]
   },
   "final": {
-    "kicker": "Erobere den Tab zurück",
-    "h2": "Hör auf zu scrollen. Fang an zu tun."
+    "kicker": "Hol dir deinen Tab zurück",
+    "h2": "Schluss mit Scrollen. Fang an zu machen."
   },
   "footer": {
-    "text": "YouTube Home Blocker — Redirect & Focus · MIT-lizenziert",
+    "text": "YouTube Home Blocker — Redirect & Focus · MIT-Lizenz",
     "github": "GitHub",
     "author": "Iurii Rogulia"
   }

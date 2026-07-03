@@ -9,7 +9,7 @@
     "ogDescription": "Estä YouTuben etusivun syöte ja uudelleenohjaa se mihin tahansa URL-osoitteeseen. Lopeta loputon selaaminen — haku ja videot toimivat edelleen.",
     "twitterTitle": "Estä YouTuben etusivun syöte — uudelleenohjaa ja keskity",
     "twitterDescription": "Estä YouTuben etusivun syöte ja uudelleenohjaa se mihin tahansa URL-osoitteeseen. Lopeta loputon selaaminen — haku ja videot toimivat edelleen.",
-    "schemaDescription": "Chrome-laajennus, joka estää YouTuben etusivun syötteen ja uudelleenohjaa sen valitsemaasi URL-osoitteeseen, jotta ohitat loputtomat suositukset samalla kun haku ja videosivut toimivat edelleen."
+    "schemaDescription": "Chrome-laajennus, joka estää YouTuben etusivun syötteen ja uudelleenohjaa sen valitsemaasi URL-osoitteeseen, jotta ohitat loputtomat suositukset — haku ja videosivut toimivat silti normaalisti."
   },
   "switcherLabel": "Kieli",
   "nav": {
@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Ilmainen · Manifest V3 · Ei seurantaa",
-    "h1_before": "Estä YouTuben etusivun syöte — ",
-    "h1_em": "säilytä",
-    "h1_after": " haku ja videot.",
+    "h1_before": "Estä YouTuben etusivun syöte ja ",
+    "h1_em": "lopeta viivyttely",
+    "h1_after": ".",
     "lede": "Etusivun syöte on YouTuben suurin ajanhukka. Tämä laajennus uudelleenohjaa youtube.comin valitsemallesi sivulle — tehtäviisi, kalenteriisi, tyhjään välilehteen — heti sen latautuessa. Haku ja videot toimivat täsmälleen kuten ennenkin.",
     "ctaPrimary": "Lisää Chromeen — se on ilmainen →",
     "ctaGhost": "Katso lähdekoodi GitHubissa",
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "Katso se toiminnassa",
-    "h2": "Avaa YouTube, päädy omalle listallesi.",
+    "h2": "Avaa YouTube, päädy Todoistiin — tai mille tahansa sivulle itse.",
     "lede": "Se estää YouTuben etusivun syötteen kohdassa document_start — ennen kuin syöte edes renderöityy. Ei suositusten vilahdusta, ei loputonta selaamista, ei houkutusta."
   },
   "features": {
@@ -50,7 +50,7 @@
     "h2": "Kirurgin tarkkuudella, ei moukarilla.",
     "items": [
       { "icon": "↳", "title": "Uudelleenohjaa minne tahansa", "desc": "Lähetä etusivu mihin tahansa URL-osoitteeseen — Todoist, Google Calendar, Notion, tyhjä sivu. Sinä päätät, mistä keskittyminen alkaa." },
-      { "icon": "✓", "title": "Kaikki muu toimii edelleen", "desc": "Vain tarkka etusivun syöte estetään. Haku, katselusivut, tilaukset ja historia jäävät täysin koskematta." },
+      { "icon": "✓", "title": "Kaikki muu toimii edelleen", "desc": "Vain etusivu itse uudelleenohjataan — haku, katselusivut, tilaukset ja historia jäävät täysin koskematta." },
       { "icon": "⏻", "title": "Tauota yhdellä klikkauksella", "desc": "Haluatko syötteen hetkeksi? Käännä kytkin työkalurivin ponnahdusikkunassa. Laskuri näyttää, kuinka usein se palautti sinut keskittymiseen." },
       { "icon": "⦸", "title": "Nolla seurantaa", "desc": "Ei analytiikkaa, ei tilejä, ei palvelimia. Asetuksesi elävät Chromen synkronointitallennuksessa eivätkä koskaan poistu selaimestasi." },
       { "icon": "⚡", "title": "Välitön ja kevyt", "desc": "Pelkkää JavaScriptiä, ei kehyksiä, ei taustakyselyitä. Se uudelleenohjaa ennen kuin sivu piirtyy, joten välkyntää ei ole." },
@@ -62,7 +62,7 @@
     "h2": "Kolme vaihetta. Ei loputonta asetusten viidakkoa.",
     "steps": [
       { "title": "Lisää Chromeen", "desc": "Asenna Chrome Web Storesta. Kuvake ilmestyy työkaluriviisi." },
-      { "title": "Valitse kohde", "desc": "Klikkaa kuvaketta ja kirjoita URL, jonka näkisit mieluummin. Oletuksena Todoistin Tänään-näkymä." },
+      { "title": "Valitse kohdeosoite", "desc": "Klikkaa kuvaketta ja kirjoita URL, jonka näkisit mieluummin. Oletuksena Todoistin Tänään-näkymä." },
       { "title": "Avaa YouTube", "desc": "Mene osoitteeseen youtube.com ja päädyt omalle sivullesi syötteen sijaan. Siinä kaikki." }
     ]
   },
@@ -74,7 +74,7 @@
       { "q": "Pysäyttääkö se loputtoman selaamisen ja piilottaako YouTuben suositukset?", "a": "Kyllä. Poistamalla etusivun syötteen kokonaan — loputtoman selaamisen, Shortsien ja henkilökohtaisten suositusten lähteen — ei jää enää mitään, mitä ahdistuneena selata. Näet YouTuben vain, kun tarkoituksella haet tai avaat videon." },
       { "q": "Voinko uudelleenohjata YouTuben etusivun tehtävälistalleni tai Todoistiin?", "a": "Kyllä. Osoita se mihin tahansa URL-osoitteeseen — tehtävälistallesi, kalenteriisi, koontinäkymään tai tyhjään välilehteen. Oletusuudelleenohjaus on Todoistin Tänään-näkymä, ja voit vaihtaa sen yhdellä klikkauksella työkalurivin ponnahdusikkunasta." },
       { "q": "Miten tämä eroaa Unhookista tai syötteen piilottavista laajennuksista?", "a": "Syötteen estäjät piilottavat etusivun elementtejä sen latauduttua. Tämä uudelleenohjaa etusivun kokonaan pois, joten syöte ei koskaan edes lataudu — ja jättää silti muun YouTuben (haku, videot, tilaukset) täysin koskematta." },
-      { "q": "Estääkö tämä koko YouTuben?", "a": "Ei. Se uudelleenohjaa vain etusivun syötteen osoitteessa youtube.com. Haku, yksittäiset videosivut, tilaukset, historia ja kanavat toimivat kaikki täsmälleen kuten ennenkin." },
+      { "q": "Estääkö tämä koko YouTuben?", "a": "Ei. Se uudelleenohjaa vain etusivun osoitteessa youtube.com. Haku, yksittäiset videosivut, tilaukset, historia ja kanavat toimivat kaikki täsmälleen kuten ennenkin." },
       { "q": "Hidastaako se YouTubea?", "a": "Ei. Se on muutama kilotavu pelkkää JavaScriptiä ilman taustaprosessia. Uudelleenohjaus tapahtuu ennen kuin sivu renderöityy, joten et koskaan edes näe syötteen latautuvan." },
       { "q": "Toimiiko se Chromessa, Edgessä ja Bravessa?", "a": "Kyllä. Se on Chromelle rakennettu Manifest V3 -laajennus ja toimii missä tahansa Chromium-selaimessa — mukaan lukien Microsoft Edge, Brave, Arc ja Opera." },
       { "q": "Kerääkö tai lähettääkö se tietojani?", "a": "Ei koskaan. Ei seurantaa, ei analytiikkaa, ei tilejä. Uudelleenohjaus-URL tallennetaan vain Chromen synkronointitallennukseen eikä se koskaan poistu selaimestasi. Koko lähdekoodi on GitHubissa." },

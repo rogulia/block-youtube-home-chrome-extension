@@ -2,14 +2,14 @@
   "langName": "Hrvatski",
   "dir": "ltr",
   "meta": {
-    "title": "Blokirajte YouTube početni feed — preusmjerite i ostanite fokusirani",
+    "title": "Blokirajte YouTube početnu stranicu — preusmjerite i ostanite fokusirani",
     "description": "Besplatno Chrome proširenje koje blokira YouTube početni feed i preusmjerava ga na bilo koji URL. Zaustavite beskonačno listanje i preporuke — pretraga i videozapisi i dalje rade.",
-    "keywords": "blokiraj youtube početnu, ukloni youtube feed, blokator ometanja na youtubeu, zaustavi youtube preporuke, youtube proširenje za fokus, sakrij youtube početni feed, preusmjeri youtube početnu",
-    "ogTitle": "Blokirajte YouTube početni feed — preusmjerite i ostanite fokusirani",
+    "keywords": "blokiraj youtube početnu stranicu, ukloni youtube feed, blokator ometanja na youtubeu, zaustavi youtube preporuke, youtube proširenje za fokus, sakrij youtube početni feed, preusmjeri youtube početnu stranicu",
+    "ogTitle": "Blokirajte YouTube početnu stranicu — preusmjerite i ostanite fokusirani",
     "ogDescription": "Blokirajte YouTube početni feed i preusmjerite ga na bilo koji URL. Zaustavite beskonačno listanje — pretraga i videozapisi i dalje rade.",
-    "twitterTitle": "Blokirajte YouTube početni feed — preusmjerite i fokusirajte se",
+    "twitterTitle": "Blokirajte YouTube početnu stranicu — preusmjerite i fokusirajte se",
     "twitterDescription": "Blokirajte YouTube početni feed i preusmjerite ga na bilo koji URL. Zaustavite beskonačno listanje — pretraga i videozapisi i dalje rade.",
-    "schemaDescription": "Chrome proširenje koje blokira YouTube početni feed i preusmjerava ga na bilo koji URL po vašem izboru, kako biste preskočili beskonačne preporuke dok pretraga i stranice videozapisa i dalje rade."
+    "schemaDescription": "Chrome proširenje koje blokira YouTube početni feed i preusmjerava ga na bilo koji URL po vašem izboru, kako biste zaobišli beskonačne preporuke dok pretraga i stranice videozapisa i dalje rade."
   },
   "switcherLabel": "Jezik",
   "nav": {
@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Besplatno · Manifest V3 · Bez praćenja",
-    "h1_before": "Blokirajte YouTube početni feed — ",
-    "h1_em": "zadržite",
-    "h1_after": " pretragu i videozapise.",
+    "h1_before": "Blokirajte YouTube početni feed i ",
+    "h1_em": "prestanite prokrastinirati",
+    "h1_after": ".",
     "lede": "Početni feed najveći je gubitnik vremena na YouTubeu. Ovo proširenje preusmjerava youtube.com na bilo koju stranicu koju odaberete — vaše zadatke, kalendar, praznu karticu — čim se učita. Pretraga i videozapisi rade točno kao i prije.",
     "ctaPrimary": "Dodaj u Chrome — besplatno je →",
     "ctaGhost": "Pogledaj izvorni kod na GitHubu",
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "Pogledajte kako radi",
-    "h2": "Otvorite YouTube, dođite na svoj popis.",
+    "h2": "Otvorite YouTube, dođite na Todoist — ili bilo koju stranicu po izboru.",
     "lede": "Blokira YouTube početni feed već na document_start — prije nego što se feed uopće prikaže. Bez bljeska preporuka, bez beskonačnog listanja, bez iskušenja."
   },
   "features": {
@@ -50,11 +50,11 @@
     "h2": "Precizno, a ne udarcem malja.",
     "items": [
       { "icon": "↳", "title": "Preusmjerite bilo kamo", "desc": "Pošaljite početnu stranicu na bilo koji URL — Todoist, Google Calendar, Notion, praznu stranicu. Vi odlučujete gdje počinje fokus." },
-      { "icon": "✓", "title": "Sve ostalo i dalje radi", "desc": "Blokira se samo točan početni feed. Pretraga, stranice za gledanje, pretplate i povijest ostaju potpuno netaknuti." },
-      { "icon": "⏻", "title": "Pauza jednim klikom", "desc": "Želite feed na trenutak? Prebacite prekidač u skočnom prozoru na alatnoj traci. Brojač pokazuje koliko vas je puta vratio u fokus." },
-      { "icon": "⦸", "title": "Bez praćenja", "desc": "Bez analitike, bez računa, bez servera. Vaše postavke žive u Chromeovoj sinkroniziranoj pohrani i nikada ne napuštaju vaš preglednik." },
+      { "icon": "✓", "title": "Sve ostalo i dalje radi", "desc": "Preusmjerava se samo sama početna stranica — pretraga, stranice videozapisa, pretplate i povijest ostaju potpuno netaknuti." },
+      { "icon": "⏻", "title": "Pauza jednim klikom", "desc": "Trebate feed na trenutak? Prebacite prekidač u skočnom prozoru na alatnoj traci. Brojač pokazuje koliko vas je puta vratio u fokus." },
+      { "icon": "⦸", "title": "Bez praćenja", "desc": "Bez analitike, bez računa, bez servera. Vaše postavke čuvaju se u Chromeovoj sinkroniziranoj pohrani i nikada ne napuštaju vaš preglednik." },
       { "icon": "⚡", "title": "Trenutačno i lagano", "desc": "Čisti JavaScript, bez okvira, bez pozadinskog provjeravanja. Preusmjerava prije nego što se stranica iscrta, pa nema treperenja." },
-      { "icon": "⤢", "title": "Sinkronizira se među uređajima", "desc": "Postavite svoj URL za preusmjeravanje jednom. Prati vas na svakom Chrome pregledniku na koji ste prijavljeni." }
+      { "icon": "⤢", "title": "Sinkronizira se među uređajima", "desc": "Postavite URL za preusmjeravanje jednom. Prati vas na svakom Chrome pregledniku na koji ste prijavljeni." }
     ]
   },
   "how": {
@@ -62,8 +62,8 @@
     "h2": "Tri koraka. Bez zamornog podešavanja.",
     "steps": [
       { "title": "Dodaj u Chrome", "desc": "Instalirajte iz Chrome Web Storea. Ikona se pojavljuje na vašoj alatnoj traci." },
-      { "title": "Odaberite odredište", "desc": "Kliknite ikonu, upišite URL koji biste radije vidjeli. Zadano je vaš Todoist Today prikaz." },
-      { "title": "Otvorite YouTube", "desc": "Otiđite na youtube.com i dolazite na svoju stranicu umjesto na feed. To je sve." }
+      { "title": "Unesite odredišni URL", "desc": "Kliknite ikonu i upišite URL na koji želite biti preusmjereni. Zadano je vaš Todoist Today prikaz." },
+      { "title": "Otvorite YouTube", "desc": "Otiđite na youtube.com i dočekuje vas vaša stranica umjesto feeda. To je sve." }
     ]
   },
   "faq": {
@@ -72,12 +72,12 @@
     "items": [
       { "q": "Kako blokiram YouTube početni feed?", "a": "Instalirajte proširenje i ono automatski blokira YouTube početni feed: čim otvorite youtube.com, preusmjerava vas na stranicu koju odaberete, prije nego što se feed uopće prikaže. Nema se što podešavati — a pretraga i videozapisi i dalje rade." },
       { "q": "Zaustavlja li beskonačno listanje i skriva li YouTube preporuke?", "a": "Da. Potpunim uklanjanjem početnog feeda — izvora beskonačnog listanja, Shortsa i personaliziranih preporuka — više nema ničega za kompulzivno listanje. YouTube vidite samo kad namjerno pretražujete ili otvarate videozapis." },
-      { "q": "Mogu li preusmjeriti YouTube početnu na svoj popis zadataka ili Todoist?", "a": "Da. Usmjerite ga na bilo koji URL — vaš popis zadataka, kalendar, nadzornu ploču ili praznu karticu. Zadano preusmjeravanje je vaš Todoist Today prikaz, a možete ga promijeniti jednim klikom iz skočnog prozora na alatnoj traci." },
-      { "q": "Po čemu se razlikuje od Unhooka ili proširenja koja skrivaju feed?", "a": "Blokatori feeda skrivaju elemente na početnoj stranici nakon što se učita. Ovo u potpunosti preusmjerava početnu stranicu, pa se feed nikada ne učita — a ostatak YouTubea (pretraga, videozapisi, pretplate) ostavlja potpuno netaknutim." },
+      { "q": "Mogu li preusmjeriti YouTube početnu stranicu na svoj popis zadataka ili Todoist?", "a": "Da. Usmjerite ga na bilo koji URL — vaš popis zadataka, kalendar, nadzornu ploču ili praznu karticu. Zadano preusmjeravanje vodi na vaš Todoist Today prikaz, a možete ga promijeniti jednim klikom iz skočnog prozora na alatnoj traci." },
+      { "q": "Po čemu se razlikuje od Unhooka ili proširenja koja skrivaju feed?", "a": "Blokatori feeda skrivaju elemente na početnoj stranici nakon što se učita. Ovo proširenje u potpunosti preusmjerava s početne stranice, pa se feed nikada ne učita — a ostatak YouTubea (pretraga, videozapisi, pretplate) ostaje potpuno netaknut." },
       { "q": "Blokira li ovo cijeli YouTube?", "a": "Ne. Preusmjerava samo početni feed na youtube.com. Pretraga, pojedinačne stranice videozapisa, pretplate, povijest i kanali i dalje rade posve normalno." },
       { "q": "Hoće li usporiti YouTube?", "a": "Ne. To je nekoliko kilobajta čistog JavaScripta bez pozadinskog procesa. Preusmjeravanje se izvršava prije nego što se stranica iscrta, pa nikada ni ne vidite kako se feed učitava." },
       { "q": "Radi li na Chromeu, Edgeu i Braveu?", "a": "Da. To je Manifest V3 proširenje izrađeno za Chrome i radi na svakom Chromium pregledniku — uključujući Microsoft Edge, Brave, Arc i Opera." },
-      { "q": "Prikuplja li ili šalje moje podatke?", "a": "Nikada. Nema praćenja, nema analitike i nema računa. Vaš URL za preusmjeravanje pohranjen je samo u Chromeovoj sinkroniziranoj pohrani i nikada ne napušta vaš preglednik. Cjeloviti izvorni kod je na GitHubu." },
+      { "q": "Prikuplja li ili šalje moje podatke?", "a": "Nikada. Nema praćenja, nema analitike i nema računa. Vaš URL za preusmjeravanje pohranjen je samo u Chromeovoj sinkroniziranoj pohrani i nikada ne napušta vaš preglednik. Cjeloviti izvorni kod dostupan je na GitHubu." },
       { "q": "Što ako želim feed natrag na neko vrijeme?", "a": "Otvorite skočni prozor i prebacite prekidač uključi/isključi. Preusmjeravanje se pauzira dok ga ponovno ne uključite — bez potrebe za deinstalacijom." }
     ]
   },

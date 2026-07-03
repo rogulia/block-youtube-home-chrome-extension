@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Miễn phí · Manifest V3 · Không theo dõi",
-    "h1_before": "Chặn bảng tin trang chủ YouTube — ",
-    "h1_em": "giữ lại",
-    "h1_after": " tìm kiếm và video.",
+    "h1_before": "Chặn bảng tin trang chủ YouTube và ",
+    "h1_em": "ngừng trì hoãn",
+    "h1_after": ".",
     "lede": "Bảng tin trang chủ là thứ ngốn thời gian nhất trên YouTube. Tiện ích này chuyển hướng youtube.com đến trang bạn chọn — công việc, lịch, hay một tab trống — ngay khi trang vừa tải. Tìm kiếm và video vẫn hoạt động y như trước.",
     "ctaPrimary": "Thêm vào Chrome — miễn phí →",
     "ctaGhost": "Xem mã nguồn trên GitHub",
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "Xem nó hoạt động",
-    "h2": "Mở YouTube, mở ra danh sách của bạn.",
+    "h2": "Mở YouTube, đến thẳng Todoist — hoặc bất kỳ trang nào bạn chọn.",
     "lede": "Nó chặn bảng tin trang chủ YouTube tại document_start — trước khi bảng tin kịp hiển thị. Không thoáng thấy gợi ý, không lướt vô tận, không cám dỗ."
   },
   "features": {
@@ -50,7 +50,7 @@
     "h2": "Chính xác, không đập phá.",
     "items": [
       { "icon": "↳", "title": "Chuyển hướng đến bất cứ đâu", "desc": "Đưa trang chủ đến bất kỳ URL nào — Todoist, Google Calendar, Notion, một trang trống. Bạn quyết định nơi sự tập trung bắt đầu." },
-      { "icon": "✓", "title": "Mọi thứ khác vẫn hoạt động", "desc": "Chỉ đúng bảng tin trang chủ bị chặn. Tìm kiếm, trang xem, kênh đăng ký và lịch sử hoàn toàn không bị đụng đến." },
+      { "icon": "✓", "title": "Mọi thứ khác vẫn hoạt động", "desc": "Chỉ trang chủ mới bị chuyển hướng — tìm kiếm, trang xem video, kênh đăng ký và lịch sử hoàn toàn không bị ảnh hưởng." },
       { "icon": "⏻", "title": "Tạm dừng bằng một nhấp", "desc": "Muốn xem bảng tin một chút? Gạt công tắc trong cửa sổ bật lên trên thanh công cụ. Bộ đếm cho thấy nó đã đưa bạn về tập trung bao nhiêu lần." },
       { "icon": "⦸", "title": "Không theo dõi", "desc": "Không phân tích, không tài khoản, không máy chủ. Cài đặt của bạn nằm trong bộ nhớ đồng bộ của Chrome và không bao giờ rời khỏi trình duyệt." },
       { "icon": "⚡", "title": "Tức thì & nhẹ tênh", "desc": "JavaScript thuần, không framework, không thăm dò nền. Nó chuyển hướng trước khi trang được vẽ, nên không có nhấp nháy." },
@@ -62,8 +62,8 @@
     "h2": "Ba bước. Không lạc vào mê cung cấu hình.",
     "steps": [
       { "title": "Thêm vào Chrome", "desc": "Cài từ Chrome Web Store. Biểu tượng xuất hiện trên thanh công cụ của bạn." },
-      { "title": "Chọn điểm đến", "desc": "Nhấp vào biểu tượng, nhập URL bạn muốn thấy hơn. Mặc định là chế độ xem Todoist Hôm nay của bạn." },
-      { "title": "Mở YouTube", "desc": "Truy cập youtube.com và bạn mở ra trang của mình thay vì bảng tin. Chỉ có vậy thôi." }
+      { "title": "Chọn URL đích", "desc": "Nhấp vào biểu tượng, nhập URL bạn muốn thấy thay thế. Mặc định là chế độ xem Todoist Hôm nay của bạn." },
+      { "title": "Mở YouTube", "desc": "Vào youtube.com — bạn sẽ thấy trang của mình thay vì bảng tin. Chỉ vậy thôi." }
     ]
   },
   "faq": {

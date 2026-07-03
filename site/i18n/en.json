@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Free · Manifest V3 · No tracking",
-    "h1_before": "Block the YouTube homepage feed — ",
-    "h1_em": "keep",
-    "h1_after": " search and videos.",
+    "h1_before": "Block the YouTube homepage feed and ",
+    "h1_em": "stop procrastinating",
+    "h1_after": ".",
     "lede": "The homepage feed is the single biggest time-sink on YouTube. This extension redirects youtube.com to any page you choose — your tasks, your calendar, a blank tab — the instant it loads. Search and videos work exactly as before.",
     "ctaPrimary": "Add to Chrome — it's free →",
     "ctaGhost": "View source on GitHub",
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "See it work",
-    "h2": "Open YouTube, land on your list.",
+    "h2": "Open YouTube, land on Todoist — or any page you choose.",
     "lede": "It blocks the YouTube homepage feed at document_start — before the feed ever renders. No flash of recommendations, no endless scrolling, no temptation."
   },
   "features": {
@@ -50,7 +50,7 @@
     "h2": "Surgical, not a sledgehammer.",
     "items": [
       { "icon": "↳", "title": "Redirect anywhere", "desc": "Send the homepage to any URL — Todoist, Google Calendar, Notion, a blank page. You decide where focus begins." },
-      { "icon": "✓", "title": "Everything else still works", "desc": "Only the exact homepage feed is blocked. Search, watch pages, subscriptions and history are completely untouched." },
+      { "icon": "✓", "title": "Everything else still works", "desc": "Only the homepage itself redirects — search, watch pages, subscriptions and history stay completely untouched." },
       { "icon": "⏻", "title": "Pause in one click", "desc": "Want the feed for a minute? Flip the toggle in the toolbar popup. A counter shows how often it sent you back to focus." },
       { "icon": "⦸", "title": "Zero tracking", "desc": "No analytics, no accounts, no servers. Your settings live in Chrome sync storage and never leave your browser." },
       { "icon": "⚡", "title": "Instant & weightless", "desc": "Plain JavaScript, no frameworks, no background polling. It redirects before the page paints, so there's no flicker." },
@@ -62,7 +62,7 @@
     "h2": "Three steps. No configuration rabbit-hole.",
     "steps": [
       { "title": "Add to Chrome", "desc": "Install from the Chrome Web Store. The icon appears in your toolbar." },
-      { "title": "Pick a destination", "desc": "Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view." },
+      { "title": "Pick a destination URL", "desc": "Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view." },
       { "title": "Open YouTube", "desc": "Hit youtube.com and you land on your page instead of the feed. That's the whole thing." }
     ]
   },

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Block the YouTube homepage feed — keep search and videos.</title>
+    <title>Block the YouTube homepage feed and stop procrastinating.</title>
     <meta name="description" content="Free Chrome extension that blocks the YouTube homepage feed and redirects it to any URL. Stop endless scrolling and recommendations — search and videos keep working." />
     <meta name="keywords" content="block youtube homepage, remove youtube feed, youtube distraction blocker, stop youtube recommendations, youtube focus extension, hide youtube home feed, redirect youtube homepage" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/en-gb/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Block the YouTube Homepage Feed — Redirect &amp; Stay Focused" />
     <meta property="og:description" content="Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/en-gb/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Block the YouTube Homepage Feed — Redirect &amp; Focus" />
     <meta name="twitter:description" content="Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolling — search and videos keep working." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Free · Manifest V3 · No tracking</span>
-            <h1>Block the YouTube homepage feed — <span>keep</span> search and videos.</h1>
+            <h1>Block the YouTube homepage feed and <span>stop procrastinating</span>.</h1>
             <p class="lede">The homepage feed is the single biggest time-sink on YouTube. This extension redirects youtube.com to any page you choose — your tasks, your calendar, a blank tab — the instant it loads. Search and videos work exactly as before.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Add to Chrome — it's free →</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">See it work</span>
-          <h2 class="h2">Open YouTube, land on your list.</h2>
+          <h2 class="h2">Open YouTube, land on Todoist — or any page you choose.</h2>
           <p class="sec-lede">It blocks the YouTube homepage feed at <code>document_start</code> — before the feed ever renders. No flash of recommendations, no endless scrolling, no temptation.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Open YouTube, land on your list."
+              aria-label="Open YouTube, land on Todoist — or any page you choose."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Redirect anywhere</h3><p>Send the homepage to any URL — Todoist, Google Calendar, Notion, a blank page. You decide where focus begins.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Everything else still works</h3><p>Only the exact homepage feed is blocked. Search, watch pages, subscriptions and history are completely untouched.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Everything else still works</h3><p>Only the homepage itself redirects — search, watch pages, subscriptions and history stay completely untouched.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Pause in one click</h3><p>Want the feed for a minute? Flip the toggle in the toolbar popup. A counter shows how often it sent you back to focus.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Zero tracking</h3><p>No analytics, no accounts, no servers. Your settings live in Chrome sync storage and never leave your browser.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Instant &amp; weightless</h3><p>Plain JavaScript, no frameworks, no background polling. It redirects before the page paints, so there's no flicker.</p></div>
@@ -623,8 +624,8 @@
           <h2 class="h2">Three steps. No configuration rabbit-hole.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Add to Chrome</h3><p>Install from the Chrome Web Store. The icon appears in your toolbar.</p></div>
-        <div class="st"><div class="n">2</div><h3>Pick a destination</h3><p>Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view.</p></div>
+          <div class="st"><div class="n">1</div><h3>Add to Chrome</h3><p>Install from the Chrome Web Store. The icon appears in your toolbar.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Add to Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Pick a Destination URL</h3><p>Click the icon, type the URL you'd rather see. Defaults to your Todoist Today view.</p></div>
         <div class="st"><div class="n">3</div><h3>Open YouTube</h3><p>Hit youtube.com and you land on your page instead of the feed. That's the whole thing.</p></div>
         </div>
       </div>

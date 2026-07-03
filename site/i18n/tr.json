@@ -3,12 +3,12 @@
   "dir": "ltr",
   "meta": {
     "title": "YouTube Ana Sayfa Akışını Engelle — Yönlendir ve Odaklan",
-    "description": "YouTube ana sayfa akışını engelleyen ve onu istediğiniz herhangi bir URL'ye yönlendiren ücretsiz Chrome uzantısı. Sonsuz kaydırmayı ve önerileri durdurun — arama ve videolar çalışmaya devam eder.",
+    "description": "YouTube ana sayfa akışını engelleyen ve istediğiniz herhangi bir URL'ye yönlendiren ücretsiz Chrome uzantısı. Sonsuz kaydırmayı ve önerileri durdurun — arama ve videolar çalışmaya devam eder.",
     "keywords": "youtube ana sayfasını engelle, youtube akışını kaldır, youtube dikkat dağıtıcı engelleyici, youtube önerilerini durdur, youtube odaklanma uzantısı, youtube ana sayfa akışını gizle, youtube ana sayfasını yönlendir",
     "ogTitle": "YouTube Ana Sayfa Akışını Engelle — Yönlendir ve Odaklan",
-    "ogDescription": "YouTube ana sayfa akışını engelleyin ve onu istediğiniz herhangi bir URL'ye yönlendirin. Sonsuz kaydırmayı durdurun — arama ve videolar çalışmaya devam eder.",
+    "ogDescription": "YouTube ana sayfa akışını engelleyin ve istediğiniz herhangi bir URL'ye yönlendirin. Sonsuz kaydırmayı durdurun — arama ve videolar çalışmaya devam eder.",
     "twitterTitle": "YouTube Ana Sayfa Akışını Engelle — Yönlendir ve Odaklan",
-    "twitterDescription": "YouTube ana sayfa akışını engelleyin ve onu istediğiniz herhangi bir URL'ye yönlendirin. Sonsuz kaydırmayı durdurun — arama ve videolar çalışmaya devam eder.",
+    "twitterDescription": "YouTube ana sayfa akışını engelleyin ve istediğiniz herhangi bir URL'ye yönlendirin. Sonsuz kaydırmayı durdurun — arama ve videolar çalışmaya devam eder.",
     "schemaDescription": "YouTube ana sayfa akışını engelleyen ve seçtiğiniz herhangi bir URL'ye yönlendiren bir Chrome uzantısı; böylece arama ve video sayfaları çalışmaya devam ederken sonsuz önerileri atlarsınız."
   },
   "switcherLabel": "Dil",
@@ -18,8 +18,8 @@
   },
   "hero": {
     "eyebrow": "Ücretsiz · Manifest V3 · İzleme yok",
-    "h1_before": "YouTube ana sayfa akışını engelle — arama ve videoları ",
-    "h1_em": "koru",
+    "h1_before": "YouTube ana sayfa akışını engelle — ",
+    "h1_em": "ertelemeyi bırak",
     "h1_after": ".",
     "lede": "Ana sayfa akışı, YouTube'daki en büyük zaman kaybının tek kaynağıdır. Bu uzantı, youtube.com yüklenir yüklenmez onu seçtiğiniz herhangi bir sayfaya yönlendirir — görevleriniz, takviminiz, boş bir sekme. Arama ve videolar tıpkı eskisi gibi çalışır.",
     "ctaPrimary": "Chrome'a Ekle — ücretsiz →",
@@ -42,16 +42,16 @@
   },
   "demo": {
     "kicker": "Çalışırken gör",
-    "h2": "YouTube'u aç, kendi listende yer al.",
+    "h2": "YouTube'u aç, Todoist'e ya da seçtiğin herhangi bir sayfaya ulaş.",
     "lede": "YouTube ana sayfa akışını document_start anında engeller — akış hiç görüntülenmeden önce. Önerilerin bir anlığına belirmesi yok, sonsuz kaydırma yok, cazibe yok."
   },
   "features": {
     "kicker": "İnsanlar neden yüklüyor",
-    "h2": "Balyoz değil, cerrahi kesin.",
+    "h2": "Balyoz değil, cerrahi kesinlikte.",
     "items": [
       { "icon": "↳", "title": "İstediğin yere yönlendir", "desc": "Ana sayfayı herhangi bir URL'ye gönder — Todoist, Google Calendar, Notion, boş bir sayfa. Odağın nerede başlayacağına sen karar verirsin." },
-      { "icon": "✓", "title": "Diğer her şey çalışmaya devam eder", "desc": "Yalnızca tam ana sayfa akışı engellenir. Arama, izleme sayfaları, abonelikler ve geçmiş tamamen dokunulmadan kalır." },
-      { "icon": "⏻", "title": "Tek tıkla duraklat", "desc": "Bir dakikalığına akışı mı istiyorsun? Araç çubuğu açılır penceresindeki düğmeyi değiştir. Bir sayaç, seni ne sıklıkta odağa geri gönderdiğini gösterir." },
+      { "icon": "✓", "title": "Diğer her şey çalışmaya devam eder", "desc": "Yalnızca ana sayfanın kendisi yönlendirilir — arama, video sayfaları, abonelikler ve geçmiş tamamen dokunulmadan kalır." },
+      { "icon": "⏻", "title": "Tek tıkla duraklat", "desc": "Bir dakikalığına akışa mı bakmak istiyorsun? Araç çubuğu açılır penceresindeki düğmeye tıkla. Bir sayaç, seni kaç kez odağa geri yönlendirdiğini gösterir." },
       { "icon": "⦸", "title": "Sıfır izleme", "desc": "Analiz yok, hesap yok, sunucu yok. Ayarların Chrome eşitleme deposunda durur ve tarayıcından asla çıkmaz." },
       { "icon": "⚡", "title": "Anında ve hafif", "desc": "Düz JavaScript, çerçeve yok, arka planda yoklama yok. Sayfa çizilmeden önce yönlendirir, bu yüzden hiç titreme olmaz." },
       { "icon": "⤢", "title": "Cihazlar arasında eşitlenir", "desc": "Yönlendirme URL'ni bir kez ayarla. Oturum açtığın her Chrome tarayıcısında seni takip eder." }
@@ -62,8 +62,8 @@
     "h2": "Üç adım. Yapılandırma girdabı yok.",
     "steps": [
       { "title": "Chrome'a Ekle", "desc": "Chrome Web Store'dan yükle. Simge araç çubuğunda belirir." },
-      { "title": "Bir hedef seç", "desc": "Simgeye tıkla, görmek istediğin URL'yi yaz. Varsayılan olarak Todoist Bugün görünümüne gider." },
-      { "title": "YouTube'u aç", "desc": "youtube.com'a gir ve akış yerine kendi sayfanda yer al. Hepsi bu kadar." }
+      { "title": "Hedef URL'yi seç", "desc": "Simgeye tıkla, gitmek istediğin URL'yi yaz. Varsayılan olarak Todoist Bugün görünümüne yönlendirir." },
+      { "title": "YouTube'u aç", "desc": "youtube.com'a gir — akış yerine kendi sayfana yönlendirilirsin. Hepsi bu kadar." }
     ]
   },
   "faq": {
@@ -71,14 +71,14 @@
     "h2": "Bilmekte fayda var.",
     "items": [
       { "q": "YouTube ana sayfa akışını nasıl engellerim?", "a": "Uzantıyı yükleyin, YouTube ana sayfa akışını otomatik olarak engeller: youtube.com'u açtığınız anda, akış hiç görüntülenmeden önce sizi seçtiğiniz bir sayfaya yönlendirir. Yapılandıracak hiçbir şey yok — arama ve videolar çalışmaya devam eder." },
-      { "q": "Sonsuz kaydırmayı durdurup YouTube önerilerini gizler mi?", "a": "Evet. Sonsuz kaydırmanın, Shorts'un ve kişiselleştirilmiş önerilerin kaynağı olan ana sayfa akışını tamamen kaldırarak — kaygıyla kaydıracak hiçbir şey kalmaz. YouTube'u yalnızca bilerek arama yaptığınızda veya bir video açtığınızda görürsünüz." },
-      { "q": "YouTube ana sayfasını görev listeme veya Todoist'e yönlendirebilir miyim?", "a": "Evet. Onu herhangi bir URL'ye yönlendirin — görev listeniz, takviminiz, kontrol paneliniz veya boş bir sekme. Varsayılan yönlendirme, Todoist Bugün görünümünüzdür ve bunu araç çubuğu açılır penceresinden tek tıkla değiştirebilirsiniz." },
-      { "q": "Bu, Unhook veya akış gizleyen uzantılardan nasıl farklı?", "a": "Akış engelleyiciler, ana sayfa yüklendikten sonra öğeleri gizler. Bu ise ana sayfayı tamamen başka yere yönlendirir, böylece akış hiç yüklenmez — ancak YouTube'un geri kalanını (arama, videolar, abonelikler) tamamen dokunulmadan bırakır." },
+      { "q": "Sonsuz kaydırmayı durdurup YouTube önerilerini gizler mi?", "a": "Evet. Sonsuz kaydırmanın, Shorts'un ve kişiselleştirilmiş önerilerin kaynağı olan ana sayfa akışını tamamen ortadan kaldırarak — kaygıyla kaydıracak hiçbir şey kalmaz. YouTube'u yalnızca bilerek arama yaptığınızda veya bir video açtığınızda görürsünüz." },
+      { "q": "YouTube ana sayfasını görev listeme veya Todoist'e yönlendirebilir miyim?", "a": "Evet. İstediğiniz herhangi bir URL'ye yönlendirin — görev listeniz, takviminiz, kontrol paneliniz veya boş bir sekme. Varsayılan yönlendirme Todoist Bugün görünümünüzdür ve bunu araç çubuğu açılır penceresinden tek tıkla değiştirebilirsiniz." },
+      { "q": "Bu, Unhook veya akış gizleyen uzantılardan nasıl farklı?", "a": "Akış engelleyiciler, ana sayfa yüklendikten sonra öğeleri gizler. Bu uzantı ise ana sayfayı tamamen başka bir yere yönlendirir; böylece akış hiç yüklenmez — ancak YouTube'un geri kalanı (arama, videolar, abonelikler) tamamen dokunulmadan kalır." },
       { "q": "Bu, YouTube'un tamamını engeller mi?", "a": "Hayır. Yalnızca youtube.com'daki ana sayfa akışını yönlendirir. Arama, tek tek video sayfaları, abonelikler, geçmiş ve kanalların tümü tıpkı normaldeki gibi çalışmaya devam eder." },
       { "q": "YouTube'u yavaşlatır mı?", "a": "Hayır. Arka plan işlemi olmayan birkaç kilobaytlık düz JavaScript'tir. Yönlendirme, sayfa görüntülenmeden önce çalışır, bu yüzden akışın yüklendiğini bile görmezsiniz." },
       { "q": "Chrome, Edge ve Brave'de çalışır mı?", "a": "Evet. Chrome için oluşturulmuş bir Manifest V3 uzantısıdır ve Microsoft Edge, Brave, Arc ve Opera dahil herhangi bir Chromium tarayıcısında çalışır." },
       { "q": "Verilerimi toplar veya gönderir mi?", "a": "Asla. İzleme yok, analiz yok ve hesap yok. Yönlendirme URL'niz yalnızca Chrome'un eşitleme deposunda saklanır ve tarayıcınızdan asla çıkmaz. Tam kaynak kodu GitHub'da." },
-      { "q": "Akışı geçici olarak geri istersem ne olur?", "a": "Açılır pencereyi açın ve aç/kapa düğmesini değiştirin. Siz tekrar açana kadar yönlendirme duraklar — kaldırmanıza gerek yok." }
+      { "q": "Akışı geçici olarak geri istersem ne olur?", "a": "Açılır pencereyi açın ve aç/kapa düğmesine tıklayın. Siz tekrar açana kadar yönlendirme duraklar — kaldırmanıza gerek yok." }
     ]
   },
   "final": {

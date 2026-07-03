@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Zuia mlisho wa ukurasa wa nyumbani wa YouTube — hifadhi utafutaji na video.</title>
+    <title>Zuia mlisho wa ukurasa wa nyumbani wa YouTube na acha kutelekezana na kazi.</title>
     <meta name="description" content="Kiendelezi cha bure cha Chrome kinachozuia mlisho wa ukurasa wa nyumbani wa YouTube na kuuelekeza kwenye URL yoyote. Komesha kusonga bila mwisho na mapendekezo — utafutaji na video vinaendelea kufanya kazi." />
     <meta name="keywords" content="zuia ukurasa wa nyumbani wa youtube, ondoa mlisho wa youtube, kizuizi cha usumbufu wa youtube, komesha mapendekezo ya youtube, kiendelezi cha umakini cha youtube, ficha mlisho wa nyumbani wa youtube, elekeza ukurasa wa nyumbani wa youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sw/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Zuia Mlisho wa Ukurasa wa Nyumbani wa YouTube — Elekeza na Ubaki Umakini" />
     <meta property="og:description" content="Zuia mlisho wa ukurasa wa nyumbani wa YouTube na uuelekeze kwenye URL yoyote. Komesha kusonga bila mwisho — utafutaji na video vinaendelea kufanya kazi." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/sw/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Zuia Mlisho wa Ukurasa wa Nyumbani wa YouTube — Elekeza na Uwe na Umakini" />
+    <meta name="twitter:title" content="Zuia Mlisho wa Ukurasa wa Nyumbani wa YouTube — Elekeza na Ubaki Umakini" />
     <meta name="twitter:description" content="Zuia mlisho wa ukurasa wa nyumbani wa YouTube na uuelekeze kwenye URL yoyote. Komesha kusonga bila mwisho — utafutaji na video vinaendelea kufanya kazi." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -175,7 +175,7 @@
       "name": "Vipi ikiwa ninataka mlisho urudi kwa muda?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fungua popup na geuza swichi ya kuwasha/kuzima. Uelekezaji husimama hadi uuwashe tena — hakuna kusaidia kuondoa."
+        "text": "Fungua popup na geuza swichi ya kuwasha/kuzima. Uelekezaji husimama hadi uuwashe tena — huhitaji kuondoa kiendelezi."
       }
     }
   ]
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Bure · Manifest V3 · Hakuna ufuatiliaji</span>
-            <h1>Zuia mlisho wa ukurasa wa nyumbani wa YouTube — <span>hifadhi</span> utafutaji na video.</h1>
+            <h1>Zuia mlisho wa ukurasa wa nyumbani wa YouTube na <span>acha kutelekezana na kazi</span>.</h1>
             <p class="lede">Mlisho wa ukurasa wa nyumbani ndio kirutubisho kikuu cha kupoteza muda kwenye YouTube. Kiendelezi hiki huelekeza youtube.com kwenye ukurasa wowote unaouchagua — kazi zako, kalenda yako, kichupo tupu — mara tu unapopakia. Utafutaji na video vinafanya kazi kama kawaida.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Ongeza kwa Chrome — ni bure →</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Iangalie ikifanya kazi</span>
-          <h2 class="h2">Fungua YouTube, tua kwenye orodha yako.</h2>
+          <h2 class="h2">Fungua YouTube, utue kwenye Todoist — au ukurasa wowote unaochagua.</h2>
           <p class="sec-lede">Inazuia mlisho wa ukurasa wa nyumbani wa YouTube katika <code>document_start</code> — kabla mlisho haujawahi kuonyeshwa. Hakuna mwako wa mapendekezo, hakuna kusonga bila mwisho, hakuna kishawishi.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Fungua YouTube, tua kwenye orodha yako."
+              aria-label="Fungua YouTube, utue kwenye Todoist — au ukurasa wowote unaochagua."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Elekeza popote</h3><p>Tuma ukurasa wa nyumbani kwenye URL yoyote — Todoist, Google Calendar, Notion, ukurasa tupu. Wewe unaamua umakini utaanzia wapi.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Kila kitu kingine kinaendelea kufanya kazi</h3><p>Ni mlisho kamili wa ukurasa wa nyumbani pekee unaozuiwa. Utafutaji, kurasa za kutazama, michango na historia havijaguswa kabisa.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Kila kitu kingine kinaendelea kufanya kazi</h3><p>Ukurasa wa nyumbani pekee ndio unaodiriwa — utafutaji, kurasa za video, michango na historia vinabaki bila kuguswa kabisa.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Simamisha kwa mbofyo mmoja</h3><p>Unataka mlisho kwa dakika moja? Geuza swichi kwenye popup ya upau wa vidhibiti. Kihesabu huonyesha mara ngapi kilikurudisha kwenye umakini.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Hakuna ufuatiliaji kabisa</h3><p>Hakuna uchambuzi, hakuna akaunti, hakuna seva. Mipangilio yako inaishi kwenye hifadhi ya usawazishaji ya Chrome na haitoki kamwe kivinjari chako.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Papo hapo na chepesi</h3><p>JavaScript sahili, hakuna mifumo, hakuna upimaji wa mandharinyuma. Inaelekeza kabla ukurasa haujachorwa, kwa hivyo hakuna mtetemo.</p></div>
@@ -623,8 +624,8 @@
           <h2 class="h2">Hatua tatu. Hakuna mzunguko wa usanidi usioisha.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Ongeza kwa Chrome</h3><p>Sakinisha kutoka Chrome Web Store. Aikoni huonekana kwenye upau wako wa vidhibiti.</p></div>
-        <div class="st"><div class="n">2</div><h3>Chagua marudio</h3><p>Bofya aikoni, andika URL ungependa kuiona. Kimsingi ni mwonekano wako wa Todoist Leo.</p></div>
+          <div class="st"><div class="n">1</div><h3>Ongeza kwa Chrome</h3><p>Sakinisha kutoka Chrome Web Store. Aikoni huonekana kwenye upau wako wa vidhibiti.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Ongeza kwa Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Chagua URL ya kupeleka</h3><p>Bofya aikoni, andika URL ungependa kuiona badala ya mlisho. Kimsingi ni mwonekano wako wa Todoist Leo.</p></div>
         <div class="st"><div class="n">3</div><h3>Fungua YouTube</h3><p>Nenda youtube.com nawe utua kwenye ukurasa wako badala ya mlisho. Hiyo ndiyo kila kitu.</p></div>
         </div>
       </div>
@@ -645,7 +646,7 @@
         <details class="q"><summary>Je, itapunguza kasi ya YouTube?<span class="pl">+</span></summary><p>Hapana. Ni kilobaiti chache za JavaScript sahili bila mchakato wa mandharinyuma. Uelekezaji hufanyika kabla ukurasa haujaonyeshwa, kwa hivyo huwahi kuona mlisho ukipakia.</p></details>
         <details class="q"><summary>Je, inafanya kazi kwenye Chrome, Edge na Brave?<span class="pl">+</span></summary><p>Ndiyo. Ni kiendelezi cha Manifest V3 kilichoundwa kwa ajili ya Chrome, na kinafanya kazi kwenye kivinjari chochote cha Chromium — pamoja na Microsoft Edge, Brave, Arc na Opera.</p></details>
         <details class="q"><summary>Je, inakusanya au kutuma data yangu?<span class="pl">+</span></summary><p>Kamwe. Hakuna ufuatiliaji, hakuna uchambuzi na hakuna akaunti. URL yako ya kuelekeza inahifadhiwa tu kwenye hifadhi ya usawazishaji ya Chrome na haitoki kamwe kivinjari chako. Msimbo kamili uko kwenye GitHub.</p></details>
-        <details class="q"><summary>Vipi ikiwa ninataka mlisho urudi kwa muda?<span class="pl">+</span></summary><p>Fungua popup na geuza swichi ya kuwasha/kuzima. Uelekezaji husimama hadi uuwashe tena — hakuna kusaidia kuondoa.</p></details>
+        <details class="q"><summary>Vipi ikiwa ninataka mlisho urudi kwa muda?<span class="pl">+</span></summary><p>Fungua popup na geuza swichi ya kuwasha/kuzima. Uelekezaji husimama hadi uuwashe tena — huhitaji kuondoa kiendelezi.</p></details>
         </div>
       </div>
     </section>

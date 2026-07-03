@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Blokirajte vir domače strani YouTuba — ohranite iskanje in videoposnetke.</title>
+    <title>Blokirajte vir domače strani YouTuba in nehajte odlašati.</title>
     <meta name="description" content="Brezplačna razširitev za Chrome, ki blokira vir domače strani YouTuba in ga preusmeri na poljuben URL. Ustavite neskončno drsenje in priporočila — iskanje in videoposnetki še naprej delujejo." />
     <meta name="keywords" content="blokiraj domačo stran youtube, odstrani vir youtube, blokator motenj youtube, ustavi priporočila youtube, razširitev za osredotočenost youtube, skrij domači vir youtube, preusmeri domačo stran youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/sl/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Blokirajte vir domače strani YouTuba — preusmerite in ostanite osredotočeni" />
     <meta property="og:description" content="Blokirajte vir domače strani YouTuba in ga preusmerite na poljuben URL. Ustavite neskončno drsenje — iskanje in videoposnetki še naprej delujejo." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/sl/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Blokirajte vir domače strani YouTuba — preusmerite in se osredotočite" />
     <meta name="twitter:description" content="Blokirajte vir domače strani YouTuba in ga preusmerite na poljuben URL. Ustavite neskončno drsenje — iskanje in videoposnetki še naprej delujejo." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -143,7 +143,7 @@
       "name": "Ali to blokira celoten YouTube?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ne. Preusmeri samo vir domače strani na youtube.com. Iskanje, posamezne strani z videoposnetki, naročnine, zgodovina in kanali delujejo natanko tako kot običajno."
+        "text": "Ne. Preusmeri samo domačo stran na youtube.com. Iskanje, posamezne strani z videoposnetki, naročnine, zgodovina in kanali delujejo natanko tako kot običajno."
       }
     },
     {
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Brezplačno · Manifest V3 · Brez sledenja</span>
-            <h1>Blokirajte vir domače strani YouTuba — <span>ohranite</span> iskanje in videoposnetke.</h1>
+            <h1>Blokirajte vir domače strani YouTuba in <span>nehajte odlašati</span>.</h1>
             <p class="lede">Vir domače strani je največji požiralec časa na YouTubu. Ta razširitev preusmeri youtube.com na katero koli stran, ki jo izberete — vaša opravila, vaš koledar, prazen zavihek — v trenutku, ko se naloži. Iskanje in videoposnetki delujejo natanko tako kot prej.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Dodaj v Chrome — brezplačno je →</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Poglejte, kako deluje</span>
-          <h2 class="h2">Odprete YouTube, pristanete na svojem seznamu.</h2>
+          <h2 class="h2">Odprete YouTube, pristanete na Todoistu — ali kateri koli drugi strani po vaši izbiri.</h2>
           <p class="sec-lede">Vir domače strani YouTuba blokira pri <code>document_start</code> — preden se vir sploh izriše. Brez bliska priporočil, brez neskončnega drsenja, brez skušnjave.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Odprete YouTube, pristanete na svojem seznamu."
+              aria-label="Odprete YouTube, pristanete na Todoistu — ali kateri koli drugi strani po vaši izbiri."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Preusmerite kamor koli</h3><p>Domačo stran pošljite na kateri koli URL — Todoist, Google Calendar, Notion, prazno stran. Vi odločate, kje se začne osredotočenost.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Vse ostalo še naprej deluje</h3><p>Blokiran je samo natančno določen vir domače strani. Iskanje, strani za predvajanje, naročnine in zgodovina ostanejo popolnoma nedotaknjeni.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Vse ostalo še naprej deluje</h3><p>Preusmeri se samo domača stran — iskanje, strani za predvajanje, naročnine in zgodovina ostanejo popolnoma nedotaknjeni.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Premor z enim klikom</h3><p>Želite vir za trenutek? Preklopite stikalo v pojavnem oknu v orodni vrstici. Števec prikazuje, kolikokrat vas je vrnil k osredotočenosti.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Nič sledenja</h3><p>Brez analitike, brez računov, brez strežnikov. Vaše nastavitve živijo v sinhroniziranem pomnilniku Chroma in nikoli ne zapustijo vašega brskalnika.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Takojšnje in breztežno</h3><p>Čisti JavaScript, brez ogrodij, brez poizvedovanja v ozadju. Preusmeri, preden se stran izriše, zato ni utripanja.</p></div>
@@ -623,8 +624,8 @@
           <h2 class="h2">Trije koraki. Brez labirinta nastavitev.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Dodaj v Chrome</h3><p>Namestite iz trgovine Chrome Web Store. Ikona se pojavi v vaši orodni vrstici.</p></div>
-        <div class="st"><div class="n">2</div><h3>Izberite cilj</h3><p>Kliknite ikono in vnesite URL, ki bi ga raje videli. Privzeto je to vaš pogled Danes v Todoistu.</p></div>
+          <div class="st"><div class="n">1</div><h3>Dodaj v Chrome</h3><p>Namestite iz trgovine Chrome Web Store. Ikona se pojavi v vaši orodni vrstici.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Dodaj v Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Izberite ciljni URL</h3><p>Kliknite ikono in vnesite URL, ki bi ga raje videli. Privzeto je to vaš pogled Danes v Todoistu.</p></div>
         <div class="st"><div class="n">3</div><h3>Odprite YouTube</h3><p>Obiščite youtube.com in namesto vira pristanete na svoji strani. To je vse.</p></div>
         </div>
       </div>
@@ -641,7 +642,7 @@
         <details class="q"><summary>Ali ustavi neskončno drsenje in skrije priporočila YouTuba?<span class="pl">+</span></summary><p>Da. S popolno odstranitvijo domačega vira — vira neskončnega drsenja, Shorts in personaliziranih priporočil — ne ostane nič, kar bi brezciljno prebirali. YouTube vidite le, ko namerno iščete ali odprete videoposnetek.</p></details>
         <details class="q"><summary>Ali lahko domačo stran YouTuba preusmerim na svoj seznam opravil ali Todoist?<span class="pl">+</span></summary><p>Da. Usmerite jo na kateri koli URL — vaš seznam opravil, koledar, nadzorno ploščo ali prazen zavihek. Privzeta preusmeritev je vaš pogled Danes v Todoistu, spremenite pa jo lahko z enim klikom v pojavnem oknu v orodni vrstici.</p></details>
         <details class="q"><summary>Kako se to razlikuje od Unhooka ali razširitev za skrivanje vira?<span class="pl">+</span></summary><p>Blokatorji vira skrijejo elemente na domači strani, potem ko se naloži. Ta razširitev domačo stran v celoti preusmeri, tako da se vir sploh ne naloži — pri tem pa preostali del YouTuba (iskanje, videoposnetke, naročnine) pusti popolnoma nedotaknjen.</p></details>
-        <details class="q"><summary>Ali to blokira celoten YouTube?<span class="pl">+</span></summary><p>Ne. Preusmeri samo vir domače strani na youtube.com. Iskanje, posamezne strani z videoposnetki, naročnine, zgodovina in kanali delujejo natanko tako kot običajno.</p></details>
+        <details class="q"><summary>Ali to blokira celoten YouTube?<span class="pl">+</span></summary><p>Ne. Preusmeri samo domačo stran na youtube.com. Iskanje, posamezne strani z videoposnetki, naročnine, zgodovina in kanali delujejo natanko tako kot običajno.</p></details>
         <details class="q"><summary>Ali bo upočasnil YouTube?<span class="pl">+</span></summary><p>Ne. Gre za nekaj kilobajtov čistega JavaScripta brez procesa v ozadju. Preusmeritev se izvede, preden se stran izriše, tako da niti ne vidite, kako se vir nalaga.</p></details>
         <details class="q"><summary>Ali deluje v Chromu, Edgu in Bravu?<span class="pl">+</span></summary><p>Da. Gre za razširitev Manifest V3, izdelano za Chrome, in deluje v vsakem brskalniku Chromium — vključno z Microsoft Edge, Brave, Arc in Opera.</p></details>
         <details class="q"><summary>Ali zbira ali pošilja moje podatke?<span class="pl">+</span></summary><p>Nikoli. Ni sledenja, ni analitike in ni računov. Vaš URL za preusmeritev je shranjen le v sinhroniziranem pomnilniku Chroma in nikoli ne zapusti vašega brskalnika. Celotna izvorna koda je na GitHubu.</p></details>

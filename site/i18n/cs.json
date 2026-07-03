@@ -3,13 +3,13 @@
   "dir": "ltr",
   "meta": {
     "title": "Zablokujte feed domovské stránky YouTube — přesměrujte a soustřeďte se",
-    "description": "Bezplatné rozšíření pro Chrome, které zablokuje feed domovské stránky YouTube a přesměruje jej na libovolnou adresu URL. Zastavte nekonečné rolování a doporučení — vyhledávání a videa fungují dál.",
+    "description": "Bezplatné rozšíření pro Chrome, které zablokuje feed domovské stránky YouTube a přesměruje ji na libovolnou adresu URL. Zastavte nekonečné rolování a doporučení — vyhledávání a videa fungují dál.",
     "keywords": "zablokovat domovskou stránku youtube, odstranit feed youtube, blokování rozptýlení youtube, zastavit doporučení youtube, rozšíření pro soustředění youtube, skrýt domovský feed youtube, přesměrovat domovskou stránku youtube",
     "ogTitle": "Zablokujte feed domovské stránky YouTube — přesměrujte a soustřeďte se",
-    "ogDescription": "Zablokujte feed domovské stránky YouTube a přesměrujte jej na libovolnou adresu URL. Zastavte nekonečné rolování — vyhledávání a videa fungují dál.",
+    "ogDescription": "Zablokujte feed domovské stránky YouTube a přesměrujte ji na libovolnou adresu URL. Zastavte nekonečné rolování — vyhledávání a videa fungují dál.",
     "twitterTitle": "Zablokujte feed domovské stránky YouTube — přesměrujte a soustřeďte se",
-    "twitterDescription": "Zablokujte feed domovské stránky YouTube a přesměrujte jej na libovolnou adresu URL. Zastavte nekonečné rolování — vyhledávání a videa fungují dál.",
-    "schemaDescription": "Rozšíření pro Chrome, které zablokuje feed domovské stránky YouTube a přesměruje jej na libovolnou adresu URL, kterou zvolíte, takže se vyhnete nekonečným doporučením, zatímco vyhledávání a stránky videí fungují dál."
+    "twitterDescription": "Zablokujte feed domovské stránky YouTube a přesměrujte ji na libovolnou adresu URL. Zastavte nekonečné rolování — vyhledávání a videa fungují dál.",
+    "schemaDescription": "Rozšíření pro Chrome, které zablokuje feed domovské stránky YouTube a přesměruje ji na libovolnou adresu URL, takže se vyhnete nekonečným doporučením, zatímco vyhledávání a stránky videí fungují normálně."
   },
   "switcherLabel": "Jazyk",
   "nav": {
@@ -18,12 +18,12 @@
   },
   "hero": {
     "eyebrow": "Zdarma · Manifest V3 · Bez sledování",
-    "h1_before": "Zablokujte feed domovské stránky YouTube — ",
-    "h1_em": "zachovejte",
-    "h1_after": " vyhledávání a videa.",
-    "lede": "Feed domovské stránky je největší žrout času na YouTube. Toto rozšíření přesměruje youtube.com na libovolnou stránku, kterou zvolíte — vaše úkoly, kalendář, prázdnou kartu — v okamžiku, kdy se načte. Vyhledávání a videa fungují přesně jako předtím.",
-    "ctaPrimary": "Přidat do Chromu — je to zdarma →",
-    "ctaGhost": "Zobrazit zdroj na GitHubu",
+    "h1_before": "Zablokujte feed domovské stránky YouTube a ",
+    "h1_em": "přestaňte prokrastinovat",
+    "h1_after": ".",
+    "lede": "Feed domovské stránky je největší žrout času na YouTube. Toto rozšíření přesměruje youtube.com na libovolnou stránku, kterou si zvolíte — úkoly, kalendář nebo prázdnou kartu — v okamžiku načtení. Vyhledávání a videa fungují přesně jako dřív.",
+    "ctaPrimary": "Přidat do Chromu — zdarma →",
+    "ctaGhost": "Zobrazit zdrojový kód na GitHubu",
     "trust": [
       { "num": "0", "label": "shromážděných dat" },
       { "num": "0", "label": "potřebných účtů" },
@@ -32,7 +32,7 @@
   },
   "ba": {
     "tagBefore": "youtube.com — domovský feed",
-    "tagAfter": "youtube.com — poté",
+    "tagAfter": "youtube.com — po přesměrování",
     "cardTitle": "Dnes",
     "tasks": [
       "Dokončit koncept návrhu",
@@ -42,51 +42,51 @@
   },
   "demo": {
     "kicker": "Podívejte se, jak to funguje",
-    "h2": "Otevřete YouTube, přistanete na svém seznamu.",
-    "lede": "Blokuje feed domovské stránky YouTube v document_start — dřív, než se feed vůbec vykreslí. Žádný záblesk doporučení, žádné nekonečné rolování, žádné pokušení."
+    "h2": "Otevřete YouTube, přistanete na Todoistu — nebo na libovolné stránce.",
+    "lede": "Přesměruje feed domovské stránky YouTube na úrovni document_start — dřív, než se feed vůbec vykreslí. Žádný záblesk doporučení, žádné nekonečné rolování, žádné pokušení."
   },
   "features": {
     "kicker": "Proč si ho lidé instalují",
     "h2": "Chirurgicky přesné, ne palice.",
     "items": [
-      { "icon": "↳", "title": "Přesměrujte kamkoli", "desc": "Pošlete domovskou stránku na libovolnou adresu URL — Todoist, Google Calendar, Notion, prázdnou stránku. Vy rozhodujete, kde začíná soustředění." },
-      { "icon": "✓", "title": "Všechno ostatní funguje dál", "desc": "Blokuje se pouze samotný feed domovské stránky. Vyhledávání, stránky videí, odběry a historie zůstávají zcela nedotčené." },
-      { "icon": "⏻", "title": "Pozastavíte jedním klikem", "desc": "Chcete feed na chvíli? Přepněte přepínač ve vyskakovacím okně na liště nástrojů. Počítadlo ukazuje, jak často vás vrátilo k soustředění." },
+      { "icon": "↳", "title": "Přesměrujte kamkoli", "desc": "Pošlete domovskou stránku na libovolnou adresu URL — Todoist, Google Calendar, Notion nebo prázdnou stránku. Vy rozhodujete, kde začíná soustředění." },
+      { "icon": "✓", "title": "Všechno ostatní funguje dál", "desc": "Přesměruje se pouze samotná domovská stránka — vyhledávání, stránky videí, odběry a historie zůstávají zcela nedotčené." },
+      { "icon": "⏻", "title": "Pozastavíte jedním klikem", "desc": "Chcete feed na chvíli? Přepněte přepínač ve vyskakovacím okně na liště nástrojů. Počítadlo ukazuje, kolikrát vás vrátilo ke soustředění." },
       { "icon": "⦸", "title": "Nulové sledování", "desc": "Žádná analytika, žádné účty, žádné servery. Vaše nastavení žije v úložišti Chrome sync a nikdy neopustí váš prohlížeč." },
-      { "icon": "⚡", "title": "Okamžité a lehké", "desc": "Prostý JavaScript, žádné frameworky, žádné dotazování na pozadí. Přesměruje dřív, než se stránka vykreslí, takže žádné blikání." },
-      { "icon": "⤢", "title": "Synchronizuje se mezi zařízeními", "desc": "Nastavte adresu URL pro přesměrování jednou. Následuje vás do každého prohlížeče Chrome, do kterého jste přihlášeni." }
+      { "icon": "⚡", "title": "Okamžité a lehké", "desc": "Prostý JavaScript, žádné frameworky, žádné dotazování na pozadí. Přesměruje dřív, než se stránka vykreslí — bez jediného záblesku." },
+      { "icon": "⤢", "title": "Synchronizuje se napříč zařízeními", "desc": "Nastavte cílovou adresu URL jednou. Rozšíření ji přenese do každého prohlížeče Chrome, do kterého jste přihlášeni." }
     ]
   },
   "how": {
-    "kicker": "Nastavení zabere 20 sekund",
-    "h2": "Tři kroky. Žádná králičí nora konfigurace.",
+    "kicker": "Nastavení za 20 sekund",
+    "h2": "Tři kroky. Žádné složité konfigurace.",
     "steps": [
-      { "title": "Přidat do Chromu", "desc": "Nainstalujte z Chrome Web Store. Ikona se objeví na vaší liště nástrojů." },
-      { "title": "Vyberte cíl", "desc": "Klikněte na ikonu a napište adresu URL, kterou byste raději viděli. Výchozí je zobrazení Todoist Dnes." },
-      { "title": "Otevřete YouTube", "desc": "Zadejte youtube.com a přistanete na své stránce místo feedu. To je celé." }
+      { "title": "Přidat do Chromu", "desc": "Nainstalujte z Chrome Web Store. Ikona se zobrazí na vaší liště nástrojů." },
+      { "title": "Zadejte cílovou adresu URL", "desc": "Klikněte na ikonu a napište adresu, na kterou chcete být přesměrováni. Výchozí je zobrazení Todoist Dnes." },
+      { "title": "Otevřete YouTube", "desc": "Zadejte youtube.com a přistanete na vybrané stránce místo feedu. To je celé." }
     ]
   },
   "faq": {
     "kicker": "Otázky",
     "h2": "Dobré vědět.",
     "items": [
-      { "q": "Jak zablokuji feed domovské stránky YouTube?", "a": "Nainstalujte rozšíření a feed domovské stránky YouTube se zablokuje automaticky: v okamžiku, kdy otevřete youtube.com, přesměruje vás na stránku, kterou zvolíte, dřív, než se feed vůbec vykreslí. Není co nastavovat — a vyhledávání a videa fungují dál." },
-      { "q": "Zastaví nekonečné rolování a skryje doporučení YouTube?", "a": "Ano. Úplným odstraněním domovského feedu — zdroje nekonečného rolování, Shorts a personalizovaných doporučení — nezbude nic, co byste nutkavě prolistovávali. YouTube uvidíte, jen když záměrně vyhledáváte nebo otevřete video." },
-      { "q": "Můžu přesměrovat domovskou stránku YouTube na svůj seznam úkolů nebo Todoist?", "a": "Ano. Namiřte ji na libovolnou adresu URL — svůj seznam úkolů, kalendář, nástěnku nebo prázdnou kartu. Výchozí přesměrování je zobrazení Todoist Dnes a můžete ho jedním klikem změnit ve vyskakovacím okně na liště nástrojů." },
-      { "q": "Čím se to liší od Unhook nebo rozšíření skrývajících feed?", "a": "Blokátory feedu skrývají prvky na domovské stránce poté, co se načte. Toto přesměruje domovskou stránku úplně pryč, takže se feed vůbec nenačte — přitom zůstává zbytek YouTube (vyhledávání, videa, odběry) zcela nedotčen." },
-      { "q": "Blokuje to celé YouTube?", "a": "Ne. Přesměrovává pouze feed domovské stránky na youtube.com. Vyhledávání, jednotlivé stránky videí, odběry, historie a kanály fungují všechny přesně jako obvykle." },
-      { "q": "Zpomalí to YouTube?", "a": "Ne. Je to pár kilobajtů prostého JavaScriptu bez procesu na pozadí. Přesměrování proběhne dřív, než se stránka vykreslí, takže feed nikdy ani neuvidíte načítat." },
-      { "q": "Funguje na Chromu, Edgi a Brave?", "a": "Ano. Je to rozšíření Manifest V3 vytvořené pro Chrome a běží na jakémkoli prohlížeči Chromium — včetně Microsoft Edge, Brave, Arc a Opera." },
-      { "q": "Shromažďuje nebo odesílá moje data?", "a": "Nikdy. Žádné sledování, žádná analytika a žádné účty. Vaše adresa URL pro přesměrování se ukládá pouze v úložišti Chrome sync a nikdy neopustí váš prohlížeč. Kompletní zdrojový kód je na GitHubu." },
-      { "q": "Co když chci feed na chvíli zpět?", "a": "Otevřete vyskakovací okno a přepněte přepínač zapnuto/vypnuto. Přesměrování se pozastaví, dokud ho znovu nezapnete — bez nutnosti odinstalace." }
+      { "q": "Jak zablokuji feed domovské stránky YouTube?", "a": "Nainstalujte rozšíření a feed se zablokuje automaticky: v okamžiku, kdy otevřete youtube.com, vás přesměruje na zvolenou stránku dřív, než se feed vůbec vykreslí. Není co nastavovat — a vyhledávání i videa fungují dál." },
+      { "q": "Zastaví nekonečné rolování a skryje doporučení YouTube?", "a": "Ano. Tím, že domovský feed úplně zmizí — a s ním i nekonečné rolování, Shorts a personalizovaná doporučení — nezbude nic, co by vás lákalo proklikávat. YouTube uvidíte, jen když záměrně vyhledáváte nebo otevíráte video." },
+      { "q": "Můžu přesměrovat domovskou stránku YouTube na svůj seznam úkolů nebo Todoist?", "a": "Ano. Namiřte ji na libovolnou adresu URL — seznam úkolů, kalendář, nástěnku nebo prázdnou kartu. Výchozí přesměrování vede na zobrazení Todoist Dnes a změnit ho můžete jedním klikem ve vyskakovacím okně na liště nástrojů." },
+      { "q": "Čím se to liší od Unhook nebo rozšíření, která skrývají feed?", "a": "Blokátory feedu skrývají prvky na domovské stránce poté, co se načte. Toto rozšíření přesměruje domovskou stránku úplně jinam, takže se feed vůbec nenačte — přitom zbytek YouTube (vyhledávání, videa, odběry) zůstává zcela nedotčen." },
+      { "q": "Blokuje to celé YouTube?", "a": "Ne. Přesměrovává pouze domovskou stránku na youtube.com. Vyhledávání, jednotlivé stránky videí, odběry, historie a kanály fungují úplně normálně." },
+      { "q": "Zpomalí to YouTube?", "a": "Ne. Je to pár kilobajtů prostého JavaScriptu bez procesu na pozadí. Přesměrování proběhne dřív, než se stránka vykreslí, takže feed ani nezahlédnete." },
+      { "q": "Funguje v Chromu, Edgi a Brave?", "a": "Ano. Je to rozšíření Manifest V3 vytvořené pro Chrome, které běží v jakémkoli prohlížeči na jádře Chromium — včetně Microsoft Edge, Brave, Arc a Opera." },
+      { "q": "Shromažďuje nebo odesílá moje data?", "a": "Nikdy. Žádné sledování, žádná analytika, žádné účty. Vaše cílová adresa URL se ukládá pouze v úložišti Chrome sync a nikdy neopustí váš prohlížeč. Celý zdrojový kód je dostupný na GitHubu." },
+      { "q": "Co když chci feed dočasně zpět?", "a": "Otevřete vyskakovací okno a přepněte přepínač. Přesměrování se pozastaví, dokud ho znovu nezapnete — žádné odinstalování není potřeba." }
     ]
   },
   "final": {
-    "kicker": "Získejte kartu zpět",
+    "kicker": "Získejte svůj čas zpět",
     "h2": "Přestaňte rolovat. Začněte dělat."
   },
   "footer": {
-    "text": "YouTube Home Blocker — Redirect & Focus · Licencováno pod MIT",
+    "text": "YouTube Home Blocker — Redirect & Focus · Licence MIT",
     "github": "GitHub",
     "author": "Iurii Rogulia"
   }

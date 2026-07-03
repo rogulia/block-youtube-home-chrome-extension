@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Gratis · Manifest V3 · Tanpa pelacakan",
-    "h1_before": "Blokir feed beranda YouTube — ",
-    "h1_em": "pertahankan",
-    "h1_after": " pencarian dan video.",
+    "h1_before": "Blokir feed beranda YouTube dan ",
+    "h1_em": "berhenti menunda-nunda",
+    "h1_after": ".",
     "lede": "Feed beranda adalah penyita waktu terbesar di YouTube. Ekstensi ini mengalihkan youtube.com ke halaman mana pun yang Anda pilih — daftar tugas, kalender, atau tab kosong — begitu halaman itu dimuat. Pencarian dan video berfungsi persis seperti sebelumnya.",
     "ctaPrimary": "Tambahkan ke Chrome — gratis →",
     "ctaGhost": "Lihat kode sumber di GitHub",
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "Lihat cara kerjanya",
-    "h2": "Buka YouTube, tiba di daftar Anda.",
+    "h2": "Buka YouTube, langsung ke Todoist — atau halaman apa pun pilihan Anda.",
     "lede": "Ekstensi ini memblokir feed beranda YouTube pada document_start — sebelum feed sempat ditampilkan. Tanpa kilasan rekomendasi, tanpa scroll tanpa henti, tanpa godaan."
   },
   "features": {
@@ -50,7 +50,7 @@
     "h2": "Tepat sasaran, bukan asal gebuk.",
     "items": [
       { "icon": "↳", "title": "Alihkan ke mana saja", "desc": "Kirim beranda ke URL mana pun — Todoist, Google Calendar, Notion, atau halaman kosong. Anda yang menentukan di mana fokus dimulai." },
-      { "icon": "✓", "title": "Yang lain tetap berfungsi", "desc": "Hanya feed beranda yang diblokir. Pencarian, halaman tontonan, langganan, dan riwayat sama sekali tidak tersentuh." },
+      { "icon": "✓", "title": "Yang lain tetap berfungsi", "desc": "Hanya beranda itu sendiri yang dialihkan — pencarian, halaman video, langganan, dan riwayat sama sekali tidak tersentuh." },
       { "icon": "⏻", "title": "Jeda dalam satu klik", "desc": "Ingin melihat feed sebentar? Balikkan sakelar di popup toolbar. Penghitung menunjukkan seberapa sering Anda dikembalikan ke fokus." },
       { "icon": "⦸", "title": "Tanpa pelacakan", "desc": "Tanpa analitik, tanpa akun, tanpa server. Pengaturan Anda tersimpan di penyimpanan sync Chrome dan tidak pernah meninggalkan browser Anda." },
       { "icon": "⚡", "title": "Instan & ringan", "desc": "JavaScript murni, tanpa framework, tanpa polling latar belakang. Ekstensi ini mengalihkan sebelum halaman digambar, jadi tanpa kedipan." },
@@ -62,7 +62,7 @@
     "h2": "Tiga langkah. Tanpa konfigurasi berbelit-belit.",
     "steps": [
       { "title": "Tambahkan ke Chrome", "desc": "Pasang dari Chrome Web Store. Ikonnya muncul di toolbar Anda." },
-      { "title": "Pilih tujuan", "desc": "Klik ikonnya, ketik URL yang lebih ingin Anda lihat. Bawaannya adalah tampilan Todoist Today Anda." },
+      { "title": "Tentukan URL tujuan", "desc": "Klik ikonnya, ketik URL yang ingin Anda buka. Bawaannya adalah tampilan Todoist Today Anda." },
       { "title": "Buka YouTube", "desc": "Kunjungi youtube.com dan Anda tiba di halaman Anda alih-alih feed. Hanya itu saja." }
     ]
   },

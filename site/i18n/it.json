@@ -2,14 +2,14 @@
   "langName": "Italiano",
   "dir": "ltr",
   "meta": {
-    "title": "Blocca il feed della home di YouTube — Reindirizza e resta concentrato",
+    "title": "Blocca la home di YouTube — Reindirizza e resta concentrato",
     "description": "Estensione Chrome gratuita che blocca il feed della home di YouTube e lo reindirizza a qualsiasi URL. Basta scroll infinito e raccomandazioni — ricerca e video continuano a funzionare.",
     "keywords": "bloccare home youtube, rimuovere feed youtube, blocco distrazioni youtube, fermare raccomandazioni youtube, estensione concentrazione youtube, nascondere feed home youtube, reindirizzare home youtube",
-    "ogTitle": "Blocca il feed della home di YouTube — Reindirizza e resta concentrato",
+    "ogTitle": "Blocca la home di YouTube — Reindirizza e resta concentrato",
     "ogDescription": "Blocca il feed della home di YouTube e reindirizzalo a qualsiasi URL. Basta scroll infinito — ricerca e video continuano a funzionare.",
-    "twitterTitle": "Blocca il feed della home di YouTube — Reindirizza e concentrati",
+    "twitterTitle": "Blocca la home di YouTube — Reindirizza e concentrati",
     "twitterDescription": "Blocca il feed della home di YouTube e reindirizzalo a qualsiasi URL. Basta scroll infinito — ricerca e video continuano a funzionare.",
-    "schemaDescription": "Un'estensione Chrome che blocca il feed della home di YouTube e lo reindirizza all'URL che scegli, così eviti le raccomandazioni infinite mentre ricerca e pagine dei video continuano a funzionare."
+    "schemaDescription": "Un'estensione Chrome che blocca il feed della home di YouTube e lo reindirizza all'URL che vuoi, così salti le raccomandazioni infinite mentre ricerca e pagine dei video continuano a funzionare."
   },
   "switcherLabel": "Lingua",
   "nav": {
@@ -17,17 +17,17 @@
     "cta": "Aggiungi a Chrome"
   },
   "hero": {
-    "eyebrow": "Gratis · Manifest V3 · Nessun tracciamento",
-    "h1_before": "Blocca il feed della home di YouTube — ",
-    "h1_em": "mantieni",
-    "h1_after": " ricerca e video.",
-    "lede": "Il feed della home è il più grande divoratore di tempo su YouTube. Questa estensione reindirizza youtube.com alla pagina che scegli — le tue attività, il tuo calendario, una scheda vuota — nell'istante in cui si carica. Ricerca e video funzionano esattamente come prima.",
+    "eyebrow": "Gratuita · Manifest V3 · Nessun tracciamento",
+    "h1_before": "Blocca la home di YouTube e ",
+    "h1_em": "smettila di procrastinare",
+    "h1_after": ".",
+    "lede": "Il feed della home è la principale trappola del tempo su YouTube. Questa estensione reindirizza youtube.com alla pagina che scegli — le tue attività, il tuo calendario, una scheda vuota — nel momento stesso in cui si carica. Ricerca e video funzionano esattamente come prima.",
     "ctaPrimary": "Aggiungi a Chrome — è gratis →",
     "ctaGhost": "Vedi il codice su GitHub",
     "trust": [
       { "num": "0", "label": "dati raccolti" },
       { "num": "0", "label": "account richiesti" },
-      { "num": "1-clic", "label": "interruttore on/off" }
+      { "num": "1 clic", "label": "interruttore on/off" }
     ]
   },
   "ba": {
@@ -42,27 +42,27 @@
   },
   "demo": {
     "kicker": "Guardalo all'opera",
-    "h2": "Apri YouTube, atterra sulla tua lista.",
+    "h2": "Apri YouTube, atterri su Todoist — o su qualsiasi pagina tu voglia.",
     "lede": "Blocca il feed della home di YouTube al document_start — prima ancora che il feed venga mostrato. Nessun lampo di raccomandazioni, nessuno scroll infinito, nessuna tentazione."
   },
   "features": {
-    "kicker": "Perché la gente la installa",
-    "h2": "Chirurgica, non a colpi di mazza.",
+    "kicker": "Perché le persone la installano",
+    "h2": "Precisa al millimetro, non una mazzuolata.",
     "items": [
       { "icon": "↳", "title": "Reindirizza ovunque", "desc": "Manda la home a qualsiasi URL — Todoist, Google Calendar, Notion, una pagina vuota. Decidi tu dove inizia la concentrazione." },
-      { "icon": "✓", "title": "Tutto il resto funziona ancora", "desc": "Viene bloccato solo il feed esatto della home. Ricerca, pagine dei video, iscrizioni e cronologia restano del tutto intatti." },
-      { "icon": "⏻", "title": "Metti in pausa con un clic", "desc": "Vuoi il feed per un minuto? Sposta l'interruttore nel popup della barra degli strumenti. Un contatore mostra quante volte ti ha riportato alla concentrazione." },
-      { "icon": "⦸", "title": "Zero tracciamento", "desc": "Nessuna analitica, nessun account, nessun server. Le tue impostazioni vivono nell'archivio sync di Chrome e non lasciano mai il tuo browser." },
-      { "icon": "⚡", "title": "Istantanea e leggera", "desc": "Puro JavaScript, nessun framework, nessun polling in background. Reindirizza prima che la pagina venga disegnata, quindi niente sfarfallio." },
-      { "icon": "⤢", "title": "Si sincronizza tra i dispositivi", "desc": "Imposta il tuo URL di reindirizzamento una volta. Ti segue su ogni browser Chrome in cui hai effettuato l'accesso." }
+      { "icon": "✓", "title": "Il resto di YouTube funziona normalmente", "desc": "Viene reindirizzata solo la home — ricerca, pagine dei video, iscrizioni e cronologia restano completamente intatte." },
+      { "icon": "⏻", "title": "Metti in pausa con un clic", "desc": "Ti serve il feed per un attimo? Sposta l'interruttore nel popup della barra degli strumenti. Un contatore mostra quante volte ti ha riportato alla concentrazione." },
+      { "icon": "⦸", "title": "Zero tracciamento", "desc": "Nessuna analisi, nessun account, nessun server. Le tue impostazioni vivono nell'archivio sincronizzato di Chrome e non lasciano mai il tuo browser." },
+      { "icon": "⚡", "title": "Istantanea e leggerissima", "desc": "Puro JavaScript, nessun framework, nessun polling in background. Il reindirizzamento avviene prima che la pagina si disegni, quindi niente sfarfallio." },
+      { "icon": "⤢", "title": "Si sincronizza tra i dispositivi", "desc": "Imposta il tuo URL di reindirizzamento una volta sola. Lo ritrovi su ogni browser Chrome in cui hai effettuato l'accesso." }
     ]
   },
   "how": {
-    "kicker": "L'installazione richiede 20 secondi",
-    "h2": "Tre passaggi. Nessun labirinto di configurazioni.",
+    "kicker": "Configurazione in 20 secondi",
+    "h2": "Tre passaggi. Nessun labirinto di impostazioni.",
     "steps": [
-      { "title": "Aggiungi a Chrome", "desc": "Installala dal Chrome Web Store. L'icona compare nella tua barra degli strumenti." },
-      { "title": "Scegli una destinazione", "desc": "Clicca sull'icona, digita l'URL che preferiresti vedere. Per impostazione predefinita è la tua vista Todoist Today." },
+      { "title": "Aggiungi a Chrome", "desc": "Installala dal Chrome Web Store. L'icona compare nella barra degli strumenti." },
+      { "title": "Scegli l'URL di destinazione", "desc": "Clicca sull'icona e digita l'URL dove vuoi essere reindirizzato. Il valore predefinito è la tua vista Todoist Today." },
       { "title": "Apri YouTube", "desc": "Vai su youtube.com e atterri sulla tua pagina invece che sul feed. È tutto qui." }
     ]
   },
@@ -70,20 +70,20 @@
     "kicker": "Domande",
     "h2": "Buono a sapersi.",
     "items": [
-      { "q": "Come blocco il feed della home di YouTube?", "a": "Installa l'estensione e blocca automaticamente il feed della home di YouTube: nel momento in cui apri youtube.com, ti reindirizza a una pagina che scegli, prima ancora che il feed venga mostrato. Non c'è nulla da configurare — e ricerca e video continuano a funzionare." },
-      { "q": "Ferma lo scroll infinito e nasconde le raccomandazioni di YouTube?", "a": "Sì. Eliminando del tutto il feed della home — la fonte dello scroll infinito, degli Shorts e delle raccomandazioni personalizzate — non resta nulla su cui perdersi. Vedi YouTube solo quando cerchi o apri un video di proposito." },
-      { "q": "Posso reindirizzare la home di YouTube alla mia lista di attività o a Todoist?", "a": "Sì. Puntala a qualsiasi URL — la tua lista di attività, il calendario, una dashboard o una scheda vuota. Il reindirizzamento predefinito è la tua vista Todoist Today, e puoi cambiarlo con un clic dal popup della barra degli strumenti." },
-      { "q": "In cosa si differenzia da Unhook o dalle estensioni che nascondono il feed?", "a": "I blocca-feed nascondono elementi nella home dopo che si è caricata. Questa reindirizza del tutto la home, così il feed non si carica mai — pur lasciando intatto il resto di YouTube (ricerca, video, iscrizioni)." },
-      { "q": "Blocca tutto YouTube?", "a": "No. Reindirizza solo il feed della home su youtube.com. Ricerca, singole pagine dei video, iscrizioni, cronologia e canali continuano a funzionare esattamente come sempre." },
-      { "q": "Rallenta YouTube?", "a": "No. Sono pochi kilobyte di puro JavaScript senza processi in background. Il reindirizzamento avviene prima che la pagina venga mostrata, quindi non vedi nemmeno caricarsi il feed." },
-      { "q": "Funziona su Chrome, Edge e Brave?", "a": "Sì. È un'estensione Manifest V3 creata per Chrome e gira su qualsiasi browser Chromium — inclusi Microsoft Edge, Brave, Arc e Opera." },
-      { "q": "Raccoglie o invia i miei dati?", "a": "Mai. Nessun tracciamento, nessuna analitica e nessun account. Il tuo URL di reindirizzamento è memorizzato solo nell'archivio sync di Chrome e non lascia mai il tuo browser. Il codice sorgente completo è su GitHub." },
-      { "q": "E se volessi rivedere il feed temporaneamente?", "a": "Apri il popup e sposta l'interruttore on/off. Il reindirizzamento si mette in pausa finché non lo riattivi — senza bisogno di disinstallare." }
+      { "q": "Come si blocca il feed della home di YouTube?", "a": "Installa l'estensione e blocca automaticamente il feed della home di YouTube: nel momento in cui apri youtube.com, ti reindirizza alla pagina che hai scelto, prima ancora che il feed venga mostrato. Non c'è nulla da configurare — e ricerca e video continuano a funzionare." },
+      { "q": "Ferma lo scroll infinito e nasconde le raccomandazioni di YouTube?", "a": "Sì. Eliminando del tutto il feed della home — la fonte dello scroll infinito, degli Shorts e delle raccomandazioni personalizzate — non resta nulla su cui perdersi. Vedi YouTube solo quando cerchi o apri un video deliberatamente." },
+      { "q": "Posso reindirizzare la home di YouTube alla mia lista di attività o a Todoist?", "a": "Sì. Puntala a qualsiasi URL — la tua lista di attività, il calendario, una dashboard o una scheda vuota. Il reindirizzamento predefinito è la vista Todoist Today, e puoi cambiarlo con un clic dal popup della barra degli strumenti." },
+      { "q": "In cosa si differenzia da Unhook o dalle estensioni che nascondono il feed?", "a": "I blocca-feed nascondono elementi nella home dopo che si è caricata. Questa estensione reindirizza l'intera home altrove, così il feed non si carica mai — lasciando però intatto il resto di YouTube (ricerca, video, iscrizioni)." },
+      { "q": "Blocca tutto YouTube?", "a": "No. Reindirizza solo la home su youtube.com. Ricerca, singole pagine dei video, iscrizioni, cronologia e canali continuano a funzionare esattamente come sempre." },
+      { "q": "Rallenta YouTube?", "a": "No. Sono pochi kilobyte di puro JavaScript, senza processi in background. Il reindirizzamento avviene prima che la pagina si carichi, quindi non vedi nemmeno il feed apparire." },
+      { "q": "Funziona su Chrome, Edge e Brave?", "a": "Sì. È un'estensione Manifest V3 creata per Chrome e funziona su qualsiasi browser Chromium — inclusi Microsoft Edge, Brave, Arc e Opera." },
+      { "q": "Raccoglie o invia i miei dati?", "a": "Mai. Nessun tracciamento, nessuna analisi, nessun account. Il tuo URL di reindirizzamento è memorizzato solo nell'archivio sincronizzato di Chrome e non lascia mai il tuo browser. Il codice sorgente completo è su GitHub." },
+      { "q": "E se volessi rivedere il feed temporaneamente?", "a": "Apri il popup e sposta l'interruttore on/off. Il reindirizzamento si mette in pausa finché non lo riattivi — senza bisogno di disinstallare nulla." }
     ]
   },
   "final": {
     "kicker": "Riprenditi la scheda",
-    "h2": "Smetti di scrollare. Inizia a fare."
+    "h2": "Smetti di scorrere. Inizia a fare."
   },
   "footer": {
     "text": "YouTube Home Blocker — Redirect & Focus · Licenza MIT",

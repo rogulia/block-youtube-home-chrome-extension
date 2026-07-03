@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Zablokuj feed strony głównej YouTube — zachowaj wyszukiwanie i filmy.</title>
+    <title>Zablokuj feed strony głównej YouTube i przestań prokrastynować.</title>
     <meta name="description" content="Darmowe rozszerzenie Chrome, które blokuje feed strony głównej YouTube i przekierowuje go na dowolny adres URL. Zatrzymaj niekończące się przewijanie i rekomendacje — wyszukiwanie i filmy nadal działają." />
     <meta name="keywords" content="zablokuj stronę główną youtube, usuń feed youtube, bloker rozpraszaczy youtube, zatrzymaj rekomendacje youtube, rozszerzenie skupienia youtube, ukryj feed główny youtube, przekieruj stronę główną youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/pl/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Zablokuj feed strony głównej YouTube — Przekieruj i zachowaj skupienie" />
     <meta property="og:description" content="Zablokuj feed strony głównej YouTube i przekieruj go na dowolny adres URL. Zatrzymaj niekończące się przewijanie — wyszukiwanie i filmy nadal działają." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/pl/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Zablokuj feed strony głównej YouTube — Przekieruj i skup się" />
     <meta name="twitter:description" content="Zablokuj feed strony głównej YouTube i przekieruj go na dowolny adres URL. Zatrzymaj niekończące się przewijanie — wyszukiwanie i filmy nadal działają." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Za darmo · Manifest V3 · Bez śledzenia</span>
-            <h1>Zablokuj feed strony głównej YouTube — <span>zachowaj</span> wyszukiwanie i filmy.</h1>
+            <h1>Zablokuj feed strony głównej YouTube i <span>przestań prokrastynować</span>.</h1>
             <p class="lede">Feed strony głównej to zdecydowanie największy pożeracz czasu na YouTube. To rozszerzenie przekierowuje youtube.com na dowolną wybraną przez Ciebie stronę — Twoje zadania, kalendarz, pustą kartę — w momencie jej wczytania. Wyszukiwanie i filmy działają dokładnie tak jak wcześniej.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Dodaj do Chrome — to za darmo →</a>
@@ -548,7 +549,7 @@
             <div class="trust">
               <div class="chip"><div class="num">0</div><div class="lab">zebranych danych</div></div>
         <div class="chip"><div class="num">0</div><div class="lab">wymaganych kont</div></div>
-        <div class="chip"><div class="num">1-kliknięcie</div><div class="lab">przełącznik wł./wył.</div></div>
+        <div class="chip"><div class="num">1 klik</div><div class="lab">przełącznik wł./wył.</div></div>
             </div>
           </div>
           <div class="stage reveal" aria-hidden="true">
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Zobacz, jak działa</span>
-          <h2 class="h2">Otwórz YouTube, wyląduj na swojej liście.</h2>
+          <h2 class="h2">Otwórz YouTube, wyląduj na Todoist — albo na dowolnej stronie, którą wybierzesz.</h2>
           <p class="sec-lede">Blokuje feed strony głównej YouTube na etapie <code>document_start</code> — zanim feed w ogóle się wyrenderuje. Bez błysku rekomendacji, bez niekończącego się przewijania, bez pokusy.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Otwórz YouTube, wyląduj na swojej liście."
+              aria-label="Otwórz YouTube, wyląduj na Todoist — albo na dowolnej stronie, którą wybierzesz."
             ></video>
           </div>
         </div>
@@ -607,10 +608,10 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Przekieruj gdziekolwiek</h3><p>Wyślij stronę główną na dowolny adres URL — Todoist, Google Calendar, Notion, pustą stronę. To Ty decydujesz, gdzie zaczyna się skupienie.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Cała reszta nadal działa</h3><p>Blokowany jest wyłącznie sam feed strony głównej. Wyszukiwanie, strony filmów, subskrypcje i historia pozostają całkowicie nietknięte.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Cała reszta nadal działa</h3><p>Przekierowywana jest tylko sama strona główna — wyszukiwanie, strony filmów, subskrypcje i historia pozostają całkowicie nienaruszone.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Wstrzymaj jednym kliknięciem</h3><p>Chcesz feed na chwilę? Przełącz przełącznik w wyskakującym okienku na pasku narzędzi. Licznik pokazuje, jak często przywrócił Cię do skupienia.</p></div>
-        <div class="fc"><div class="ic">⦸</div><h3>Zero śledzenia</h3><p>Bez analityki, bez kont, bez serwerów. Twoje ustawienia żyją w pamięci synchronizacji Chrome i nigdy nie opuszczają przeglądarki.</p></div>
-        <div class="fc"><div class="ic">⚡</div><h3>Natychmiastowe i lekkie</h3><p>Czysty JavaScript, bez frameworków, bez odpytywania w tle. Przekierowuje, zanim strona się wyrysuje, więc nie ma migotania.</p></div>
+        <div class="fc"><div class="ic">⦸</div><h3>Zero śledzenia</h3><p>Bez analityki, bez kont, bez serwerów. Twoje ustawienia są przechowywane w synchronizacji Chrome i nigdy nie opuszczają przeglądarki.</p></div>
+        <div class="fc"><div class="ic">⚡</div><h3>Natychmiastowe i lekkie</h3><p>Czysty JavaScript, bez frameworków, bez odpytywania w tle. Przekierowuje zanim strona się wyrenderuje, więc nie ma żadnego migotania.</p></div>
         <div class="fc"><div class="ic">⤢</div><h3>Synchronizacja między urządzeniami</h3><p>Ustaw swój adres przekierowania raz. Podąża za Tobą do każdej przeglądarki Chrome, do której jesteś zalogowany.</p></div>
         </div>
       </div>
@@ -620,11 +621,11 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Konfiguracja zajmuje 20 sekund</span>
-          <h2 class="h2">Trzy kroki. Żadnej króliczej nory konfiguracji.</h2>
+          <h2 class="h2">Trzy kroki. Zero grzebania w ustawieniach.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Dodaj do Chrome</h3><p>Zainstaluj z Chrome Web Store. Ikona pojawi się na pasku narzędzi.</p></div>
-        <div class="st"><div class="n">2</div><h3>Wybierz miejsce docelowe</h3><p>Kliknij ikonę, wpisz adres URL, który wolisz widzieć. Domyślnie jest to widok Todoist Today.</p></div>
+          <div class="st"><div class="n">1</div><h3>Dodaj do Chrome</h3><p>Zainstaluj z Chrome Web Store. Ikona pojawi się na pasku narzędzi.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Dodaj do Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Podaj docelowy adres URL</h3><p>Kliknij ikonę, wpisz adres URL, który chcesz widzieć zamiast feedu. Domyślnie jest to widok Todoist Today.</p></div>
         <div class="st"><div class="n">3</div><h3>Otwórz YouTube</h3><p>Wejdź na youtube.com i wylądujesz na swojej stronie zamiast na feedzie. To wszystko.</p></div>
         </div>
       </div>

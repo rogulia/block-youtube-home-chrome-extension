@@ -3,13 +3,13 @@
   "dir": "ltr",
   "meta": {
     "title": "Bloker YouTubes forsidefeed — omdirigér og bevar fokus",
-    "description": "Gratis Chrome-udvidelse, der blokerer YouTubes forsidefeed og omdirigerer det til en vilkårlig URL. Stop endeløs scrolling og anbefalinger — søgning og videoer fungerer stadig.",
+    "description": "Gratis Chrome-udvidelse, der blokerer YouTubes forsidefeed og omdirigerer det til en valgfri URL. Stop endeløs scrolling og anbefalinger — søgning og videoer fungerer stadig.",
     "keywords": "bloker youtube forside, fjern youtube feed, youtube distraktionsblokering, stop youtube anbefalinger, youtube fokus-udvidelse, skjul youtube forsidefeed, omdirigér youtube forside",
     "ogTitle": "Bloker YouTubes forsidefeed — omdirigér og bevar fokus",
-    "ogDescription": "Bloker YouTubes forsidefeed og omdirigér det til en vilkårlig URL. Stop endeløs scrolling — søgning og videoer fungerer stadig.",
+    "ogDescription": "Bloker YouTubes forsidefeed og omdirigér det til en valgfri URL. Stop endeløs scrolling — søgning og videoer fungerer stadig.",
     "twitterTitle": "Bloker YouTubes forsidefeed — omdirigér og fokusér",
-    "twitterDescription": "Bloker YouTubes forsidefeed og omdirigér det til en vilkårlig URL. Stop endeløs scrolling — søgning og videoer fungerer stadig.",
-    "schemaDescription": "En Chrome-udvidelse, der blokerer YouTubes forsidefeed og omdirigerer det til en vilkårlig URL, du vælger, så du springer de endeløse anbefalinger over, mens søgning og videosider fortsat fungerer."
+    "twitterDescription": "Bloker YouTubes forsidefeed og omdirigér det til en valgfri URL. Stop endeløs scrolling — søgning og videoer fungerer stadig.",
+    "schemaDescription": "En Chrome-udvidelse, der blokerer YouTubes forsidefeed og omdirigerer det til en valgfri URL, så du springer de endeløse anbefalinger over, mens søgning og videosider fortsat fungerer."
   },
   "switcherLabel": "Sprog",
   "nav": {
@@ -18,10 +18,10 @@
   },
   "hero": {
     "eyebrow": "Gratis · Manifest V3 · Ingen sporing",
-    "h1_before": "Bloker YouTubes forsidefeed — ",
-    "h1_em": "behold",
-    "h1_after": " søgning og videoer.",
-    "lede": "Forsidefeedet er den absolut største tidsrøver på YouTube. Denne udvidelse omdirigerer youtube.com til en vilkårlig side, du vælger — dine opgaver, din kalender, en tom fane — i det øjeblik den indlæses. Søgning og videoer fungerer præcis som før.",
+    "h1_before": "Bloker YouTubes forsidefeed og ",
+    "h1_em": "hold op med at prokrastinere",
+    "h1_after": ".",
+    "lede": "Forsidefeedet er den absolut største tidsrøver på YouTube. Denne udvidelse omdirigerer youtube.com til en valgfri side, du selv vælger — dine opgaver, din kalender, en tom fane — i det øjeblik siden indlæses. Søgning og videoer fungerer præcis som før.",
     "ctaPrimary": "Føj til Chrome — det er gratis →",
     "ctaGhost": "Se kildekoden på GitHub",
     "trust": [
@@ -42,19 +42,19 @@
   },
   "demo": {
     "kicker": "Se det virke",
-    "h2": "Åbn YouTube, land på din liste.",
+    "h2": "Åbn YouTube, land på Todoist — eller en side du selv vælger.",
     "lede": "Den blokerer YouTubes forsidefeed ved document_start — før feedet overhovedet gengives. Ingen glimt af anbefalinger, ingen endeløs scrolling, ingen fristelse."
   },
   "features": {
     "kicker": "Hvorfor folk installerer den",
     "h2": "Kirurgisk præcist, ikke en forhammer.",
     "items": [
-      { "icon": "↳", "title": "Omdirigér hvorhen som helst", "desc": "Send forsiden til en vilkårlig URL — Todoist, Google Calendar, Notion, en tom side. Du bestemmer, hvor fokus begynder." },
-      { "icon": "✓", "title": "Alt andet fungerer stadig", "desc": "Kun selve forsidefeedet blokeres. Søgning, videosider, abonnementer og historik er fuldstændig urørte." },
-      { "icon": "⏻", "title": "Sæt på pause med ét klik", "desc": "Vil du have feedet et øjeblik? Slå kontakten om i pop op-vinduet i værktøjslinjen. En tæller viser, hvor ofte den har sendt dig tilbage til fokus." },
-      { "icon": "⦸", "title": "Nul sporing", "desc": "Ingen analyse, ingen konti, ingen servere. Dine indstillinger lever i Chrome sync-lageret og forlader aldrig din browser." },
+      { "icon": "↳", "title": "Omdirigér hvorhen du vil", "desc": "Send forsiden til en valgfri URL — Todoist, Google Calendar, Notion, en tom side. Du bestemmer, hvor fokus begynder." },
+      { "icon": "✓", "title": "Alt andet fungerer stadig", "desc": "Det er kun selve forsiden, der omdirigeres — søgning, videosider, abonnementer og historik er fuldstændig urørte." },
+      { "icon": "⏻", "title": "Sæt på pause med ét klik", "desc": "Har du brug for feedet et øjeblik? Slå kontakten om i pop op-vinduet i værktøjslinjen. En tæller viser, hvor ofte den har sendt dig tilbage til fokus." },
+      { "icon": "⦸", "title": "Nul sporing", "desc": "Ingen analyse, ingen konti, ingen servere. Dine indstillinger gemmes i Chromes sync-lager og forlader aldrig din browser." },
       { "icon": "⚡", "title": "Øjeblikkelig og vægtløs", "desc": "Almindelig JavaScript, ingen frameworks, ingen baggrundspolling. Den omdirigerer, før siden tegnes, så der er ingen flimren." },
-      { "icon": "⤢", "title": "Synkroniserer på tværs af enheder", "desc": "Angiv din omdirigerings-URL én gang. Den følger dig til hver Chrome-browser, du er logget ind på." }
+      { "icon": "⤢", "title": "Synkroniserer på tværs af enheder", "desc": "Angiv din omdirigerings-URL én gang. Den følger dig til alle Chrome-browsere, du er logget ind på." }
     ]
   },
   "how": {
@@ -62,23 +62,23 @@
     "h2": "Tre trin. Intet konfigurationshelvede.",
     "steps": [
       { "title": "Føj til Chrome", "desc": "Installer fra Chrome Web Store. Ikonet vises i din værktøjslinje." },
-      { "title": "Vælg en destination", "desc": "Klik på ikonet, og skriv den URL, du hellere vil se. Standard er din Todoist I dag-visning." },
-      { "title": "Åbn YouTube", "desc": "Gå til youtube.com, og du lander på din side i stedet for feedet. Det er hele sagen." }
+      { "title": "Vælg en URL", "desc": "Klik på ikonet og skriv den webadresse, du vil lande på i stedet. Standard er din Todoist I dag-visning." },
+      { "title": "Åbn YouTube", "desc": "Gå til youtube.com, og du lander på din valgte side i stedet for feedet. Det er hele sagen." }
     ]
   },
   "faq": {
     "kicker": "Spørgsmål",
     "h2": "Godt at vide.",
     "items": [
-      { "q": "Hvordan blokerer jeg YouTubes forsidefeed?", "a": "Installer udvidelsen, så blokerer den YouTubes forsidefeed automatisk: i det øjeblik du åbner youtube.com, omdirigerer den dig til en side, du vælger, før feedet overhovedet gengives. Der er intet at konfigurere — og søgning og videoer fungerer stadig." },
-      { "q": "Stopper den endeløs scrolling og skjuler YouTube-anbefalinger?", "a": "Ja. Ved helt at fjerne forsidefeedet — kilden til uendelig scroll, Shorts og personlige anbefalinger — er der ikke længere noget at doomscrolle. Du ser kun YouTube, når du bevidst søger eller åbner en video." },
-      { "q": "Kan jeg omdirigere YouTubes forside til min opgaveliste eller Todoist?", "a": "Ja. Peg den mod en vilkårlig URL — din opgaveliste, kalender, dashboard eller en tom fane. Standardomdirigeringen er din Todoist I dag-visning, og du kan ændre den med ét klik fra pop op-vinduet i værktøjslinjen." },
-      { "q": "Hvordan adskiller den sig fra Unhook eller feed-skjulende udvidelser?", "a": "Feed-blokkere skjuler elementer på forsiden, efter den er indlæst. Denne omdirigerer forsiden helt væk, så feedet aldrig indlæses — men lader resten af YouTube (søgning, videoer, abonnementer) være fuldstændig urørt." },
-      { "q": "Blokerer den hele YouTube?", "a": "Nej. Den omdirigerer kun forsidefeedet på youtube.com. Søgning, individuelle videosider, abonnementer, historik og kanaler fungerer alle præcis som normalt." },
-      { "q": "Gør den YouTube langsommere?", "a": "Nej. Det er nogle få kilobyte almindelig JavaScript uden nogen baggrundsproces. Omdirigeringen kører, før siden gengives, så du ser aldrig engang feedet indlæse." },
+      { "q": "Hvordan blokerer jeg YouTubes forsidefeed?", "a": "Installer udvidelsen, så blokerer den YouTubes forsidefeed automatisk: i det øjeblik du åbner youtube.com, omdirigerer den dig til en side, du selv har valgt, inden feedet overhovedet gengives. Der er intet at konfigurere — og søgning og videoer fungerer stadig." },
+      { "q": "Stopper den endeløs scrolling og skjuler YouTube-anbefalinger?", "a": "Ja. Ved at fjerne forsidefeedet helt — kilden til uendelig scroll, Shorts og personlige anbefalinger — er der intet tilbage at doomscrolle. Du ser kun YouTube, når du bevidst søger eller åbner en video." },
+      { "q": "Kan jeg omdirigere YouTubes forside til min opgaveliste eller Todoist?", "a": "Ja. Peg den mod en valgfri URL — din opgaveliste, kalender, dashboard eller en tom fane. Standardomdirigeringen er din Todoist I dag-visning, og du kan ændre den med ét klik fra pop op-vinduet i værktøjslinjen." },
+      { "q": "Hvordan adskiller den sig fra Unhook eller feed-skjulende udvidelser?", "a": "Feed-blokkere skjuler elementer på forsiden, efter den er indlæst. Denne udvidelse omdirigerer forsiden helt væk, så feedet aldrig indlæses overhovedet — men lader resten af YouTube (søgning, videoer, abonnementer) være fuldstændig urørt." },
+      { "q": "Blokerer den hele YouTube?", "a": "Nej. Den omdirigerer kun forsiden på youtube.com. Søgning, individuelle videosider, abonnementer, historik og kanaler fungerer alle præcis som normalt." },
+      { "q": "Gør den YouTube langsommere?", "a": "Nej. Det er nogle få kilobyte almindelig JavaScript uden nogen baggrundsproces. Omdirigeringen sker, inden siden gengives, så du aldrig ser feedet indlæse." },
       { "q": "Virker den på Chrome, Edge og Brave?", "a": "Ja. Det er en Manifest V3-udvidelse bygget til Chrome, og den kører på enhver Chromium-browser — herunder Microsoft Edge, Brave, Arc og Opera." },
-      { "q": "Indsamler eller sender den mine data?", "a": "Aldrig. Der er ingen sporing, ingen analyse og ingen konti. Din omdirigerings-URL gemmes kun i Chromes sync-lager og forlader aldrig din browser. Hele kildekoden er på GitHub." },
-      { "q": "Hvad hvis jeg vil have feedet tilbage midlertidigt?", "a": "Åbn pop op-vinduet, og slå til/fra-kontakten om. Omdirigeringen sættes på pause, indtil du slår den til igen — ingen afinstallation nødvendig." }
+      { "q": "Indsamler eller sender den mine data?", "a": "Aldrig. Der er ingen sporing, ingen analyse og ingen konti. Din omdirigerings-URL gemmes kun i Chromes sync-lager og forlader aldrig din browser. Hele kildekoden er tilgængelig på GitHub." },
+      { "q": "Hvad hvis jeg vil have feedet tilbage midlertidigt?", "a": "Åbn pop op-vinduet og slå til/fra-kontakten om. Omdirigeringen sættes på pause, indtil du slår den til igen — ingen afinstallation nødvendig." }
     ]
   },
   "final": {

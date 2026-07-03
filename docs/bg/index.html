@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Блокирайте началния канал на YouTube — запазете търсенето и видеата.</title>
+    <title>Блокирайте началния канал на YouTube и спрете да отлагате.</title>
     <meta name="description" content="Безплатно разширение за Chrome, което блокира началния канал на YouTube и го пренасочва към произволен URL. Спрете безкрайното скролване и препоръките — търсенето и видеата продължават да работят." />
     <meta name="keywords" content="блокиране на началната страница на youtube, премахване на канала на youtube, блокер за разсейване youtube, спиране на препоръки в youtube, разширение за фокус youtube, скриване на началния канал на youtube, пренасочване на началната страница на youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/bg/" />
@@ -12,15 +12,15 @@
     <link rel="icon" type="image/png" href="/block-youtube-home-chrome-extension/assets/icon-128.png" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Блокирайте началния канал на YouTube — пренасочете и се фокусирайте" />
+    <meta property="og:title" content="Блокирайте началния канал на YouTube — пренасочване и фокус" />
     <meta property="og:description" content="Блокирайте началния канал на YouTube и го пренасочете към произволен URL. Спрете безкрайното скролване — търсенето и видеата продължават да работят." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/bg/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Блокирайте началния канал на YouTube — пренасочете и се фокусирайте" />
+    <meta name="twitter:title" content="Блокирайте началния канал на YouTube — пренасочване и фокус" />
     <meta name="twitter:description" content="Блокирайте началния канал на YouTube и го пренасочете към произволен URL. Спрете безкрайното скролване — търсенето и видеата продължават да работят." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -119,7 +119,7 @@
       "name": "Спира ли безкрайното скролване и скрива ли препоръките на YouTube?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. Като премахва изцяло началния канал — източника на безкрайно скролване, Shorts и персонализирани препоръки — не остава нищо за натрапливо скролване. Виждате YouTube само когато нарочно търсите или отваряте видео."
+        "text": "Да. Като пренасочва изцяло от началния канал — източника на безкрайно скролване, Shorts и персонализирани препоръки — не остава нищо за натрапливо скролване. Виждате YouTube само когато нарочно търсите или отваряте видео."
       }
     },
     {
@@ -135,7 +135,7 @@
       "name": "С какво това се различава от Unhook или разширенията за скриване на канала?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Блокерите на канала скриват елементи на началната страница, след като тя се зареди. Това пренасочва началната страница изцяло, така че каналът изобщо не се зарежда — а оставя останалата част от YouTube (търсене, видеа, абонаменти) напълно недокосната."
+        "text": "Блокерите на канала скриват елементи на началната страница, след като тя се зареди. Това разширение пренасочва изцяло от началната страница, така че каналът изобщо не се зарежда — а оставя останалата част от YouTube (търсене, видеа, абонаменти) напълно недокосната."
       }
     },
     {
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Безплатно · Manifest V3 · Без проследяване</span>
-            <h1>Блокирайте началния канал на YouTube — <span>запазете</span> търсенето и видеата.</h1>
+            <h1>Блокирайте началния канал на YouTube и <span>спрете да отлагате</span>.</h1>
             <p class="lede">Началният канал е най-голямото поглъщащо време в YouTube. Това разширение пренасочва youtube.com към избрана от вас страница — вашите задачи, календара ви, празен раздел — в мига на зареждането. Търсенето и видеата работят точно както преди.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Добави в Chrome — безплатно е →</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Вижте как работи</span>
-          <h2 class="h2">Отваряте YouTube, попадате в списъка си.</h2>
+          <h2 class="h2">Отваряте YouTube — попадате в Todoist или на друга избрана от вас страница.</h2>
           <p class="sec-lede">Блокира началния канал на YouTube при <code>document_start</code> — преди каналът изобщо да се покаже. Без проблясък на препоръки, без безкрайно скролване, без изкушение.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Отваряте YouTube, попадате в списъка си."
+              aria-label="Отваряте YouTube — попадате в Todoist или на друга избрана от вас страница."
             ></video>
           </div>
         </div>
@@ -607,9 +608,9 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Пренасочете накъдето искате</h3><p>Насочете началната страница към произволен URL — Todoist, Google Calendar, Notion, празна страница. Вие решавате откъде започва фокусът.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Всичко останало продължава да работи</h3><p>Блокира се само точният начален канал. Търсенето, страниците за гледане, абонаментите и историята остават напълно недокоснати.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Всичко останало продължава да работи</h3><p>Пренасочва се само самата начална страница — търсенето, страниците за гледане, абонаментите и историята остават напълно недокоснати.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Пауза с един клик</h3><p>Искате канала за минута? Превключете ключа в изскачащия прозорец в лентата с инструменти. Брояч показва колко често ви е върнал към фокуса.</p></div>
-        <div class="fc"><div class="ic">⦸</div><h3>Нулево проследяване</h3><p>Без анализи, без акаунти, без сървъри. Настройките ви живеят в Chrome sync хранилището и никога не напускат браузъра ви.</p></div>
+        <div class="fc"><div class="ic">⦸</div><h3>Нулево проследяване</h3><p>Без анализи, без акаунти, без сървъри. Настройките ви се съхраняват в Chrome sync хранилището и никога не напускат браузъра ви.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Мигновено и леко</h3><p>Обикновен JavaScript, без фреймуъри, без фоново запитване. Пренасочва преди страницата да се изрисува, така че няма трепване.</p></div>
         <div class="fc"><div class="ic">⤢</div><h3>Синхронизира се между устройства</h3><p>Задайте URL за пренасочване веднъж. Той ви следва във всеки Chrome браузър, в който сте влезли.</p></div>
         </div>
@@ -620,11 +621,11 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Настройката отнема 20 секунди</span>
-          <h2 class="h2">Три стъпки. Без дупка от настройки.</h2>
+          <h2 class="h2">Три стъпки. Без лабиринт от настройки.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Добави в Chrome</h3><p>Инсталирайте от Chrome Web Store. Иконата се появява в лентата ви с инструменти.</p></div>
-        <div class="st"><div class="n">2</div><h3>Изберете дестинация</h3><p>Кликнете иконата, въведете URL, който бихте предпочели да виждате. По подразбиране е изгледът Todoist Днес.</p></div>
+          <div class="st"><div class="n">1</div><h3>Добави в Chrome</h3><p>Инсталирайте от Chrome Web Store. Иконата се появява в лентата ви с инструменти.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Добави в Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Посочете целевия URL</h3><p>Кликнете иконата, въведете адреса, към който искате да бъдете пренасочени. По подразбиране е изгледът Todoist Днес.</p></div>
         <div class="st"><div class="n">3</div><h3>Отворете YouTube</h3><p>Влезте в youtube.com и попадате на вашата страница вместо на канала. Това е всичко.</p></div>
         </div>
       </div>
@@ -638,9 +639,9 @@
         </div>
         <div class="faq reveal">
           <details class="q" open><summary>Как да блокирам началния канал на YouTube?<span class="pl">+</span></summary><p>Инсталирайте разширението и то блокира началния канал на YouTube автоматично: в мига, в който отворите youtube.com, ви пренасочва към избрана от вас страница, преди каналът изобщо да се покаже. Няма нищо за настройване — а търсенето и видеата продължават да работят.</p></details>
-        <details class="q"><summary>Спира ли безкрайното скролване и скрива ли препоръките на YouTube?<span class="pl">+</span></summary><p>Да. Като премахва изцяло началния канал — източника на безкрайно скролване, Shorts и персонализирани препоръки — не остава нищо за натрапливо скролване. Виждате YouTube само когато нарочно търсите или отваряте видео.</p></details>
+        <details class="q"><summary>Спира ли безкрайното скролване и скрива ли препоръките на YouTube?<span class="pl">+</span></summary><p>Да. Като пренасочва изцяло от началния канал — източника на безкрайно скролване, Shorts и персонализирани препоръки — не остава нищо за натрапливо скролване. Виждате YouTube само когато нарочно търсите или отваряте видео.</p></details>
         <details class="q"><summary>Мога ли да пренасоча началната страница на YouTube към списъка си със задачи или Todoist?<span class="pl">+</span></summary><p>Да. Насочете я към произволен URL — списъка ви със задачи, календар, табло или празен раздел. Пренасочването по подразбиране е изгледът Todoist Днес и можете да го промените с един клик от изскачащия прозорец в лентата с инструменти.</p></details>
-        <details class="q"><summary>С какво това се различава от Unhook или разширенията за скриване на канала?<span class="pl">+</span></summary><p>Блокерите на канала скриват елементи на началната страница, след като тя се зареди. Това пренасочва началната страница изцяло, така че каналът изобщо не се зарежда — а оставя останалата част от YouTube (търсене, видеа, абонаменти) напълно недокосната.</p></details>
+        <details class="q"><summary>С какво това се различава от Unhook или разширенията за скриване на канала?<span class="pl">+</span></summary><p>Блокерите на канала скриват елементи на началната страница, след като тя се зареди. Това разширение пренасочва изцяло от началната страница, така че каналът изобщо не се зарежда — а оставя останалата част от YouTube (търсене, видеа, абонаменти) напълно недокосната.</p></details>
         <details class="q"><summary>Блокира ли това целия YouTube?<span class="pl">+</span></summary><p>Не. Пренасочва само началния канал на youtube.com. Търсенето, отделните видео страници, абонаментите, историята и каналите продължават да работят точно както обикновено.</p></details>
         <details class="q"><summary>Ще забави ли YouTube?<span class="pl">+</span></summary><p>Не. Това са няколко килобайта обикновен JavaScript без фонов процес. Пренасочването се изпълнява преди страницата да се изрисува, така че никога дори не виждате канала да се зарежда.</p></details>
         <details class="q"><summary>Работи ли на Chrome, Edge и Brave?<span class="pl">+</span></summary><p>Да. Това е разширение Manifest V3, създадено за Chrome, и работи на всеки Chromium браузър — включително Microsoft Edge, Brave, Arc и Opera.</p></details>

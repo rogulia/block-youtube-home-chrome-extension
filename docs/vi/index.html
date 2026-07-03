@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>Chặn bảng tin trang chủ YouTube — giữ lại tìm kiếm và video.</title>
+    <title>Chặn bảng tin trang chủ YouTube và ngừng trì hoãn.</title>
     <meta name="description" content="Tiện ích Chrome miễn phí giúp chặn bảng tin trang chủ YouTube và chuyển hướng nó đến bất kỳ URL nào. Ngừng lướt vô tận và bớt gợi ý — tìm kiếm và video vẫn hoạt động." />
     <meta name="keywords" content="chặn trang chủ youtube, gỡ bảng tin youtube, chặn xao nhãng youtube, ngừng gợi ý youtube, tiện ích tập trung youtube, ẩn bảng tin trang chủ youtube, chuyển hướng trang chủ youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/vi/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="Chặn bảng tin trang chủ YouTube — Chuyển hướng &amp; Tập trung" />
     <meta property="og:description" content="Chặn bảng tin trang chủ YouTube và chuyển hướng nó đến bất kỳ URL nào. Ngừng lướt vô tận — tìm kiếm và video vẫn hoạt động." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/vi/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Chặn bảng tin trang chủ YouTube — Chuyển hướng &amp; Tập trung" />
     <meta name="twitter:description" content="Chặn bảng tin trang chủ YouTube và chuyển hướng nó đến bất kỳ URL nào. Ngừng lướt vô tận — tìm kiếm và video vẫn hoạt động." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>Miễn phí · Manifest V3 · Không theo dõi</span>
-            <h1>Chặn bảng tin trang chủ YouTube — <span>giữ lại</span> tìm kiếm và video.</h1>
+            <h1>Chặn bảng tin trang chủ YouTube và <span>ngừng trì hoãn</span>.</h1>
             <p class="lede">Bảng tin trang chủ là thứ ngốn thời gian nhất trên YouTube. Tiện ích này chuyển hướng youtube.com đến trang bạn chọn — công việc, lịch, hay một tab trống — ngay khi trang vừa tải. Tìm kiếm và video vẫn hoạt động y như trước.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">Thêm vào Chrome — miễn phí →</a>
@@ -579,7 +580,7 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">Xem nó hoạt động</span>
-          <h2 class="h2">Mở YouTube, mở ra danh sách của bạn.</h2>
+          <h2 class="h2">Mở YouTube, đến thẳng Todoist — hoặc bất kỳ trang nào bạn chọn.</h2>
           <p class="sec-lede">Nó chặn bảng tin trang chủ YouTube tại <code>document_start</code> — trước khi bảng tin kịp hiển thị. Không thoáng thấy gợi ý, không lướt vô tận, không cám dỗ.</p>
         </div>
         <div class="demo-wrap reveal">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="Mở YouTube, mở ra danh sách của bạn."
+              aria-label="Mở YouTube, đến thẳng Todoist — hoặc bất kỳ trang nào bạn chọn."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>Chuyển hướng đến bất cứ đâu</h3><p>Đưa trang chủ đến bất kỳ URL nào — Todoist, Google Calendar, Notion, một trang trống. Bạn quyết định nơi sự tập trung bắt đầu.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>Mọi thứ khác vẫn hoạt động</h3><p>Chỉ đúng bảng tin trang chủ bị chặn. Tìm kiếm, trang xem, kênh đăng ký và lịch sử hoàn toàn không bị đụng đến.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>Mọi thứ khác vẫn hoạt động</h3><p>Chỉ trang chủ mới bị chuyển hướng — tìm kiếm, trang xem video, kênh đăng ký và lịch sử hoàn toàn không bị ảnh hưởng.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>Tạm dừng bằng một nhấp</h3><p>Muốn xem bảng tin một chút? Gạt công tắc trong cửa sổ bật lên trên thanh công cụ. Bộ đếm cho thấy nó đã đưa bạn về tập trung bao nhiêu lần.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>Không theo dõi</h3><p>Không phân tích, không tài khoản, không máy chủ. Cài đặt của bạn nằm trong bộ nhớ đồng bộ của Chrome và không bao giờ rời khỏi trình duyệt.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>Tức thì &amp; nhẹ tênh</h3><p>JavaScript thuần, không framework, không thăm dò nền. Nó chuyển hướng trước khi trang được vẽ, nên không có nhấp nháy.</p></div>
@@ -623,9 +624,9 @@
           <h2 class="h2">Ba bước. Không lạc vào mê cung cấu hình.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>Thêm vào Chrome</h3><p>Cài từ Chrome Web Store. Biểu tượng xuất hiện trên thanh công cụ của bạn.</p></div>
-        <div class="st"><div class="n">2</div><h3>Chọn điểm đến</h3><p>Nhấp vào biểu tượng, nhập URL bạn muốn thấy hơn. Mặc định là chế độ xem Todoist Hôm nay của bạn.</p></div>
-        <div class="st"><div class="n">3</div><h3>Mở YouTube</h3><p>Truy cập youtube.com và bạn mở ra trang của mình thay vì bảng tin. Chỉ có vậy thôi.</p></div>
+          <div class="st"><div class="n">1</div><h3>Thêm vào Chrome</h3><p>Cài từ Chrome Web Store. Biểu tượng xuất hiện trên thanh công cụ của bạn.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">Thêm vào Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>Chọn URL đích</h3><p>Nhấp vào biểu tượng, nhập URL bạn muốn thấy thay thế. Mặc định là chế độ xem Todoist Hôm nay của bạn.</p></div>
+        <div class="st"><div class="n">3</div><h3>Mở YouTube</h3><p>Vào youtube.com — bạn sẽ thấy trang của mình thay vì bảng tin. Chỉ vậy thôi.</p></div>
         </div>
       </div>
     </section>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="yhsMbhcbZ4_gyhgKbppuz61jPkIS6gMPSIA2XnCSKiE" />
-    <title>חסמו את פיד דף הבית של YouTube — השאירו את החיפוש והסרטונים.</title>
+    <title>חסמו את פיד דף הבית של YouTube — והפסיקו לדחות.</title>
     <meta name="description" content="תוסף חינמי ל-Chrome שחוסם את פיד דף הבית של YouTube ומפנה אותו לכל כתובת URL. עצרו את הגלילה האינסופית וההמלצות — החיפוש והסרטונים ממשיכים לעבוד." />
     <meta name="keywords" content="חסימת דף הבית של youtube, הסרת פיד youtube, חוסם הסחות דעת youtube, עצירת המלצות youtube, תוסף ריכוז youtube, הסתרת פיד הבית של youtube, הפניית דף הבית של youtube" />
     <link rel="canonical" href="https://rogulia.github.io/block-youtube-home-chrome-extension/he/" />
@@ -15,12 +15,12 @@
     <meta property="og:title" content="חסמו את פיד דף הבית של YouTube — הפנו והישארו ממוקדים" />
     <meta property="og:description" content="חסמו את פיד דף הבית של YouTube והפנו אותו לכל כתובת URL. עצרו את הגלילה האינסופית — החיפוש והסרטונים ממשיכים לעבוד." />
     <meta property="og:url" content="https://rogulia.github.io/block-youtube-home-chrome-extension/he/" />
-    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta property="og:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="חסמו את פיד דף הבית של YouTube — הפנו והתמקדו" />
     <meta name="twitter:description" content="חסמו את פיד דף הבית של YouTube והפנו אותו לכל כתובת URL. עצרו את הגלילה האינסופית — החיפוש והסרטונים ממשיכים לעבוד." />
-    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/screenshot.png" />
+    <meta name="twitter:image" content="https://rogulia.github.io/block-youtube-home-chrome-extension/assets/og.png" />
 
     <link rel="alternate" hreflang="en" href="https://rogulia.github.io/block-youtube-home-chrome-extension/" />
     <link rel="alternate" hreflang="am" href="https://rogulia.github.io/block-youtube-home-chrome-extension/am/" />
@@ -143,7 +143,7 @@
       "name": "האם זה חוסם את כל YouTube?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "לא. הוא מפנה רק את פיד דף הבית ב-youtube.com. החיפוש, דפי סרטונים בודדים, מנויים, היסטוריה וערוצים ממשיכים לעבוד בדיוק כרגיל."
+        "text": "לא. הוא מפנה רק את דף הבית ב-youtube.com. החיפוש, דפי סרטונים בודדים, מנויים, היסטוריה וערוצים ממשיכים לעבוד בדיוק כרגיל."
       }
     },
     {
@@ -453,6 +453,7 @@
     }
     .st h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
     .st p { font-size: 15px; color: var(--muted); }
+    .st .st-btn { margin-top: 18px; }
 
     /* ---- faq ---- */
     .faq { max-width: 760px; margin: 36px auto 0; }
@@ -539,7 +540,7 @@
         <div class="hero-grid">
           <div class="reveal">
             <span class="pill"><span class="d"></span>חינם · Manifest V3 · ללא מעקב</span>
-            <h1>חסמו את פיד דף הבית של YouTube — <span>השאירו</span> את החיפוש והסרטונים.</h1>
+            <h1>חסמו את פיד דף הבית של YouTube — ו<span>הפסיקו לדחות</span>.</h1>
             <p class="lede">פיד דף הבית הוא בזבזן הזמן הגדול ביותר ב-YouTube. התוסף מפנה את youtube.com לכל דף שתבחרו — המשימות שלכם, היומן שלכם, טאב ריק — ברגע שהוא נטען. החיפוש והסרטונים עובדים בדיוק כמו קודם.</p>
             <div class="hero-cta">
               <a class="btn big" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="hero">הוספה ל-Chrome — זה חינם ←</a>
@@ -579,8 +580,8 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="kicker">ראו את זה בפעולה</span>
-          <h2 class="h2">פתחו את YouTube, נחתו על הרשימה שלכם.</h2>
-          <p class="sec-lede">התוסף חוסם את פיד דף הבית של YouTube כבר ב-<code>document_start</code> — עוד לפני שהפיד מוצג. בלי הבזק של המלצות, בלי גלילה אינסופית, בלי פיתוי.</p>
+          <h2 class="h2">פתחו את YouTube — ונחתו על Todoist, או כל דף אחר שתבחרו.</h2>
+          <p class="sec-lede">התוסף מפנה את פיד דף הבית של YouTube כבר ב-<code>document_start</code> — עוד לפני שהפיד מוצג. בלי הבזק של המלצות, בלי גלילה אינסופית, בלי פיתוי.</p>
         </div>
         <div class="demo-wrap reveal">
           <div class="demo-frame">
@@ -592,7 +593,7 @@
               loop
               playsinline
               preload="metadata"
-              aria-label="פתחו את YouTube, נחתו על הרשימה שלכם."
+              aria-label="פתחו את YouTube — ונחתו על Todoist, או כל דף אחר שתבחרו."
             ></video>
           </div>
         </div>
@@ -607,7 +608,7 @@
         </div>
         <div class="feat reveal">
           <div class="fc"><div class="ic">↳</div><h3>הפנו לכל מקום</h3><p>שלחו את דף הבית לכל כתובת URL — Todoist, Google Calendar, Notion, דף ריק. אתם מחליטים היכן מתחיל הריכוז.</p></div>
-        <div class="fc"><div class="ic">✓</div><h3>כל השאר עדיין עובד</h3><p>רק פיד דף הבית עצמו נחסם. החיפוש, דפי הצפייה, המנויים וההיסטוריה נשארים ללא כל פגיעה.</p></div>
+        <div class="fc"><div class="ic">✓</div><h3>כל השאר עדיין עובד</h3><p>רק דף הבית עצמו מופנה — החיפוש, דפי הצפייה, המנויים וההיסטוריה נשארים ללא כל שינוי.</p></div>
         <div class="fc"><div class="ic">⏻</div><h3>השהיה בקליק אחד</h3><p>רוצים את הפיד לרגע? העבירו את המתג בחלונית שבסרגל הכלים. מונה מראה כמה פעמים הוא החזיר אתכם לריכוז.</p></div>
         <div class="fc"><div class="ic">⦸</div><h3>אפס מעקב</h3><p>בלי אנליטיקה, בלי חשבונות, בלי שרתים. ההגדרות שלכם נשמרות באחסון הסנכרון של Chrome ולעולם אינן עוזבות את הדפדפן שלכם.</p></div>
         <div class="fc"><div class="ic">⚡</div><h3>מיידי וקליל</h3><p>JavaScript פשוט, בלי frameworks, בלי סקירה ברקע. ההפניה מתבצעת עוד לפני שהדף מצויר, כך שאין הבהוב.</p></div>
@@ -623,8 +624,8 @@
           <h2 class="h2">שלושה שלבים. בלי מבוך של הגדרות.</h2>
         </div>
         <div class="steps reveal">
-          <div class="st"><div class="n">1</div><h3>הוספה ל-Chrome</h3><p>התקינו מ-Chrome Web Store. הסמל מופיע בסרגל הכלים שלכם.</p></div>
-        <div class="st"><div class="n">2</div><h3>בחרו יעד</h3><p>לחצו על הסמל, הקלידו את הכתובת שתעדיפו לראות. ברירת המחדל היא תצוגת Todoist Today שלכם.</p></div>
+          <div class="st"><div class="n">1</div><h3>הוספה ל-Chrome</h3><p>התקינו מ-Chrome Web Store. הסמל מופיע בסרגל הכלים שלכם.</p><a class="btn st-btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="how">הוספה ל-Chrome</a></div>
+        <div class="st"><div class="n">2</div><h3>הזינו כתובת URL</h3><p>לחצו על הסמל, הקלידו את הכתובת שתעדיפו לראות. ברירת המחדל היא תצוגת Todoist Today שלכם.</p></div>
         <div class="st"><div class="n">3</div><h3>פתחו את YouTube</h3><p>היכנסו ל-youtube.com ותנחתו על הדף שלכם במקום על הפיד. זהו, זה כל הסיפור.</p></div>
         </div>
       </div>
@@ -641,7 +642,7 @@
         <details class="q"><summary>האם זה עוצר גלילה אינסופית ומסתיר המלצות של YouTube?<span class="pl">+</span></summary><p>כן. על ידי הסרה מוחלטת של פיד הבית — המקור של הגלילה האינסופית, ה-Shorts וההמלצות המותאמות אישית — לא נשאר כלום לגלילה כפייתית. אתם רואים את YouTube רק כשאתם מחפשים או פותחים סרטון במכוון.</p></details>
         <details class="q"><summary>האם אפשר להפנות את דף הבית של YouTube לרשימת המשימות שלי או ל-Todoist?<span class="pl">+</span></summary><p>כן. כוונו אותו לכל כתובת URL — רשימת המשימות, היומן, לוח בקרה או טאב ריק. ברירת המחדל היא תצוגת Todoist Today שלכם, ואפשר לשנות אותה בקליק אחד מהחלונית שבסרגל הכלים.</p></details>
         <details class="q"><summary>במה זה שונה מ-Unhook או מתוספים שמסתירים את הפיד?<span class="pl">+</span></summary><p>חוסמי פיד מסתירים אלמנטים בדף הבית אחרי שהוא נטען. התוסף הזה מפנה את דף הבית לגמרי, כך שהפיד לעולם לא נטען — ובכל זאת משאיר את שאר YouTube (חיפוש, סרטונים, מנויים) ללא כל פגיעה.</p></details>
-        <details class="q"><summary>האם זה חוסם את כל YouTube?<span class="pl">+</span></summary><p>לא. הוא מפנה רק את פיד דף הבית ב-youtube.com. החיפוש, דפי סרטונים בודדים, מנויים, היסטוריה וערוצים ממשיכים לעבוד בדיוק כרגיל.</p></details>
+        <details class="q"><summary>האם זה חוסם את כל YouTube?<span class="pl">+</span></summary><p>לא. הוא מפנה רק את דף הבית ב-youtube.com. החיפוש, דפי סרטונים בודדים, מנויים, היסטוריה וערוצים ממשיכים לעבוד בדיוק כרגיל.</p></details>
         <details class="q"><summary>האם זה יאט את YouTube?<span class="pl">+</span></summary><p>לא. אלה כמה קילובייטים של JavaScript פשוט ללא תהליך רקע. ההפניה רצה עוד לפני שהדף מוצג, כך שאתם אף פעם לא רואים את הפיד נטען.</p></details>
         <details class="q"><summary>האם זה עובד ב-Chrome, ב-Edge וב-Brave?<span class="pl">+</span></summary><p>כן. זהו תוסף Manifest V3 שנבנה עבור Chrome, והוא רץ על כל דפדפן מבוסס Chromium — כולל Microsoft Edge, Brave, Arc ו-Opera.</p></details>
         <details class="q"><summary>האם הוא אוסף או שולח את הנתונים שלי?<span class="pl">+</span></summary><p>לעולם לא. אין מעקב, אין אנליטיקה ואין חשבונות. כתובת ההפניה שלכם נשמרת רק באחסון הסנכרון של Chrome ולעולם אינה עוזבת את הדפדפן שלכם. קוד המקור המלא נמצא ב-GitHub.</p></details>

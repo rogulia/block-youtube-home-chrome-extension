@@ -18,9 +18,9 @@
   },
   "hero": {
     "eyebrow": "Grátis · Manifest V3 · Sem rastreamento",
-    "h1_before": "Bloqueie o feed da página inicial do YouTube — ",
-    "h1_em": "mantenha",
-    "h1_after": " a busca e os vídeos.",
+    "h1_before": "Bloqueie o feed da página inicial do YouTube e ",
+    "h1_em": "pare de procrastinar",
+    "h1_after": ".",
     "lede": "O feed da página inicial é, de longe, o maior consumidor de tempo no YouTube. Esta extensão redireciona o youtube.com para qualquer página que você escolher — suas tarefas, sua agenda, uma aba em branco — no instante em que ele carrega. A busca e os vídeos funcionam exatamente como antes.",
     "ctaPrimary": "Adicionar ao Chrome — é grátis →",
     "ctaGhost": "Ver o código-fonte no GitHub",
@@ -42,7 +42,7 @@
   },
   "demo": {
     "kicker": "Veja funcionando",
-    "h2": "Abra o YouTube, chegue na sua lista.",
+    "h2": "Abra o YouTube, caia no Todoist — ou em qualquer página que você escolher.",
     "lede": "Ela bloqueia o feed da página inicial do YouTube no document_start — antes que o feed seja renderizado. Sem lampejo de recomendações, sem rolagem infinita, sem tentação."
   },
   "features": {
@@ -50,10 +50,10 @@
     "h2": "Cirúrgico, não uma marreta.",
     "items": [
       { "icon": "↳", "title": "Redirecione para qualquer lugar", "desc": "Envie a página inicial para qualquer URL — Todoist, Google Calendar, Notion, uma página em branco. Você decide onde o foco começa." },
-      { "icon": "✓", "title": "Todo o resto continua funcionando", "desc": "Apenas o feed exato da página inicial é bloqueado. Busca, páginas de vídeo, inscrições e histórico permanecem completamente intactos." },
+      { "icon": "✓", "title": "Todo o resto continua funcionando", "desc": "Só a página inicial em si é redirecionada — busca, páginas de vídeo, inscrições e histórico permanecem completamente intactos." },
       { "icon": "⏻", "title": "Pause com um clique", "desc": "Quer o feed por um minuto? Vire o botão no pop-up da barra de ferramentas. Um contador mostra quantas vezes ele te trouxe de volta ao foco." },
       { "icon": "⦸", "title": "Zero rastreamento", "desc": "Sem análises, sem contas, sem servidores. Suas configurações ficam no armazenamento de sincronização do Chrome e nunca saem do seu navegador." },
-      { "icon": "⚡", "title": "Instantâneo e leve", "desc": "JavaScript puro, sem frameworks, sem consultas em segundo plano. Redireciona antes de a página ser pintada, então não há tremulação." },
+      { "icon": "⚡", "title": "Instantâneo e leve", "desc": "JavaScript puro, sem frameworks, sem consultas em segundo plano. Redireciona antes de a página ser renderizada, então não há tremulação." },
       { "icon": "⤢", "title": "Sincroniza entre dispositivos", "desc": "Defina sua URL de redirecionamento uma vez. Ela te acompanha em todos os navegadores Chrome em que você estiver conectado." }
     ]
   },
@@ -62,8 +62,8 @@
     "h2": "Três passos. Sem labirinto de configuração.",
     "steps": [
       { "title": "Adicionar ao Chrome", "desc": "Instale pela Chrome Web Store. O ícone aparece na sua barra de ferramentas." },
-      { "title": "Escolha um destino", "desc": "Clique no ícone e digite a URL que você prefere ver. O padrão é a sua visão Todoist Today." },
-      { "title": "Abra o YouTube", "desc": "Acesse o youtube.com e você chega na sua página em vez do feed. É só isso." }
+      { "title": "Escolha a URL de destino", "desc": "Clique no ícone e digite a URL que você prefere ver. O padrão é a sua página Hoje no Todoist." },
+      { "title": "Abra o YouTube", "desc": "Acesse o youtube.com e você cai na sua página em vez do feed. É só isso." }
     ]
   },
   "faq": {
@@ -72,7 +72,7 @@
     "items": [
       { "q": "Como bloqueio o feed da página inicial do YouTube?", "a": "Instale a extensão e ela bloqueia o feed da página inicial do YouTube automaticamente: no momento em que você abre o youtube.com, ela te redireciona para uma página que você escolher, antes que o feed seja renderizado. Não há nada para configurar — e a busca e os vídeos continuam funcionando." },
       { "q": "Ela acaba com a rolagem infinita e oculta as recomendações do YouTube?", "a": "Sim. Ao remover o feed inicial por completo — a fonte da rolagem infinita, dos Shorts e das recomendações personalizadas — não sobra nada para você ficar rolando sem parar. Você só vê o YouTube quando busca ou abre um vídeo de propósito." },
-      { "q": "Posso redirecionar a página inicial do YouTube para minha lista de tarefas ou Todoist?", "a": "Sim. Aponte para qualquer URL — sua lista de tarefas, agenda, painel ou uma aba em branco. O redirecionamento padrão é a sua visão Todoist Today, e você pode alterá-lo com um clique no pop-up da barra de ferramentas." },
+      { "q": "Posso redirecionar a página inicial do YouTube para minha lista de tarefas ou Todoist?", "a": "Sim. Aponte para qualquer URL — sua lista de tarefas, agenda, painel ou uma aba em branco. O redirecionamento padrão é a sua página Hoje no Todoist, e você pode alterá-lo com um clique no pop-up da barra de ferramentas." },
       { "q": "Como isso é diferente do Unhook ou de extensões que ocultam o feed?", "a": "Bloqueadores de feed ocultam elementos na página inicial depois que ela carrega. Esta redireciona a página inicial por completo, então o feed nunca chega a carregar — e ainda deixa o resto do YouTube (busca, vídeos, inscrições) completamente intacto." },
       { "q": "Isso bloqueia todo o YouTube?", "a": "Não. Ela apenas redireciona o feed da página inicial no youtube.com. Busca, páginas individuais de vídeo, inscrições, histórico e canais continuam funcionando exatamente como o normal." },
       { "q": "Vai deixar o YouTube mais lento?", "a": "Não. São poucos kilobytes de JavaScript puro, sem processo em segundo plano. O redirecionamento acontece antes de a página ser renderizada, então você nem chega a ver o feed carregar." },
