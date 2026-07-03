@@ -1,41 +1,86 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body {
-    width: 1400px; height: 560px; overflow: hidden;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  :root{
+    --bg:#eaf3ec; --paper:#fff; --ink:#213029; --muted:#617468;
+    --line:#dbeadf; --green:#54a468; --green-deep:#3a8250; --green-soft:#e2f1e6; --mint:#d3ebd9;
+    --sun:#f0bd58; --r:20px;
+    --disp:"Bricolage Grotesque",system-ui,sans-serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
   }
-  .stage { position: relative; width: 1400px; height: 560px; }
-  .bg { position: absolute; inset: 0;
-    background-image: url('background-1.png');
-    background-position: center 38%; background-size: cover; background-repeat: no-repeat; }
-  .scrim { position: absolute; inset: 0;
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1400px;height:560px;overflow:hidden;font-family:var(--sans);color:var(--ink);
+    background:var(--bg);-webkit-font-smoothing:antialiased}
+  .bg-glow{position:absolute;inset:0;z-index:0;
     background:
-      linear-gradient(90deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.75) 34%, rgba(255,255,255,0) 60%); }
-  .content { position: absolute; left: 84px; top: 0; bottom: 0; width: 720px;
-    display: flex; flex-direction: column; justify-content: center; }
-  .lockup { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
-  .lockup img { width: 34px; height: 34px; border-radius: 8px; }
-  .lockup .name { font-size: 18px; font-weight: 700; color: #11302a; }
-  h1 { font-size: 52px; line-height: 1.07; font-weight: 800; letter-spacing: -1px; color: #11302a; }
-  h1 .accent { color: #0f9d63; }
-  p.sub { margin-top: 20px; font-size: 22px; line-height: 1.45; color: #2f5247; max-width: 540px; }
+      radial-gradient(720px 480px at 92% 6%,rgba(84,164,104,.17),transparent 70%),
+      radial-gradient(560px 400px at 4% 100%,rgba(240,189,88,.14),transparent 70%);}
+  .grid{position:absolute;inset:0;z-index:1;
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:46px 46px;opacity:.3;-webkit-mask-image:radial-gradient(130% 130% at 100% 0%,#000,transparent 60%);}
+  .wrap{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:1.05fr .95fr;
+    align-items:center;gap:20px;padding:56px 80px;}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+  .brand img{width:36px;height:36px;border-radius:9px}
+  .brand .name{font-family:var(--disp);font-weight:700;font-size:23px;letter-spacing:-.01em}
+  .pill{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;color:var(--green-deep);margin-bottom:22px}
+  .pill .d{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px var(--green-soft)}
+  h1{font-family:var(--disp);font-weight:700;letter-spacing:-.025em;line-height:1.03;font-size:54px;max-width:16ch}
+  h1 span{color:var(--green-deep)}
+  .lede{margin-top:20px;font-size:20px;line-height:1.5;color:var(--muted);max-width:32ch}
+
+  .stage{position:relative;height:440px}
+  .card{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+    box-shadow:0 34px 66px -30px rgba(33,48,41,.5)}
+  .card.feed{inset:16px 100px 80px 0;padding:18px;transform:rotate(-4deg)}
+  .card.feed .cap{font-size:13px;color:var(--muted);margin-bottom:14px;display:flex;align-items:center;gap:6px}
+  .card.feed .cap b{width:9px;height:9px;border-radius:50%;background:#e2e8e4;box-shadow:15px 0 0 #e2e8e4,30px 0 0 #e2e8e4}
+  .thumb{display:grid;grid-template-columns:64px 1fr;gap:11px;margin-bottom:13px;filter:grayscale(1);opacity:.55}
+  .thumb .t{height:42px;border-radius:9px;background:#e8eeea}
+  .thumb .l{display:flex;flex-direction:column;gap:8px;justify-content:center}
+  .thumb .l i{height:10px;border-radius:5px;background:#eef3ef;display:block}
+  .card.today{right:0;top:72px;width:314px;padding:24px;transform:rotate(5deg);z-index:3}
+  .card.today .badge{display:inline-flex;align-items:center;gap:7px;background:var(--green-soft);color:var(--green-deep);
+    font-weight:700;font-size:13px;padding:6px 13px;border-radius:999px;margin-bottom:18px}
+  .card.today h4{font-family:var(--disp);font-size:22px;font-weight:700;margin-bottom:16px}
+  .task{display:flex;align-items:center;gap:13px;padding:11px 0;font-size:16px;border-bottom:1px solid var(--line)}
+  .task:last-child{border-bottom:0}
+  .check{width:24px;height:24px;border-radius:8px;background:var(--green);display:grid;place-items:center;flex:none}
+  .check::after{content:"";width:10px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg);margin-top:-2px}
+  .sun{position:absolute;top:-8px;right:16px;width:60px;height:60px;border-radius:50%;
+    background:radial-gradient(circle at 40% 35%,#f7d789,var(--sun));box-shadow:0 0 44px 8px rgba(240,189,88,.4);z-index:4}
+  .arrow{position:absolute;left:164px;top:160px;z-index:2;color:var(--green);opacity:.6}
 </style>
 </head>
 <body>
-  <div class="stage">
-    <div class="bg"></div>
-    <div class="scrim"></div>
-    <div class="content">
-      <div class="lockup">
-        <img src="../icons/icon128.png" alt="">
-        <span class="name">YouTube Home Blocker</span>
+  <div class="bg-glow"></div>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="copy">
+      <div class="brand"><img src="../docs/assets/icon-128.png" alt=""><span class="name">YouTube Home Blocker</span></div>
+      <span class="pill"><span class="d"></span>Free · Open source · No tracking</span>
+      <h1>Block the homepage feed. <span>Land on your tasks.</span></h1>
+      <p class="lede">Redirect youtube.com anywhere — while search and videos keep working.</p>
+    </div>
+    <div class="stage">
+      <div class="card feed">
+        <div class="cap"><b></b>youtube.com — home feed</div>
+        <div class="thumb"><div class="t"></div><div class="l"><i style="width:85%"></i><i style="width:55%"></i></div></div>
+        <div class="thumb"><div class="t"></div><div class="l"><i style="width:70%"></i><i style="width:45%"></i></div></div>
+        <div class="thumb" style="margin:0"><div class="t"></div><div class="l"><i style="width:80%"></i><i style="width:50%"></i></div></div>
       </div>
-      <h1>Open YouTube on autopilot.<br><span class="accent">Land on your tasks.</span></h1>
-      <p class="sub">The home feed redirects you straight back to what matters.</p>
+      <svg class="arrow" width="140" height="106" viewBox="0 0 120 90" fill="none"><path d="M5 15C55 5 110 25 108 78" stroke="currentColor" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/><path d="M96 66l14 14 14-16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="rotate(30 108 78)"/></svg>
+      <div class="card today">
+        <div class="sun"></div>
+        <span class="badge">✓ Today</span>
+        <h4>Today</h4>
+        <div class="task"><span class="check"></span>Finish the proposal draft</div>
+        <div class="task"><span class="check"></span>Review pull request</div>
+        <div class="task"><span class="check"></span>Call the dentist</div>
+      </div>
     </div>
   </div>
 </body>
