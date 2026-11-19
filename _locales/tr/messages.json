@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — görevlerine odaklan"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "YouTube ana sayfa akışını engelleyin ve herhangi bir URL'ye yönlendirin. Sonsuz kaydırmaya son — arama ve videolar çalışır."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Geliştirici:"
+  },
+  "ratePrompt": {
+    "message": "Odaklanmana yardımcı oluyor mu?"
+  },
+  "rateCta": {
+    "message": "Puan ver ★"
   }
 }

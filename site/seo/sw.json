@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Jinsi ya kuzuia ukurasa wa nyumbani wa YouTube",
+      "title": "Jinsi ya Kuzuia Mlisho wa Ukurasa wa Nyumbani wa YouTube (Bure, Mwongozo wa 2026)",
+      "desc": "Njia ya bure ya sekunde 20 ya kuzuia mlisho wa ukurasa wa nyumbani wa YouTube: uuelekeze kwenye ukurasa wowote unaouchagua ili mlisho usipakie kamwe — huku utafutaji, video na michango vikiendelea kufanya kazi.",
+      "keywords": "jinsi ya kuzuia ukurasa wa nyumbani wa youtube, zuia mlisho wa nyumbani wa youtube, ondoa ukurasa wa nyumbani wa youtube, komesha ukurasa wa nyumbani wa youtube, zima mlisho wa youtube, ficha mapendekezo ya youtube",
+      "h1": "Jinsi ya kuzuia mlisho wa ukurasa wa nyumbani wa YouTube",
+      "standfirst": "Mlisho wa ukurasa wa nyumbani ndio kirutubisho kikuu cha kupoteza muda kwenye YouTube. Hii ndiyo njia ya haraka zaidi ya kuuondoa milele — bila kuharibu utafutaji, video au michango.",
+      "body": [
+        { "t": "p", "html": "Unafungua YouTube ili kufanya jambo moja, na mlisho wa ukurasa wa nyumbani unakupa ukuta wa mapendekezo badala yake. Dakika ishirini baadaye umeshasahau kwa nini ulikuja. Habari njema: huhitaji kupambana na mlisho kwa nguvu ya utashi — unaweza kuuzuia usipakie kamwe." },
+        { "t": "h2", "text": "Njia ya haraka zaidi: elekeza ukurasa wa nyumbani" },
+        { "t": "p", "html": "Viendelezi vingi vya umakini <em>huficha</em> mlisho baada ya ukurasa kupakia, kwa hivyo bado unaonekana kwa muda mfupi na unaweza kukushawishi. Njia safi zaidi ni kuelekeza ukurasa wa nyumbani mbali kabisa, ili <code>youtube.com</code> ikutue kwenye ukurasa unaoutaka kweli. Hicho ndicho hasa <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> anachofanya — kiendelezi cha bure cha Chrome chenye msimbo huria kinachoelekeza ukurasa wa nyumbani mara tu unapofunguka, kabla mlisho haujaonyeshwa." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Hatua kwa hatua" },
+        { "t": "ul", "items": [
+          "<strong>Sakinisha kiendelezi.</strong> Ongeza <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> kutoka Chrome Web Store. Aikoni huonekana kwenye upau wako wa vidhibiti.",
+          "<strong>Chagua unakoenda.</strong> Bofya aikoni na uandike URL ungependa kuiona — orodha yako ya kazi, kalenda, dashibodi au kichupo tupu. Kimsingi ni mwonekano wako wa Todoist Leo.",
+          "<strong>Fungua YouTube.</strong> Nenda <code>youtube.com</code> nawe utua kwenye ukurasa wako badala ya mlisho. Hiyo ndiyo yote."
+        ] },
+        { "t": "h2", "text": "Kwa nini kuelekeza ni bora kuliko kuficha mlisho" },
+        { "t": "ul", "items": [
+          "<strong>Hakuna mwako wa mapendekezo.</strong> Uelekezaji hufanyika katika <code>document_start</code>, kabla mlisho haujachorwa — hakuna kinachovuta jicho lako.",
+          "<strong>Hakuna kingine kinachoharibika.</strong> Ni ukurasa wa nyumbani halisi pekee unaoelekezwa. Utafutaji, kurasa za kutazama, michango na historia vinabaki bila kuguswa.",
+          "<strong>Hakuna nguvu ya utashi inayohitajika.</strong> Hupambani na mlisho ulio hapo mbele yako — kwa urahisi haupo."
+        ] },
+        { "t": "h2", "text": "Kinachoendelea kufanya kazi" },
+        { "t": "p", "html": "Hiki ni kisu cha upasuaji, si nyundo. Baada ya kukisakinisha, yote haya yanaendelea kufanya kazi kama kawaida:" },
+        { "t": "ul", "items": [
+          "Utafutaji na kila matokeo",
+          "Kurasa za video za kibinafsi na kurasa za kutazama (pamoja na viungo vya moja kwa moja ambavyo watu wanakutumia)",
+          "Michango, orodha za kucheza, historia na chaneli"
+        ] },
+        { "t": "h2", "text": "Njia nyingine za kuuzuia" },
+        { "t": "p", "html": "Unaweza pia kutumia kiendelezi cha kuficha mlisho ambacho huondoa vipengele vya ukurasa wa nyumbani baada ya ukurasa kupakia. Vinakupa udhibiti wa kina kote YouTube lakini vinaruhusu mlisho uonyeshwe kwanza. Ikiwa umewahi kutumia kimoja, hivi ndivyo mbinu ya kuelekeza inavyolinganishwa katika <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">mwongozo wa mbadala wa Unhook</a>." }
+      ],
+      "faqH2": "Kuzuia ukurasa wa nyumbani wa YouTube",
+      "faq": [
+        { "q": "Ninawezaje kuzuia ukurasa wa nyumbani wa YouTube pekee na si kingine?", "a": "Sakinisha YouTube Home Blocker. Inaelekeza tu ukurasa halisi wa nyumbani (youtube.com) kwenda ukurasa unaouchagua, na inaacha utafutaji, kurasa za video, michango na historia vikifanya kazi kama kawaida." },
+        { "q": "Je, kuna njia ya bure ya kuzuia mlisho wa YouTube?", "a": "Ndiyo. YouTube Home Blocker ni bure kabisa na chenye msimbo huria. Hakuna akaunti, hakuna viwango vya kulipia na hakuna ufuatiliaji — URL yako ya kuelekeza inahifadhiwa tu kwenye hifadhi ya usawazishaji ya Chrome." },
+        { "q": "Je, kuzuia ukurasa wa nyumbani kunakomesha pia Shorts na mapendekezo?", "a": "Kunauondoa mlisho wa nyumbani, ambao ndio chanzo kikuu cha kusonga bila mwisho na mapendekezo yaliyobinafsishwa. Unaona YouTube tu unapotafuta kwa makusudi au kufungua video, kwa hivyo hakuna kilichobaki cha kusonga kwa hofu kwenye ukurasa wa nyumbani." },
+        { "q": "Je, itafanya kazi kwenye Edge, Brave na vivinjari vingine vya Chromium?", "a": "Ndiyo. Ni kiendelezi cha Manifest V3 kilichoundwa kwa ajili ya Chrome na kinafanya kazi kwenye kivinjari chochote cha Chromium, pamoja na Microsoft Edge, Brave, Arc na Opera." }
+      ],
+      "finalKicker": "Rejesha kichupo",
+      "finalH2": "Zuia mlisho wa nyumbani kwa sekunde 20."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Mbadala wa Unhook",
+      "title": "Mbadala wa Unhook Unaoelekeza Ukurasa wa Nyumbani wa YouTube (Bure)",
+      "desc": "Unatafuta mbadala wa Unhook? Kiendelezi hiki cha bure chenye msimbo huria huelekeza ukurasa wa nyumbani wa YouTube mbali kabisa badala ya kuficha vipengele vya mlisho — utafutaji na video vinaendelea kufanya kazi.",
+      "keywords": "mbadala wa unhook, unhook youtube mbadala, badala ya unhook, ficha mapendekezo ya youtube, kiendelezi cha kuzuia mlisho wa youtube, youtube isiyo na usumbufu",
+      "h1": "Mbadala wa Unhook unaoelekeza ukurasa wa nyumbani badala ya kuuficha",
+      "standfirst": "Unhook huficha sehemu za YouTube baada ya ukurasa kupakia. YouTube Home Blocker huondoa ukurasa wa nyumbani kabisa — mlisho hauonyeshwi kamwe. Hivi ndivyo vinavyotofautiana na wakati wa kuchagua kipi.",
+      "body": [
+        { "t": "p", "html": "Unhook ni kiendelezi maarufu cha kusafisha YouTube: kinakuwezesha kuficha mlisho wa nyumbani, upau wa kando, mapendekezo, Shorts, maoni na zaidi. Ikiwa unataka udhibiti wa aina hiyo wa kina, kipengele kwa kipengele, ni bora sana. Lakini baadhi ya watu wanataka kitu rahisi zaidi — ukurasa wa nyumbani uondoke, kila kitu kingine kibaki, bila usanidi wowote." },
+        { "t": "h2", "text": "Unhook hufanya nini" },
+        { "t": "p", "html": "Unhook hufanya kazi kwa kuficha vipengele kwa kutumia CSS na skripti baada ya ukurasa wa YouTube kupakia. Unapata orodha ndefu ya swichi za kuwasha au kuzima sehemu binafsi za kiolesura kote kwenye tovuti." },
+        { "t": "h2", "text": "YouTube Home Blocker hufanya nini tofauti" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> haifichi chochote. Huelekeza ukurasa halisi wa nyumbani kwenda ukurasa unaouchagua — orodha yako ya kazi, kalenda au kichupo tupu — papo hapo <code>youtube.com</code> inapofunguka, katika <code>document_start</code>, kabla mlisho haujaonyeshwa. Mlisho wa ukurasa wa nyumbani haupakii kabisa, na kila sehemu nyingine ya YouTube inaachwa bila kuguswa kabisa." },
+        { "t": "h2", "text": "Ubavu kwa ubavu" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Mbinu", "Huficha vipengele baada ya kupakia", "Huelekeza ukurasa wa nyumbani kabla ya kupakia"],
+            ["Mlisho wa nyumbani", "Umefichwa (bado unapakia)", "Haupakii kamwe"],
+            ["Unakotua", "Ukurasa wa nyumbani wa YouTube ulio karibu tupu", "Ukurasa wowote unaouchagua"],
+            ["Utafutaji &amp; video", "Bila kuguswa", "Bila kuguswa"],
+            ["Kuficha kwa kina (upau wa kando, maoni, Shorts)", "Ndiyo — swichi nyingi", "Hapana — ukurasa wa nyumbani pekee, kwa makusudi"],
+            ["Usanidi", "Chaguo nyingi", "Sehemu moja: URL yako ya kuelekeza"],
+            ["Ufuatiliaji", "Hakuna", "Hakuna"],
+            ["Bei", "Bure", "Bure"],
+            ["Msimbo huria", "Ndiyo", "Ndiyo (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Wakati wa kuchagua kipi" },
+        { "t": "p", "html": "Chagua <strong>Unhook</strong> ikiwa unataka udhibiti wa kina juu ya sehemu nyingi za YouTube — kuficha upau wa kando, maoni, rafu ya Shorts, kadi za mwisho na kadhalika, huku bado ukivinjari ukurasa wa nyumbani." },
+        { "t": "p", "html": "Chagua <strong>YouTube Home Blocker</strong> ikiwa tatizo lako hasa ni mlisho wa ukurasa wa nyumbani na ungependelea kutua mahali penye manufaa kuliko kuangalia YouTube iliyopunguzwa. Ni mpangilio mmoja tu, mlisho hauonyeshwi kamwe, na hakuna kingine kinachobadilika." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Iweke tayari kwa sekunde 20" },
+        { "t": "ul", "items": [
+          "Isakinishe kutoka <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Bofya aikoni na uweke mahali ambapo ukurasa wa nyumbani unapaswa kukupeleka.",
+          "Fungua <code>youtube.com</code> — utua kwenye ukurasa wako, si mlisho. Ni mgeni kwa hili? Ona <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">mwongozo wa hatua kwa hatua</a>."
+        ] }
+      ],
+      "faqH2": "Kuhama kutoka Unhook",
+      "faq": [
+        { "q": "Je, YouTube Home Blocker ni mbadala wa bure wa Unhook?", "a": "Ndiyo. Ni ya bure na yenye msimbo huria (MIT), bila akaunti na bila ufuatiliaji. Inatumia mbinu tofauti na Unhook: badala ya kuficha mlisho baada ya kupakia, inaelekeza ukurasa wa nyumbani mbali ili mlisho usionyeshwe kamwe." },
+        { "q": "Je, inaweza kuficha upau wa kando, maoni na Shorts kama Unhook?", "a": "Hapana — na hilo ni kwa makusudi. YouTube Home Blocker inaelekeza tu mlisho wa ukurasa wa nyumbani. Ikiwa unahitaji kuficha kwa kina kote YouTube, Unhook ndiye chaguo bora; ikiwa unataka tu ukurasa wa nyumbani uondoke bila usanidi wowote, hiki ni rahisi zaidi." },
+        { "q": "Je, ninaweza kuvitumia vyote viwili kwa wakati mmoja?", "a": "Ndiyo. Vinafanya mambo tofauti na havigongani: uelekezaji hutokea kwenye ukurasa wa nyumbani, na Unhook bado inaweza kupanga kurasa unazozitembelea kweli." },
+        { "q": "Je, inapunguza kasi ya YouTube?", "a": "Hapana. Ni kilobaiti chache za JavaScript sahili bila mchakato wa mandharinyuma, na uelekezaji hufanyika kabla ukurasa haujaonyeshwa." }
+      ],
+      "finalKicker": "Mbinu rahisi zaidi",
+      "finalH2": "Ruka mlisho. Tua kwenye kazi zako."
+    }
+  ]
+}

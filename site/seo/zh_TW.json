@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "如何封鎖 YouTube 首頁",
+      "title": "如何封鎖 YouTube 首頁動態消息（免費，2026 指南）",
+      "desc": "一個免費、只要 20 秒的方法封鎖 YouTube 首頁動態消息：把它轉址到你選擇的任何頁面，讓動態消息永不載入——同時搜尋、影片和訂閱照常運作。",
+      "keywords": "如何封鎖 youtube 首頁, 封鎖 youtube 首頁動態消息, 移除 youtube 首頁, 關閉 youtube 首頁, 停用 youtube 動態消息, 隱藏 youtube 推薦",
+      "h1": "如何封鎖 YouTube 首頁動態消息",
+      "standfirst": "首頁動態消息是 YouTube 上最耗時間的東西。這是徹底擺脫它的最快方法——同時不破壞搜尋、影片或訂閱。",
+      "body": [
+        { "t": "p", "html": "你打開 YouTube 本來只想做一件事，首頁動態消息卻甩給你一整面牆的推薦。二十分鐘後，你已經忘了自己為什麼進來。好消息是：你不必靠意志力和動態消息硬拚——你可以讓它根本不載入。" },
+        { "t": "h2", "text": "最快的方法：轉址首頁" },
+        { "t": "p", "html": "大多數專注類擴充功能是在頁面載入後<em>隱藏</em>動態消息，所以它仍會一閃而過，仍然能勾住你。更乾淨的做法是把首頁整個轉址走，讓 <code>youtube.com</code> 直接把你帶到你真正想要的頁面。這正是 <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> 所做的——一款免費開源的 Chrome 擴充功能，它在首頁一打開的瞬間、趕在動態消息渲染之前就完成轉址。" },
+        { "t": "cta" },
+        { "t": "h2", "text": "逐步操作" },
+        { "t": "ul", "items": [
+          "<strong>安裝擴充功能。</strong>從 Chrome Web Store 加入 <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a>。圖示會出現在你的工具列上。",
+          "<strong>選擇目標。</strong>點擊圖示，輸入你更想看到的網址——你的任務清單、行事曆、儀表板，或一個空白分頁。預設是你的 Todoist 今天檢視。",
+          "<strong>打開 YouTube。</strong>前往 <code>youtube.com</code>，你會進入自己的頁面而不是動態消息。就這麼簡單。"
+        ] },
+        { "t": "h2", "text": "為什麼轉址勝過隱藏動態消息" },
+        { "t": "ul", "items": [
+          "<strong>沒有一閃而過的推薦。</strong>轉址在 <code>document_start</code> 階段執行，趕在動態消息繪製之前——沒有任何東西能勾住你的目光。",
+          "<strong>其他一切都不會壞。</strong>只有嚴格意義上的首頁會被轉址。搜尋、觀看頁面、訂閱和觀看紀錄都毫髮無損。",
+          "<strong>無需意志力。</strong>你不是在抵抗一個就在眼前的動態消息——它根本就不在那裡。"
+        ] },
+        { "t": "h2", "text": "哪些仍然可用" },
+        { "t": "p", "html": "這是一把手術刀，而非一柄大錘。安裝之後，以下這一切都和從前完全一樣正常運作：" },
+        { "t": "ul", "items": [
+          "搜尋及每一條結果",
+          "個別影片頁面和觀看頁面（包括別人傳給你的直接連結）",
+          "訂閱、播放清單、觀看紀錄和頻道"
+        ] },
+        { "t": "h2", "text": "封鎖它的其他方法" },
+        { "t": "p", "html": "你也可以用一款隱藏動態消息的擴充功能，在頁面載入後移除首頁元素。這類擴充功能讓你對整個 YouTube 進行精細控制，但會先讓動態消息渲染出來。如果你以前用過，可以在 <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook 替代方案指南</a>裡看看轉址方式的比較。" }
+      ],
+      "faqH2": "封鎖 YouTube 首頁",
+      "faq": [
+        { "q": "我如何只封鎖 YouTube 首頁而不影響其他？", "a": "安裝 YouTube Home Blocker。它只把嚴格意義上的首頁（youtube.com）轉址到你選擇的頁面，而讓搜尋、影片頁面、訂閱和觀看紀錄照常運作。" },
+        { "q": "有免費的方法封鎖 YouTube 動態消息嗎？", "a": "有。YouTube Home Blocker 完全免費且開源。沒有帳號、沒有付費方案、沒有追蹤——你的轉址網址只儲存在 Chrome 的同步儲存空間中。" },
+        { "q": "封鎖首頁是否也會擋掉 Shorts 和推薦？", "a": "它移除了首頁動態消息，那是無限滑動和個人化推薦的主要源頭。只有當你主動搜尋或打開影片時才會看到 YouTube，因此首頁上再也沒有可供沉迷刷屏的內容。" },
+        { "q": "它能在 Edge、Brave 和其他 Chromium 瀏覽器上用嗎？", "a": "能。這是一款為 Chrome 打造的 Manifest V3 擴充功能，可在任何 Chromium 瀏覽器上運作，包括 Microsoft Edge、Brave、Arc 和 Opera。" }
+      ],
+      "finalKicker": "奪回這個分頁",
+      "finalH2": "20 秒封鎖首頁動態消息。"
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook 替代方案",
+      "title": "轉址 YouTube 首頁的 Unhook 替代方案（免費）",
+      "desc": "在找 Unhook 的替代方案？這款免費開源的擴充功能會把 YouTube 首頁整個轉址走，而不是隱藏動態消息元素——搜尋和影片照常可用。",
+      "keywords": "unhook 替代方案, unhook youtube 替代, 替代 unhook, 隱藏 youtube 推薦, youtube 動態消息封鎖擴充, 無干擾 youtube",
+      "h1": "一款轉址首頁而非隱藏首頁的 Unhook 替代方案",
+      "standfirst": "Unhook 在頁面載入後隱藏 YouTube 的部分內容。YouTube Home Blocker 則把首頁徹底拿下——動態消息從不渲染。以下說說它們的差別，以及何時該選哪個。",
+      "body": [
+        { "t": "p", "html": "Unhook 是一款清理 YouTube 的熱門擴充功能：它能讓你隱藏首頁動態消息、側邊欄、推薦、Shorts、留言等等。如果你想要那種逐個元素的精細控制，它非常出色。但有些人想要更簡單的東西——首頁消失，其餘一切原封不動，零設定。" },
+        { "t": "h2", "text": "Unhook 做什麼" },
+        { "t": "p", "html": "Unhook 的運作方式是在 YouTube 頁面載入之後，用 CSS 和指令碼隱藏元素。你會得到一長串開關，用來在整個網站範圍內逐一開啟或關閉介面的各個部分。" },
+        { "t": "h2", "text": "YouTube Home Blocker 有何不同" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> 不隱藏任何東西。它在 <code>youtube.com</code> 打開的一瞬間、於 <code>document_start</code> 階段、趕在動態消息渲染之前，把嚴格意義上的首頁轉址到你選擇的頁面——你的任務清單、行事曆，或一個空白分頁。首頁動態消息根本不會載入，而 YouTube 的其他每一部分都完全不受影響。" },
+        { "t": "h2", "text": "並排比較" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["方式", "載入後隱藏元素", "載入前轉址首頁"],
+            ["首頁動態消息", "隱藏（仍會載入）", "從不載入"],
+            ["你落到哪裡", "空蕩蕩的 YouTube 首頁", "你選擇的任何頁面"],
+            ["搜尋 &amp; 影片", "不受影響", "不受影響"],
+            ["精細隱藏（側邊欄、留言、Shorts）", "可以——眾多開關", "不行——依設計只管首頁"],
+            ["設定", "大量選項", "一個欄位：你的轉址網址"],
+            ["追蹤", "無", "無"],
+            ["價格", "免費", "免費"],
+            ["開源", "是", "是（MIT）"]
+          ]
+        },
+        { "t": "h2", "text": "何時該選哪個" },
+        { "t": "p", "html": "如果你想對 YouTube 的許多部分進行精細控制——隱藏側邊欄、留言、Shorts 展架、片尾資訊卡等等，同時仍然瀏覽首頁——那就選 <strong>Unhook</strong>。" },
+        { "t": "p", "html": "如果你的問題恰恰是首頁動態消息，而且你寧願落到一個有用的地方，也不想看一個被剝得精光的 YouTube——那就選 <strong>YouTube Home Blocker</strong>。它只有一個設定，動態消息從不渲染，其他一切都不改變。" },
+        { "t": "cta" },
+        { "t": "h2", "text": "20 秒完成設定" },
+        { "t": "ul", "items": [
+          "從 <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a> 安裝。",
+          "點擊圖示，輸入首頁應該把你送到哪裡。",
+          "打開 <code>youtube.com</code>——你會落到自己的頁面，而不是動態消息。第一次用？看看<a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">逐步指南</a>。"
+        ] }
+      ],
+      "faqH2": "從 Unhook 切換過來",
+      "faq": [
+        { "q": "YouTube Home Blocker 是免費的 Unhook 替代方案嗎？", "a": "是的。它免費且開源（MIT），沒有帳號，也沒有追蹤。它採用了與 Unhook 不同的方式：不是在動態消息載入後隱藏它，而是把首頁轉址走，讓動態消息從不渲染。" },
+        { "q": "它能像 Unhook 那樣隱藏側邊欄、留言和 Shorts 嗎？", "a": "不能——而且這是刻意為之。YouTube Home Blocker 只轉址首頁動態消息。如果你需要對整個 YouTube 進行精細隱藏，Unhook 更合適；如果你只是想讓首頁消失且零設定，這款更簡單。" },
+        { "q": "我能同時執行這兩個嗎？", "a": "能。它們做的是不同的事，互不衝突：轉址在首頁觸發，而 Unhook 仍能整理你實際造訪的頁面。" },
+        { "q": "它會讓 YouTube 變慢嗎？", "a": "不會。它只是幾 KB 的純 JavaScript，沒有背景程序，而且轉址在頁面渲染之前就完成了。" }
+      ],
+      "finalKicker": "更簡單的方式",
+      "finalH2": "跳過動態消息，落到你的任務上。"
+    }
+  ]
+}

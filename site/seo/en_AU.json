@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "How to block the YouTube homepage",
+      "title": "How to Block the YouTube Homepage Feed (Free, 2026 Guide)",
+      "desc": "A free, 20-second way to block the YouTube homepage feed: redirect it to any page you choose so the feed never loads — while search, videos and subscriptions keep working.",
+      "keywords": "how to block youtube homepage, block youtube home feed, remove youtube homepage, stop youtube homepage, disable youtube feed, hide youtube recommendations",
+      "h1": "How to block the YouTube homepage feed",
+      "standfirst": "The homepage feed is the biggest time-sink on YouTube. Here is the fastest way to remove it for good — without breaking search, videos, or subscriptions.",
+      "body": [
+        { "t": "p", "html": "You open YouTube to do one thing, and the homepage feed hands you a wall of recommendations instead. Twenty minutes later you have forgotten why you came. The good news: you do not have to fight the feed with willpower — you can stop it from ever loading." },
+        { "t": "h2", "text": "The quickest method: redirect the homepage" },
+        { "t": "p", "html": "Most focus extensions <em>hide</em> the feed after the page loads, so it still renders for a split second and can still tempt you. A cleaner approach is to redirect the homepage away entirely, so <code>youtube.com</code> lands you on a page you actually want. That is exactly what <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> does — a free, open-source Chrome extension that redirects the homepage the moment it opens, before the feed renders." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Step by step" },
+        { "t": "ul", "items": [
+          "<strong>Install the extension.</strong> Add <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> from the Chrome Web Store. The icon appears in your toolbar.",
+          "<strong>Pick a destination.</strong> Click the icon and type the URL you would rather see — your task list, calendar, a dashboard, or a blank tab. It defaults to your Todoist Today view.",
+          "<strong>Open YouTube.</strong> Hit <code>youtube.com</code> and you land on your page instead of the feed. That is the whole thing."
+        ] },
+        { "t": "h2", "text": "Why redirecting beats hiding the feed" },
+        { "t": "ul", "items": [
+          "<strong>No flash of recommendations.</strong> The redirect runs at <code>document_start</code>, before the feed paints — there is nothing to catch your eye.",
+          "<strong>Nothing else breaks.</strong> Only the exact homepage is redirected. Search, watch pages, subscriptions and history are untouched.",
+          "<strong>No willpower required.</strong> You are not resisting a feed that is right there — it simply is not there."
+        ] },
+        { "t": "h2", "text": "What still works" },
+        { "t": "p", "html": "This is a scalpel, not a sledgehammer. After you install it, all of this keeps working exactly as before:" },
+        { "t": "ul", "items": [
+          "Search and every result",
+          "Individual video and watch pages (including direct links people send you)",
+          "Subscriptions, playlists, history and channels"
+        ] },
+        { "t": "h2", "text": "Other ways to block it" },
+        { "t": "p", "html": "You can also use a feed-hiding extension that removes homepage elements after the page loads. Those give you granular control across all of YouTube but let the feed render first. If you have used one before, here is how the redirect approach compares in the <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook alternative guide</a>." }
+      ],
+      "faqH2": "Blocking the YouTube homepage",
+      "faq": [
+        { "q": "How do I block just the YouTube homepage and nothing else?", "a": "Install YouTube Home Blocker. It redirects only the exact homepage (youtube.com) to a page you choose, and leaves search, video pages, subscriptions and history working normally." },
+        { "q": "Is there a free way to block the YouTube feed?", "a": "Yes. YouTube Home Blocker is completely free and open source. There are no accounts, no paid tiers and no tracking — your redirect URL is stored only in Chrome's sync storage." },
+        { "q": "Does blocking the homepage also stop Shorts and recommendations?", "a": "It removes the home feed, which is the main source of infinite scroll and personalised recommendations. You only see YouTube when you deliberately search or open a video, so there is nothing left to doom-scroll on the homepage." },
+        { "q": "Will it work on Edge, Brave and other Chromium browsers?", "a": "Yes. It is a Manifest V3 extension built for Chrome and runs on any Chromium browser, including Microsoft Edge, Brave, Arc and Opera." }
+      ],
+      "finalKicker": "Reclaim the tab",
+      "finalH2": "Block the homepage feed in 20 seconds."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook alternative",
+      "title": "Unhook Alternative That Redirects the YouTube Homepage (Free)",
+      "desc": "Looking for an Unhook alternative? This free, open-source extension redirects the YouTube homepage away entirely instead of hiding feed elements — search and videos keep working.",
+      "keywords": "unhook alternative, unhook youtube alternative, alternative to unhook, hide youtube recommendations, block youtube feed extension, distraction free youtube",
+      "h1": "An Unhook alternative that redirects the homepage instead of hiding it",
+      "standfirst": "Unhook hides parts of YouTube after the page loads. YouTube Home Blocker takes the homepage off the table completely — the feed never renders. Here is how they differ and when to pick which.",
+      "body": [
+        { "t": "p", "html": "Unhook is a popular extension for cleaning up YouTube: it lets you hide the home feed, sidebar, recommendations, Shorts, comments and more. If you want that kind of granular, element-by-element control, it is excellent. But some people want something simpler — the homepage gone, everything else left alone, zero configuration." },
+        { "t": "h2", "text": "What Unhook does" },
+        { "t": "p", "html": "Unhook works by hiding elements with CSS and scripts after a YouTube page has loaded. You get a long list of toggles to switch individual pieces of the interface on or off across the whole site." },
+        { "t": "h2", "text": "What YouTube Home Blocker does differently" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> does not hide anything. It redirects the exact homepage to a page you choose — your task list, calendar or a blank tab — the instant <code>youtube.com</code> opens, at <code>document_start</code>, before the feed renders. The homepage feed never loads at all, and every other part of YouTube is left completely untouched." },
+        { "t": "h2", "text": "Side by side" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Approach", "Hides elements after load", "Redirects the homepage before load"],
+            ["Home feed", "Hidden (still loads)", "Never loads"],
+            ["Where you land", "Blank-ish YouTube homepage", "Any page you choose"],
+            ["Search &amp; videos", "Untouched", "Untouched"],
+            ["Granular hiding (sidebar, comments, Shorts)", "Yes — many toggles", "No — homepage only, by design"],
+            ["Configuration", "Lots of options", "One field: your redirect URL"],
+            ["Tracking", "None", "None"],
+            ["Price", "Free", "Free"],
+            ["Open source", "Yes", "Yes (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "When to choose which" },
+        { "t": "p", "html": "Pick <strong>Unhook</strong> if you want fine-grained control over many parts of YouTube — hiding the sidebar, comments, Shorts shelf, end cards and so on, while still browsing the homepage." },
+        { "t": "p", "html": "Pick <strong>YouTube Home Blocker</strong> if your problem is specifically the homepage feed and you would rather land somewhere useful than look at a stripped-down YouTube. It is a single setting, the feed never renders, and nothing else changes." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Set it up in 20 seconds" },
+        { "t": "ul", "items": [
+          "Install it from the <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Click the icon and enter where the homepage should send you.",
+          "Open <code>youtube.com</code> — you land on your page, not the feed. New to this? See the <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">step-by-step guide</a>."
+        ] }
+      ],
+      "faqH2": "Switching from Unhook",
+      "faq": [
+        { "q": "Is YouTube Home Blocker a free Unhook alternative?", "a": "Yes. It is free and open source (MIT), with no accounts and no tracking. It takes a different approach from Unhook: instead of hiding the feed after it loads, it redirects the homepage away so the feed never renders." },
+        { "q": "Can it hide the sidebar, comments and Shorts like Unhook?", "a": "No — and that is deliberate. YouTube Home Blocker only redirects the homepage feed. If you need granular hiding across all of YouTube, Unhook is the better fit; if you just want the homepage gone with zero configuration, this is simpler." },
+        { "q": "Can I run both at the same time?", "a": "Yes. They do different things and do not conflict: the redirect fires on the homepage, and Unhook can still tidy up the pages you do visit." },
+        { "q": "Does it slow YouTube down?", "a": "No. It is a few kilobytes of plain JavaScript with no background process, and the redirect runs before the page renders." }
+      ],
+      "finalKicker": "A simpler approach",
+      "finalH2": "Skip the feed. Land on your tasks."
+    }
+  ]
+}

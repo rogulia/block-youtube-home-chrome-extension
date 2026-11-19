@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Kuidas blokeerida YouTube'i avaleht",
+      "title": "Kuidas Blokeerida YouTube'i Avalehe Voog (Tasuta, 2026 juhend)",
+      "desc": "Tasuta, 20-sekundiline viis YouTube'i avalehe voo blokeerimiseks: suuna see ümber ükskõik millisele lehele, nii et voog ei laadigi kunagi — samal ajal kui otsing, videod ja tellimused töötavad edasi.",
+      "keywords": "kuidas blokeerida youtube'i avaleht, blokeeri youtube'i avalehe voog, eemalda youtube'i avaleht, peata youtube'i avaleht, keela youtube'i voog, peida youtube'i soovitused",
+      "h1": "Kuidas blokeerida YouTube'i avalehe voog",
+      "standfirst": "Avalehe voog on YouTube'is suurim ajaneelaja. Siin on kiireim viis see lõplikult eemaldada — ilma et otsing, videod või tellimused katki läheksid.",
+      "body": [
+        { "t": "p", "html": "Avad YouTube'i ühe asja pärast ja avalehe voog viskab sulle selle asemel ette terve seina soovitusi. Kakskümmend minutit hiljem oled unustanud, miks üldse tulid. Hea uudis: sa ei pea vooga tahtejõuga võitlema — sa saad takistada, et see üldse laadiks." },
+        { "t": "h2", "text": "Kiireim meetod: suuna avaleht ümber" },
+        { "t": "p", "html": "Enamik fookuse-laiendusi <em>peidab</em> voo pärast lehe laadimist, nii et see renderdub ikkagi hetkeks ja võib sind endiselt ahvatleda. Puhtam lähenemine on suunata avaleht täielikult mujale, nii et <code>youtube.com</code> viib sind lehele, mida sa tegelikult tahad. Täpselt seda teebki <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — tasuta avatud lähtekoodiga Chrome'i laiendus, mis suunab avalehe ümber hetkel, mil see avaneb, enne kui voog renderdatakse." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Samm-sammult" },
+        { "t": "ul", "items": [
+          "<strong>Paigalda laiendus.</strong> Lisa <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> Chrome Web Store'ist. Ikoon ilmub sinu tööriistaribale.",
+          "<strong>Vali sihtkoht.</strong> Klõpsa ikoonil ja sisesta veebiaadress, mida eelistaksid näha — sinu ülesannete nimekiri, kalender, töölaud või tühi vaheleht. Vaikimisi on selleks Todoisti Täna vaade.",
+          "<strong>Ava YouTube.</strong> Mine <code>youtube.com</code>'i ja jõuad voo asemel oma lehele. Ongi kõik."
+        ] },
+        { "t": "h2", "text": "Miks ümbersuunamine on parem kui voo peitmine" },
+        { "t": "ul", "items": [
+          "<strong>Ei mingit soovituste välgatust.</strong> Ümbersuunamine käivitub <code>document_start</code> ajal, enne kui voog joonistatakse — pole midagi, mis su pilku püüaks.",
+          "<strong>Miski muu ei lähe katki.</strong> Ümber suunatakse ainult täpne avaleht. Otsing, vaatamislehed, tellimused ja ajalugu jäävad puutumata.",
+          "<strong>Tahtejõudu pole vaja.</strong> Sa ei pea vastu panema voole, mis on otse su ees — seda lihtsalt ei ole seal."
+        ] },
+        { "t": "h2", "text": "Mis endiselt töötab" },
+        { "t": "p", "html": "See on skalpell, mitte kirves. Pärast paigaldamist töötab kõik see täpselt nagu varem:" },
+        { "t": "ul", "items": [
+          "Otsing ja iga tulemus",
+          "Üksikud video- ja vaatamislehed (sealhulgas otselingid, mida inimesed sulle saadavad)",
+          "Tellimused, esitusloendid, ajalugu ja kanalid"
+        ] },
+        { "t": "h2", "text": "Muud viisid selle blokeerimiseks" },
+        { "t": "p", "html": "Võid kasutada ka voogu peitvat laiendust, mis eemaldab avalehe elemendid pärast lehe laadimist. Need annavad sulle detailse kontrolli kogu YouTube'i üle, kuid lasevad voo esmalt renderdada. Kui oled sellist varem kasutanud, siis siin on, kuidas ümbersuunamise lähenemine võrdlusesse jääb <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhooki alternatiivi juhendis</a>." }
+      ],
+      "faqH2": "YouTube'i avalehe blokeerimine",
+      "faq": [
+        { "q": "Kuidas ma blokeerin ainult YouTube'i avalehe ja mitte midagi muud?", "a": "Paigalda YouTube Home Blocker. See suunab ümber ainult täpse avalehe (youtube.com) sinu valitud lehele ning jätab otsingu, videolehed, tellimused ja ajaloo tavapäraselt tööle." },
+        { "q": "Kas YouTube'i voo blokeerimiseks on tasuta viis?", "a": "Jah. YouTube Home Blocker on täiesti tasuta ja avatud lähtekoodiga. Ei mingeid kontosid, tasulisi tasemeid ega jälgimist — sinu ümbersuunamise URL salvestatakse ainult Chrome'i sünkroonimissalvestusse." },
+        { "q": "Kas avalehe blokeerimine peatab ka Shortsi ja soovitused?", "a": "See eemaldab avalehe voo, mis on peamine lõputu kerimise ja isikustatud soovituste allikas. Näed YouTube'i ainult siis, kui teadlikult otsid või avad video, nii et avalehel pole enam midagi, mille üle õudusega kerida." },
+        { "q": "Kas see töötab Edge'is, Brave'is ja teistes Chromiumi brauserites?", "a": "Jah. See on Chrome'i jaoks loodud Manifest V3 laiendus ja töötab igas Chromiumi brauseris, sealhulgas Microsoft Edge, Brave, Arc ja Opera." }
+      ],
+      "finalKicker": "Võta vaheleht tagasi",
+      "finalH2": "Blokeeri avalehe voog 20 sekundiga."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhooki alternatiiv",
+      "title": "Unhooki Alternatiiv, Mis Suunab YouTube'i Avalehe Ümber (Tasuta)",
+      "desc": "Otsid Unhooki alternatiivi? See tasuta avatud lähtekoodiga laiendus suunab YouTube'i avalehe täielikult mujale, selle asemel et voo elemente peita — otsing ja videod töötavad edasi.",
+      "keywords": "unhooki alternatiiv, unhook youtube alternatiiv, alternatiiv unhookile, peida youtube'i soovitused, youtube'i voo blokeerimise laiendus, häirevaba youtube",
+      "h1": "Unhooki alternatiiv, mis suunab avalehe ümber, selle asemel et seda peita",
+      "standfirst": "Unhook peidab YouTube'i osasid pärast lehe laadimist. YouTube Home Blocker võtab avalehe täielikult mängust välja — voog ei renderdu kunagi. Siin on, mille poolest nad erinevad ja millal kumba valida.",
+      "body": [
+        { "t": "p", "html": "Unhook on populaarne laiendus YouTube'i korrastamiseks: see laseb sul peita avalehe voo, külgriba, soovitused, Shortsi, kommentaarid ja palju muud. Kui soovid just sellist detailset, element-elemendi haaval kontrolli, on see suurepärane. Aga mõned inimesed tahavad midagi lihtsamat — avaleht kadunud, kõik muu puutumata, null seadistust." },
+        { "t": "h2", "text": "Mida Unhook teeb" },
+        { "t": "p", "html": "Unhook töötab, peites elemente CSS-i ja skriptidega pärast seda, kui YouTube'i leht on laadinud. Saad pika lülitite nimekirja, et lülitada liidese üksikuid osi kogu saidil sisse või välja." },
+        { "t": "h2", "text": "Mida YouTube Home Blocker teisiti teeb" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ei peida midagi. See suunab täpse avalehe sinu valitud lehele — sinu ülesannete nimekiri, kalender või tühi vaheleht — hetkel, mil <code>youtube.com</code> avaneb, <code>document_start</code> ajal, enne kui voog renderdatakse. Avalehe voog ei laadigi üldse ning iga teine YouTube'i osa jääb täiesti puutumata." },
+        { "t": "h2", "text": "Kõrvuti" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Lähenemine", "Peidab elemente pärast laadimist", "Suunab avalehe ümber enne laadimist"],
+            ["Avalehe voog", "Peidetud (laadib ikka)", "Ei laadi kunagi"],
+            ["Kuhu jõuad", "Peaaegu tühi YouTube'i avaleht", "Ükskõik milline leht, mille valid"],
+            ["Otsing &amp; videod", "Puutumata", "Puutumata"],
+            ["Detailne peitmine (külgriba, kommentaarid, Shorts)", "Jah — palju lüliteid", "Ei — ainult avaleht, teadlikult"],
+            ["Seadistamine", "Palju valikuid", "Üks väli: sinu ümbersuunamise URL"],
+            ["Jälgimine", "Puudub", "Puudub"],
+            ["Hind", "Tasuta", "Tasuta"],
+            ["Avatud lähtekood", "Jah", "Jah (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Millal kumba valida" },
+        { "t": "p", "html": "Vali <strong>Unhook</strong>, kui soovid täpset kontrolli YouTube'i paljude osade üle — külgriba, kommentaaride, Shortsi riiuli, lõpukaartide jms peitmist, samal ajal avalehte sirvides." },
+        { "t": "p", "html": "Vali <strong>YouTube Home Blocker</strong>, kui sinu probleem on just avalehe voog ja eelistaksid jõuda kuhugi kasulikku, mitte vaadata kärbitud YouTube'i. See on üks seade, voog ei renderdu kunagi ja miski muu ei muutu." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Seadista 20 sekundiga" },
+        { "t": "ul", "items": [
+          "Paigalda see <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store'ist</a>.",
+          "Klõpsa ikoonil ja sisesta, kuhu avaleht sind saatma peaks.",
+          "Ava <code>youtube.com</code> — jõuad oma lehele, mitte voole. Uus asjaga? Vaata <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">samm-sammulist juhendit</a>."
+        ] }
+      ],
+      "faqH2": "Unhookilt üleminek",
+      "faq": [
+        { "q": "Kas YouTube Home Blocker on tasuta Unhooki alternatiiv?", "a": "Jah. See on tasuta ja avatud lähtekoodiga (MIT), ilma kontode ja jälgimiseta. See kasutab Unhookist erinevat lähenemist: voo pärast laadimist peitmise asemel suunab see avalehe mujale, nii et voog ei renderdu kunagi." },
+        { "q": "Kas see suudab peita külgriba, kommentaarid ja Shortsi nagu Unhook?", "a": "Ei — ja see on teadlik valik. YouTube Home Blocker suunab ümber ainult avalehe voo. Kui vajad detailset peitmist kogu YouTube'is, sobib Unhook paremini; kui tahad lihtsalt, et avaleht oleks kadunud null seadistusega, on see lihtsam." },
+        { "q": "Kas ma saan mõlemat korraga kasutada?", "a": "Jah. Nad teevad erinevaid asju ega lähe konflikti: ümbersuunamine käivitub avalehel ja Unhook võib endiselt korrastada lehti, mida sa külastad." },
+        { "q": "Kas see aeglustab YouTube'i?", "a": "Ei. See on paar kilobaiti puhast JavaScripti ilma taustaprotsessita ja ümbersuunamine käivitub enne, kui leht renderdatakse." }
+      ],
+      "finalKicker": "Lihtsam lähenemine",
+      "finalH2": "Jäta voog vahele. Jõua oma ülesannete juurde."
+    }
+  ]
+}

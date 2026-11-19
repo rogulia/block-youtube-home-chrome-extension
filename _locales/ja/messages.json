@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube ホームブロッカー — タスクに集中"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "YouTube のホームフィードをブロックして、任意の URL にリダイレクトします。無限スクロールを止めて集中——検索と動画はこれまでどおり使えます。"
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "開発者:"
+  },
+  "ratePrompt": {
+    "message": "集中に役立っていますか？"
+  },
+  "rateCta": {
+    "message": "評価する ★"
   }
 }

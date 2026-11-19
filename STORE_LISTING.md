@@ -5,7 +5,11 @@ into the Developer Dashboard when publishing.
 
 ## Name
 
-YouTube Home Blocker — Redirect & Focus
+YouTube Homepage Blocker — Redirect & Focus
+
+> The store name is now a single English string across all locales (the
+> "Homepage Blocker" keyword must stay English for store search). It lives in
+> `_locales/*/messages.json` as `extName` and is identical in every locale.
 
 ## Short description (max 132 chars)
 
@@ -32,20 +36,11 @@ Block the YouTube homepage feed and redirect it to any URL. Stop endless scrolli
 | Arabic   | `_locales/ar` |
 | Hindi    | `_locales/hi` |
 
-## Approved titles (in `_locales/*/messages.json` as `extName`)
+## Title (in `_locales/*/messages.json` as `extName`)
 
-| Locale | Title |
-| ------ | ----- |
-| en    | YouTube Home Blocker — Focus on Your Tasks |
-| ru    | YouTube Home Blocker — фокусируйся на задачах |
-| de    | YouTube Home Blocker — Konzentriere dich auf deine Aufgaben |
-| es    | YouTube Home Blocker — Concéntrate en tus tareas |
-| it    | YouTube Home Blocker — Concentrati sui tuoi compiti |
-| pt_BR | YouTube Home Blocker — Concentre-se nas suas tarefas |
-| pt_PT | YouTube Home Blocker — Concentre-se nas suas tarefas |
-| zh_CN | YouTube 首页拦截器 — 专注于你的任务 |
-| ar    | YouTube Home Blocker — ركّز على مهامك |
-| hi    | YouTube Home Blocker — अपने कामों पर ध्यान दें |
+Single English string in every locale:
+
+`YouTube Homepage Blocker — Redirect & Focus`
 
 ## Full description (paste per-language in the Developer Dashboard)
 

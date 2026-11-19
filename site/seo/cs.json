@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Jak zablokovat domovskou stránku YouTube",
+      "title": "Jak zablokovat feed domovské stránky YouTube (zdarma, průvodce 2026)",
+      "desc": "Bezplatný způsob, jak za 20 sekund zablokovat feed domovské stránky YouTube: přesměrujte ji na libovolnou stránku, aby se feed nikdy nenačetl — a přitom vyhledávání, videa i odběry fungují dál.",
+      "keywords": "jak zablokovat domovskou stránku youtube, zablokovat domovský feed youtube, odstranit domovskou stránku youtube, vypnout feed youtube, skrýt doporučení youtube, zastavit domovskou stránku youtube, přesměrovat youtube",
+      "h1": "Jak zablokovat feed domovské stránky YouTube",
+      "standfirst": "Feed domovské stránky je největší žrout času na YouTube. Tady je nejrychlejší způsob, jak se ho nadobro zbavit — aniž byste rozbili vyhledávání, videa nebo odběry.",
+      "body": [
+        { "t": "p", "html": "Otevřete YouTube, abyste udělali jednu věc, a feed domovské stránky vám místo toho naservíruje celou stěnu doporučení. O dvacet minut později už si nevzpomenete, proč jste sem vlastně přišli. Dobrá zpráva: s feedem nemusíte bojovat silou vůle — můžete mu jednoduše zabránit, aby se vůbec načetl." },
+        { "t": "h2", "text": "Nejrychlejší metoda: přesměrujte domovskou stránku" },
+        { "t": "p", "html": "Většina rozšíření pro soustředění <em>skryje</em> feed až poté, co se stránka načte, takže se na zlomek sekundy stejně vykreslí a pořád vás může lákat. Čistší přístup je přesměrovat domovskou stránku úplně jinam, aby vás <code>youtube.com</code> zavedl na stránku, kterou opravdu chcete. Přesně to <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> dělá — bezplatné rozšíření pro Chrome s otevřeným zdrojovým kódem, které přesměruje domovskou stránku v okamžiku, kdy se otevře, dřív než se feed vykreslí." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Krok za krokem" },
+        { "t": "ul", "items": [
+          "<strong>Nainstalujte rozšíření.</strong> Přidejte <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> z Chrome Web Store. Ikona se objeví na vaší liště nástrojů.",
+          "<strong>Zvolte si cíl.</strong> Klikněte na ikonu a napište adresu URL, kterou byste raději viděli — svůj seznam úkolů, kalendář, nástěnku nebo prázdnou kartu. Výchozí je zobrazení Todoist Dnes.",
+          "<strong>Otevřete YouTube.</strong> Zadejte <code>youtube.com</code> a místo feedu přistanete na své stránce. To je celé."
+        ] },
+        { "t": "h2", "text": "Proč je přesměrování lepší než skrývání feedu" },
+        { "t": "ul", "items": [
+          "<strong>Žádný záblesk doporučení.</strong> Přesměrování běží na úrovni <code>document_start</code>, dřív než se feed vykreslí — není tu nic, co by vám padlo do oka.",
+          "<strong>Nic dalšího se nerozbije.</strong> Přesměruje se pouze přesná domovská stránka. Vyhledávání, stránky videí, odběry a historie zůstávají nedotčené.",
+          "<strong>Není potřeba žádná síla vůle.</strong> Neodoláváte feedu, který je přímo před vámi — on prostě není."
+        ] },
+        { "t": "h2", "text": "Co dál funguje" },
+        { "t": "p", "html": "Tohle je skalpel, ne palice. Po instalaci všechno tohle funguje přesně jako předtím:" },
+        { "t": "ul", "items": [
+          "Vyhledávání a každý jeho výsledek",
+          "Jednotlivé stránky videí a přehrávání (včetně přímých odkazů, které vám lidé posílají)",
+          "Odběry, playlisty, historie a kanály"
+        ] },
+        { "t": "h2", "text": "Další způsoby, jak ji zablokovat" },
+        { "t": "p", "html": "Můžete také použít rozšíření skrývající feed, které odstraní prvky domovské stránky poté, co se stránka načte. Ta vám dávají podrobnou kontrolu nad celým YouTube, ale nechají feed nejprve vykreslit. Pokud jste už nějaké používali, tady je srovnání s přesměrovacím přístupem v <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">průvodci alternativou k Unhook</a>." }
+      ],
+      "faqH2": "Blokování domovské stránky YouTube",
+      "faq": [
+        { "q": "Jak zablokuji jen domovskou stránku YouTube a nic víc?", "a": "Nainstalujte YouTube Home Blocker. Přesměruje pouze přesnou domovskou stránku (youtube.com) na zvolenou stránku a vyhledávání, stránky videí, odběry i historii nechá fungovat normálně." },
+        { "q": "Existuje bezplatný způsob, jak zablokovat feed YouTube?", "a": "Ano. YouTube Home Blocker je zcela zdarma a s otevřeným zdrojovým kódem. Žádné účty, žádné placené úrovně a žádné sledování — vaše cílová adresa URL se ukládá pouze v úložišti Chrome sync." },
+        { "q": "Zastaví blokování domovské stránky také Shorts a doporučení?", "a": "Odstraní domovský feed, který je hlavním zdrojem nekonečného rolování a personalizovaných doporučení. YouTube uvidíte, jen když záměrně vyhledáváte nebo otevíráte video, takže na domovské stránce nezbude nic, u čeho byste utápěli čas." },
+        { "q": "Bude fungovat v Edge, Brave a dalších prohlížečích na jádře Chromium?", "a": "Ano. Je to rozšíření Manifest V3 vytvořené pro Chrome, které běží v jakémkoli prohlížeči na jádře Chromium, včetně Microsoft Edge, Brave, Arc a Opera." }
+      ],
+      "finalKicker": "Získejte kartu zpět",
+      "finalH2": "Zablokujte feed domovské stránky za 20 sekund."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternativa k Unhook",
+      "title": "Alternativa k Unhook, která přesměruje domovskou stránku YouTube (zdarma)",
+      "desc": "Hledáte alternativu k Unhook? Toto bezplatné rozšíření s otevřeným zdrojovým kódem přesměruje domovskou stránku YouTube úplně jinam místo skrývání prvků feedu — vyhledávání a videa fungují dál.",
+      "keywords": "alternativa k unhook, unhook youtube alternativa, náhrada za unhook, skrýt doporučení youtube, rozšíření pro blokování feedu youtube, youtube bez rozptýlení",
+      "h1": "Alternativa k Unhook, která domovskou stránku přesměruje místo skrývání",
+      "standfirst": "Unhook skrývá části YouTube poté, co se stránka načte. YouTube Home Blocker sundá domovskou stránku ze stolu úplně — feed se nikdy nevykreslí. Tady je, čím se liší a kdy si vybrat kterou.",
+      "body": [
+        { "t": "p", "html": "Unhook je oblíbené rozšíření pro pročištění YouTube: umožňuje skrýt domovský feed, postranní panel, doporučení, Shorts, komentáře a další. Pokud chcete takovouhle podrobnou kontrolu prvek po prvku, je vynikající. Někteří lidé ale chtějí něco jednoduššího — domovskou stránku pryč, všechno ostatní ponechat, nulové nastavování." },
+        { "t": "h2", "text": "Co dělá Unhook" },
+        { "t": "p", "html": "Unhook funguje tak, že skrývá prvky pomocí CSS a skriptů poté, co se stránka YouTube načetla. Dostanete dlouhý seznam přepínačů, kterými zapínáte nebo vypínáte jednotlivé části rozhraní na celém webu." },
+        { "t": "h2", "text": "Co dělá YouTube Home Blocker jinak" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> nic neskrývá. Přesměruje přesnou domovskou stránku na zvolenou stránku — váš seznam úkolů, kalendář nebo prázdnou kartu — v okamžiku, kdy se <code>youtube.com</code> otevře, na úrovni <code>document_start</code>, dřív než se feed vykreslí. Feed domovské stránky se vůbec nenačte a každá další část YouTube zůstává zcela nedotčená." },
+        { "t": "h2", "text": "Srovnání vedle sebe" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Přístup", "Skrývá prvky po načtení", "Přesměruje domovskou stránku před načtením"],
+            ["Domovský feed", "Skrytý (přesto se načte)", "Nikdy se nenačte"],
+            ["Kde přistanete", "Prázdnější domovská stránka YouTube", "Libovolná stránka dle vaší volby"],
+            ["Vyhledávání &amp; videa", "Nedotčené", "Nedotčené"],
+            ["Podrobné skrývání (postranní panel, komentáře, Shorts)", "Ano — mnoho přepínačů", "Ne — záměrně jen domovská stránka"],
+            ["Nastavení", "Spousta možností", "Jedno pole: vaše cílová adresa URL"],
+            ["Sledování", "Žádné", "Žádné"],
+            ["Cena", "Zdarma", "Zdarma"],
+            ["Otevřený zdrojový kód", "Ano", "Ano (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kdy si vybrat kterou" },
+        { "t": "p", "html": "Zvolte <strong>Unhook</strong>, pokud chcete jemnou kontrolu nad mnoha částmi YouTube — skrytí postranního panelu, komentářů, sekce Shorts, závěrečných karet a tak dále, a přitom dál procházet domovskou stránku." },
+        { "t": "p", "html": "Zvolte <strong>YouTube Home Blocker</strong>, pokud je vaším problémem konkrétně feed domovské stránky a raději byste přistáli někde užitečně, než hleděli na osekané YouTube. Je to jediné nastavení, feed se nikdy nevykreslí a nic dalšího se nezmění." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Nastavíte to za 20 sekund" },
+        { "t": "ul", "items": [
+          "Nainstalujte ho z <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Klikněte na ikonu a zadejte, kam vás má domovská stránka poslat.",
+          "Otevřete <code>youtube.com</code> — přistanete na své stránce, ne na feedu. Jste tu poprvé? Podívejte se na <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">průvodce krok za krokem</a>."
+        ] }
+      ],
+      "faqH2": "Přechod z Unhook",
+      "faq": [
+        { "q": "Je YouTube Home Blocker bezplatná alternativa k Unhook?", "a": "Ano. Je zdarma a s otevřeným zdrojovým kódem (MIT), bez účtů a bez sledování. Volí jiný přístup než Unhook: místo skrývání feedu poté, co se načte, přesměruje domovskou stránku pryč, takže se feed nikdy nevykreslí." },
+        { "q": "Umí skrýt postranní panel, komentáře a Shorts jako Unhook?", "a": "Ne — a to záměrně. YouTube Home Blocker přesměruje pouze feed domovské stránky. Pokud potřebujete podrobné skrývání napříč celým YouTube, Unhook se hodí lépe; pokud chcete jen domovskou stránku pryč s nulovým nastavováním, tohle je jednodušší." },
+        { "q": "Můžu spustit obě zároveň?", "a": "Ano. Dělají různé věci a nekolidují spolu: přesměrování se spustí na domovské stránce a Unhook může dál uklízet stránky, které navštívíte." },
+        { "q": "Zpomalí to YouTube?", "a": "Ne. Je to pár kilobajtů prostého JavaScriptu bez procesu na pozadí a přesměrování proběhne dřív, než se stránka vykreslí." }
+      ],
+      "finalKicker": "Jednodušší přístup",
+      "finalH2": "Přeskočte feed. Přistaňte na svých úkolech."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — soustřeďte se na své úkoly"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Zablokujte úvodní kanál YouTube a přesměrujte ho na libovolnou URL. Konec nekonečného scrollování — vyhledávání a videa fungují dál."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Vývojář:"
+  },
+  "ratePrompt": {
+    "message": "Pomáhá vám udržet soustředění?"
+  },
+  "rateCta": {
+    "message": "Ohodnotit ★"
   }
 }

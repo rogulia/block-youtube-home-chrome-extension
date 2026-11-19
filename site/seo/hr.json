@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Kako blokirati YouTube početnu stranicu",
+      "title": "Kako blokirati YouTube početni feed (besplatno, vodič 2026.)",
+      "desc": "Besplatan način u 20 sekundi da blokirate YouTube početni feed: preusmjerite ga na bilo koju stranicu koju odaberete pa se feed nikada ne učita — dok pretraga, videozapisi i pretplate i dalje rade.",
+      "keywords": "kako blokirati youtube početnu stranicu, blokiraj youtube početni feed, ukloni youtube početnu stranicu, zaustavi youtube početni feed, isključi youtube feed, sakrij youtube preporuke",
+      "h1": "Kako blokirati YouTube početni feed",
+      "standfirst": "Početni feed najveći je gubitnik vremena na YouTubeu. Ovo je najbrži način da ga se zauvijek riješite — bez narušavanja pretrage, videozapisa ili pretplata.",
+      "body": [
+        { "t": "p", "html": "Otvorite YouTube da obavite jednu stvar, a početni feed vam umjesto toga pruži zid preporuka. Dvadeset minuta kasnije zaboravili ste zašto ste uopće došli. Dobra vijest: feed ne morate pobjeđivati snagom volje — možete ga spriječiti da se uopće učita." },
+        { "t": "h2", "text": "Najbrža metoda: preusmjerite početnu stranicu" },
+        { "t": "p", "html": "Većina proširenja za fokus <em>skriva</em> feed nakon što se stranica učita, pa se on ipak nakratko prikaže i i dalje vas može namamiti. Čistiji pristup jest preusmjeriti početnu stranicu u potpunosti, tako da vas <code>youtube.com</code> odvede na stranicu koju stvarno želite. Upravo to radi <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — besplatno Chrome proširenje otvorenog koda koje preusmjerava početnu stranicu u trenutku kad se otvori, prije nego što se feed prikaže." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Korak po korak" },
+        { "t": "ul", "items": [
+          "<strong>Instalirajte proširenje.</strong> Dodajte <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> iz Chrome Web Storea. Ikona se pojavljuje na vašoj alatnoj traci.",
+          "<strong>Odaberite odredište.</strong> Kliknite ikonu i upišite URL koji biste radije vidjeli — svoj popis zadataka, kalendar, nadzornu ploču ili praznu karticu. Zadano je vaš Todoist Today prikaz.",
+          "<strong>Otvorite YouTube.</strong> Otiđite na <code>youtube.com</code> i dočekuje vas vaša stranica umjesto feeda. To je sve."
+        ] },
+        { "t": "h2", "text": "Zašto je preusmjeravanje bolje od skrivanja feeda" },
+        { "t": "ul", "items": [
+          "<strong>Bez bljeska preporuka.</strong> Preusmjeravanje se izvršava na <code>document_start</code>, prije nego što se feed iscrta — nema ničega što bi vam privuklo pogled.",
+          "<strong>Ništa se drugo ne kvari.</strong> Preusmjerava se samo točno određena početna stranica. Pretraga, stranice videozapisa, pretplate i povijest ostaju netaknuti.",
+          "<strong>Nije potrebna snaga volje.</strong> Ne odolijevate feedu koji je tu pred vama — njega jednostavno nema."
+        ] },
+        { "t": "h2", "text": "Što i dalje radi" },
+        { "t": "p", "html": "Ovo je skalpel, a ne malj. Nakon što ga instalirate, sve ovo i dalje radi točno kao i prije:" },
+        { "t": "ul", "items": [
+          "Pretraga i svaki rezultat",
+          "Pojedinačne stranice videozapisa i gledanja (uključujući izravne poveznice koje vam ljudi pošalju)",
+          "Pretplate, popisi za reprodukciju, povijest i kanali"
+        ] },
+        { "t": "h2", "text": "Drugi načini da ga blokirate" },
+        { "t": "p", "html": "Možete koristiti i proširenje koje skriva feed uklanjajući elemente početne stranice nakon što se ona učita. Ona vam daju detaljnu kontrolu nad cijelim YouTubeom, ali dopuštaju da se feed najprije prikaže. Ako ste već koristili takvo, evo kako se pristup s preusmjeravanjem uspoređuje u <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">vodiču za alternativu Unhooku</a>." }
+      ],
+      "faqH2": "Blokiranje YouTube početne stranice",
+      "faq": [
+        { "q": "Kako blokirati samo YouTube početnu stranicu i ništa drugo?", "a": "Instalirajte YouTube Home Blocker. On preusmjerava samo točno određenu početnu stranicu (youtube.com) na stranicu koju odaberete, a pretragu, stranice videozapisa, pretplate i povijest ostavlja da rade normalno." },
+        { "q": "Postoji li besplatan način da blokiram YouTube feed?", "a": "Da. YouTube Home Blocker potpuno je besplatan i otvorenog koda. Nema računa, nema plaćenih razina ni praćenja — vaš URL za preusmjeravanje pohranjen je samo u Chromeovoj sinkroniziranoj pohrani." },
+        { "q": "Zaustavlja li blokiranje početne stranice i Shorts te preporuke?", "a": "Uklanja početni feed, koji je glavni izvor beskonačnog listanja i personaliziranih preporuka. YouTube vidite samo kad namjerno pretražujete ili otvorite videozapis, pa na početnoj stranici više nema ničega za kompulzivno listanje." },
+        { "q": "Hoće li raditi na Edgeu, Braveu i drugim Chromium preglednicima?", "a": "Da. To je Manifest V3 proširenje izrađeno za Chrome i radi na svakom Chromium pregledniku, uključujući Microsoft Edge, Brave, Arc i Opera." }
+      ],
+      "finalKicker": "Vratite si karticu",
+      "finalH2": "Blokirajte početni feed u 20 sekundi."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternativa Unhooku",
+      "title": "Alternativa Unhooku koja preusmjerava YouTube početnu stranicu (besplatno)",
+      "desc": "Tražite alternativu Unhooku? Ovo besplatno proširenje otvorenog koda u potpunosti preusmjerava YouTube početnu stranicu umjesto da skriva elemente feeda — pretraga i videozapisi i dalje rade.",
+      "keywords": "alternativa unhooku, unhook youtube alternativa, zamjena za unhook, sakrij youtube preporuke, proširenje za blokiranje youtube feeda, youtube bez ometanja",
+      "h1": "Alternativa Unhooku koja preusmjerava početnu stranicu umjesto da je skriva",
+      "standfirst": "Unhook skriva dijelove YouTubea nakon što se stranica učita. YouTube Home Blocker potpuno uklanja početnu stranicu iz igre — feed se nikada ne iscrta. Evo po čemu se razlikuju i kada odabrati koji.",
+      "body": [
+        { "t": "p", "html": "Unhook je popularno proširenje za čišćenje YouTubea: omogućuje vam da sakrijete početni feed, bočnu traku, preporuke, Shorts, komentare i još mnogo toga. Ako želite takvu detaljnu kontrolu, element po element, izvrsno je. No neki ljudi žele nešto jednostavnije — nestalu početnu stranicu, sve ostalo netaknuto, nula konfiguracije." },
+        { "t": "h2", "text": "Što Unhook radi" },
+        { "t": "p", "html": "Unhook radi tako da skriva elemente pomoću CSS-a i skripti nakon što se YouTube stranica učita. Dobivate dugačak popis prekidača za uključivanje ili isključivanje pojedinih dijelova sučelja na cijelom sajtu." },
+        { "t": "h2", "text": "Što YouTube Home Blocker radi drukčije" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ne skriva ništa. Preusmjerava točno određenu početnu stranicu na stranicu koju odaberete — vaš popis zadataka, kalendar ili praznu karticu — u trenutku kad se <code>youtube.com</code> otvori, na <code>document_start</code>, prije nego što se feed iscrta. Početni feed uopće se ne učita, a svaki drugi dio YouTubea ostaje potpuno netaknut." },
+        { "t": "h2", "text": "Jedno uz drugo" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Pristup", "Skriva elemente nakon učitavanja", "Preusmjerava početnu stranicu prije učitavanja"],
+            ["Početni feed", "Skriven (i dalje se učitava)", "Nikada se ne učita"],
+            ["Gdje dolazite", "Gotovo prazna YouTube početna stranica", "Bilo koja stranica po vašem izboru"],
+            ["Pretraga &amp; videozapisi", "Netaknuti", "Netaknuti"],
+            ["Detaljno skrivanje (bočna traka, komentari, Shorts)", "Da — mnogo prekidača", "Ne — samo početna stranica, namjerno"],
+            ["Konfiguracija", "Mnogo opcija", "Jedno polje: vaš URL za preusmjeravanje"],
+            ["Praćenje", "Nema", "Nema"],
+            ["Cijena", "Besplatno", "Besplatno"],
+            ["Otvoreni kod", "Da", "Da (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kada odabrati koji" },
+        { "t": "p", "html": "Odaberite <strong>Unhook</strong> ako želite finu kontrolu nad brojnim dijelovima YouTubea — skrivanje bočne trake, komentara, Shorts police, završnih kartica i tako dalje, uz i dalje pregledavanje početne stranice." },
+        { "t": "p", "html": "Odaberite <strong>YouTube Home Blocker</strong> ako je vaš problem konkretno početni feed i radije biste došli negdje korisno nego gledali osiromašeni YouTube. To je jedna postavka, feed se nikada ne iscrta, i ništa se drugo ne mijenja." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Postavite ga u 20 sekundi" },
+        { "t": "ul", "items": [
+          "Instalirajte ga iz <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Storea</a>.",
+          "Kliknite ikonu i unesite kamo vas početna stranica treba poslati.",
+          "Otvorite <code>youtube.com</code> — dolazite na svoju stranicu, ne na feed. Novi ste u ovome? Pogledajte <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">vodič korak po korak</a>."
+        ] }
+      ],
+      "faqH2": "Prelazak s Unhooka",
+      "faq": [
+        { "q": "Je li YouTube Home Blocker besplatna alternativa Unhooku?", "a": "Da. Besplatan je i otvorenog koda (MIT), bez računa i bez praćenja. Pristupa drukčije od Unhooka: umjesto da skriva feed nakon što se učita, preusmjerava s početne stranice pa se feed nikada ne iscrta." },
+        { "q": "Može li sakriti bočnu traku, komentare i Shorts kao Unhook?", "a": "Ne — i to je namjerno. YouTube Home Blocker samo preusmjerava početni feed. Ako trebate detaljno skrivanje po cijelom YouTubeu, Unhook je bolji izbor; ako samo želite da početna stranica nestane bez ikakve konfiguracije, ovo je jednostavnije." },
+        { "q": "Mogu li koristiti oba istovremeno?", "a": "Da. Rade različite stvari i ne sukobljavaju se: preusmjeravanje se aktivira na početnoj stranici, a Unhook i dalje može urediti stranice koje posjetite." },
+        { "q": "Usporava li YouTube?", "a": "Ne. To je nekoliko kilobajta čistog JavaScripta bez pozadinskog procesa, a preusmjeravanje se izvršava prije nego što se stranica iscrta." }
+      ],
+      "finalKicker": "Jednostavniji pristup",
+      "finalH2": "Preskočite feed. Dođite na svoje zadatke."
+    }
+  ]
+}

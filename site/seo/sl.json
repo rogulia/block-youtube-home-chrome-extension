@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Kako blokirati domačo stran YouTuba",
+      "title": "Kako blokirati vir domače strani YouTuba (brezplačno, vodnik 2026)",
+      "desc": "Brezplačen, 20-sekundni način, da blokirate vir domače strani YouTuba: preusmerite ga na poljubno stran, tako da se vir nikoli ne naloži — medtem ko iskanje, videoposnetki in naročnine še naprej delujejo.",
+      "keywords": "kako blokirati domačo stran youtube, blokiraj domači vir youtube, odstrani domačo stran youtube, ustavi domačo stran youtube, izklopi vir youtube, skrij priporočila youtube",
+      "h1": "Kako blokirati vir domače strani YouTuba",
+      "standfirst": "Vir domače strani je največji požiralec časa na YouTubu. Tukaj je najhitrejši način, da ga dokončno odstranite — ne da bi pokvarili iskanje, videoposnetke ali naročnine.",
+      "body": [
+        { "t": "p", "html": "Odprete YouTube, da bi naredili eno stvar, vir domače strani pa vam namesto tega ponudi zid priporočil. Dvajset minut kasneje ste že pozabili, zakaj ste sploh prišli. Dobra novica: vira vam ni treba premagovati z voljo — lahko preprečite, da bi se sploh naložil." },
+        { "t": "h2", "text": "Najhitrejši način: preusmeritev domače strani" },
+        { "t": "p", "html": "Večina razširitev za osredotočenost vir <em>skrije</em> šele potem, ko se stran naloži, zato se za trenutek izriše in vas še vedno lahko zamika. Čistejši pristop je, da domačo stran v celoti preusmerite drugam, tako da vas <code>youtube.com</code> pripelje na stran, ki jo v resnici želite. Točno to počne <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — brezplačna razširitev za Chrome z odprto kodo, ki domačo stran preusmeri v trenutku, ko se odpre, še preden se vir izriše." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Korak za korakom" },
+        { "t": "ul", "items": [
+          "<strong>Namestite razširitev.</strong> Dodajte <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> iz trgovine Chrome Web Store. Ikona se pojavi v vaši orodni vrstici.",
+          "<strong>Izberite cilj.</strong> Kliknite ikono in vnesite URL, ki bi ga raje videli — vaš seznam opravil, koledar, nadzorno ploščo ali prazen zavihek. Privzeto je to vaš pogled Danes v Todoistu.",
+          "<strong>Odprite YouTube.</strong> Obiščite <code>youtube.com</code> in namesto vira pristanete na svoji strani. To je vse."
+        ] },
+        { "t": "h2", "text": "Zakaj je preusmeritev boljša od skrivanja vira" },
+        { "t": "ul", "items": [
+          "<strong>Brez bliska priporočil.</strong> Preusmeritev se izvede pri <code>document_start</code>, preden se vir izriše — nič ne pritegne vašega pogleda.",
+          "<strong>Nič drugega se ne pokvari.</strong> Preusmeri se samo natančna domača stran. Iskanje, strani za predvajanje, naročnine in zgodovina ostanejo nedotaknjeni.",
+          "<strong>Brez potrebe po volji.</strong> Ne upirate se viru, ki je tam pred vami — preprosto ga ni."
+        ] },
+        { "t": "h2", "text": "Kaj še naprej deluje" },
+        { "t": "p", "html": "To je skalpel, ne kladivo. Ko ga namestite, vse to še naprej deluje natanko tako kot prej:" },
+        { "t": "ul", "items": [
+          "Iskanje in vsak rezultat",
+          "Posamezne strani z videoposnetki in strani za predvajanje (vključno z neposrednimi povezavami, ki vam jih pošljejo)",
+          "Naročnine, seznami predvajanja, zgodovina in kanali"
+        ] },
+        { "t": "h2", "text": "Drugi načini za blokiranje" },
+        { "t": "p", "html": "Uporabite lahko tudi razširitev za skrivanje vira, ki elemente domače strani odstrani po tem, ko se stran naloži. Te vam dajejo natančen nadzor po vsem YouTubu, a viru najprej pustijo, da se izriše. Če ste kdaj tako uporabljali, si oglejte, kako se pristop s preusmeritvijo primerja v <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">vodniku o alternativi Unhook</a>." }
+      ],
+      "faqH2": "Blokiranje domače strani YouTuba",
+      "faq": [
+        { "q": "Kako blokiram samo domačo stran YouTuba in nič drugega?", "a": "Namestite YouTube Home Blocker. Preusmeri samo natančno domačo stran (youtube.com) na stran, ki jo izberete, iskanje, strani z videoposnetki, naročnine in zgodovina pa delujejo normalno naprej." },
+        { "q": "Ali obstaja brezplačen način za blokiranje vira YouTuba?", "a": "Da. YouTube Home Blocker je popolnoma brezplačen in odprtokoden. Ni računov, ni plačljivih paketov in ni sledenja — vaš URL za preusmeritev je shranjen le v sinhroniziranem pomnilniku Chroma." },
+        { "q": "Ali blokiranje domače strani ustavi tudi Shorts in priporočila?", "a": "Odstrani domači vir, ki je glavni vir neskončnega drsenja in personaliziranih priporočil. YouTube vidite le, ko namerno iščete ali odprete videoposnetek, tako da na domači strani ne ostane ničesar, kar bi brezciljno prebirali." },
+        { "q": "Ali bo delovalo v Edgu, Bravu in drugih brskalnikih Chromium?", "a": "Da. Gre za razširitev Manifest V3, izdelano za Chrome, ki deluje v vsakem brskalniku Chromium, vključno z Microsoft Edge, Brave, Arc in Opera." }
+      ],
+      "finalKicker": "Vzemite si zavihek nazaj",
+      "finalH2": "Blokirajte vir domače strani v 20 sekundah."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternativa Unhook",
+      "title": "Alternativa Unhook, ki preusmeri domačo stran YouTuba (brezplačno)",
+      "desc": "Iščete alternativo Unhook? Ta brezplačna odprtokodna razširitev domačo stran YouTuba v celoti preusmeri drugam, namesto da bi skrivala elemente vira — iskanje in videoposnetki še naprej delujejo.",
+      "keywords": "alternativa unhook, unhook youtube alternativa, namesto unhook, skrij priporočila youtube, razširitev za blokiranje vira youtube, youtube brez motenj",
+      "h1": "Alternativa Unhook, ki domačo stran preusmeri, namesto da bi jo skrila",
+      "standfirst": "Unhook dele YouTuba skrije po tem, ko se stran naloži. YouTube Home Blocker domačo stran popolnoma odstrani z mize — vir se nikoli ne izriše. Tukaj je, v čem se razlikujeta in kdaj izbrati katerega.",
+      "body": [
+        { "t": "p", "html": "Unhook je priljubljena razširitev za pospravljanje YouTuba: omogoča vam, da skrijete domači vir, stransko vrstico, priporočila, Shorts, komentarje in še več. Če želite tovrsten natančen nadzor, element za elementom, je odličen. A nekateri želijo nekaj enostavnejšega — domača stran naj izgine, vse drugo naj ostane pri miru, brez vsakršne konfiguracije." },
+        { "t": "h2", "text": "Kaj počne Unhook" },
+        { "t": "p", "html": "Unhook deluje tako, da s CSS in skripti skrije elemente, potem ko se stran YouTuba naloži. Dobite dolg seznam stikal, s katerimi lahko posamezne dele vmesnika vklopite ali izklopite po vsem spletnem mestu." },
+        { "t": "h2", "text": "Kaj YouTube Home Blocker počne drugače" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ne skrije ničesar. Natančno domačo stran preusmeri na stran, ki jo izberete — vaš seznam opravil, koledar ali prazen zavihek — v trenutku, ko se <code>youtube.com</code> odpre, pri <code>document_start</code>, preden se vir izriše. Vir domače strani se sploh ne naloži, vsak drug del YouTuba pa ostane popolnoma nedotaknjen." },
+        { "t": "h2", "text": "Drug ob drugem" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Pristop", "Skrije elemente po nalaganju", "Preusmeri domačo stran pred nalaganjem"],
+            ["Domači vir", "Skrit (se še vedno naloži)", "Nikoli se ne naloži"],
+            ["Kje pristanete", "Skoraj prazna domača stran YouTuba", "Poljubna stran po vaši izbiri"],
+            ["Iskanje &amp; videoposnetki", "Nedotaknjeno", "Nedotaknjeno"],
+            ["Natančno skrivanje (stranska vrstica, komentarji, Shorts)", "Da — veliko stikal", "Ne — samo domača stran, namerno"],
+            ["Konfiguracija", "Veliko možnosti", "Eno polje: vaš URL za preusmeritev"],
+            ["Sledenje", "Nič", "Nič"],
+            ["Cena", "Brezplačno", "Brezplačno"],
+            ["Odprta koda", "Da", "Da (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kdaj izbrati katerega" },
+        { "t": "p", "html": "Izberite <strong>Unhook</strong>, če želite podroben nadzor nad številnimi deli YouTuba — skrivanje stranske vrstice, komentarjev, police Shorts, končnih kartic in tako naprej, medtem ko po domači strani še vedno brskate." },
+        { "t": "p", "html": "Izberite <strong>YouTube Home Blocker</strong>, če je vaša težava prav vir domače strani in bi raje pristali nekje uporabnem, kot pa gledali okrnjen YouTube. Gre za eno samo nastavitev, vir se nikoli ne izriše, in nič drugega se ne spremeni." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Nastavite ga v 20 sekundah" },
+        { "t": "ul", "items": [
+          "Namestite ga iz trgovine <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Kliknite ikono in vnesite, kam naj vas domača stran pošlje.",
+          "Odprite <code>youtube.com</code> — pristanete na svoji strani, ne na viru. Ste novi pri tem? Oglejte si <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">vodnik korak za korakom</a>."
+        ] }
+      ],
+      "faqH2": "Prehod z Unhooka",
+      "faq": [
+        { "q": "Je YouTube Home Blocker brezplačna alternativa Unhooku?", "a": "Da. Je brezplačen in odprtokoden (MIT), brez računov in brez sledenja. Uporablja drugačen pristop kot Unhook: namesto da bi vir skril po nalaganju, domačo stran preusmeri drugam, tako da se vir sploh ne izriše." },
+        { "q": "Ali lahko skrije stransko vrstico, komentarje in Shorts kot Unhook?", "a": "Ne — in to je namerno. YouTube Home Blocker preusmeri samo vir domače strani. Če potrebujete natančno skrivanje po vsem YouTubu, je Unhook boljša izbira; če želite le, da domača stran izgine brez vsakršne konfiguracije, je ta preprostejši." },
+        { "q": "Ali lahko oba uporabljam hkrati?", "a": "Da. Počneta različne stvari in se ne motita: preusmeritev se sproži na domači strani, Unhook pa lahko še naprej pospravi strani, ki jih obiščete." },
+        { "q": "Ali upočasni YouTube?", "a": "Ne. Gre za nekaj kilobajtov čistega JavaScripta brez procesa v ozadju, preusmeritev pa se izvede, preden se stran izriše." }
+      ],
+      "finalKicker": "Enostavnejši pristop",
+      "finalH2": "Preskočite vir. Pristanite na svojih opravilih."
+    }
+  ]
+}

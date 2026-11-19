@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — concentrează-te pe sarcinile tale"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Blochează feedul paginii principale YouTube, redirecționează-l către orice URL. Gata cu scrollul nesfârșit — căutare și video merg."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Dezvoltator:"
+  },
+  "ratePrompt": {
+    "message": "Te ajută să rămâi concentrat?"
+  },
+  "rateCta": {
+    "message": "Evaluează ★"
   }
 }

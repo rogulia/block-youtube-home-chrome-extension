@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Cum blochezi pagina principală YouTube",
+      "title": "Cum Blochezi Feedul Paginii Principale YouTube (Gratuit, Ghid 2026)",
+      "desc": "O metodă gratuită, de 20 de secunde, prin care blochezi feedul paginii principale YouTube: îl redirecționezi către orice pagină alegi, astfel încât feedul să nu se mai încarce niciodată — iar căutarea, videoclipurile și abonamentele continuă să funcționeze.",
+      "keywords": "cum blochezi pagina principală youtube, blochează feedul youtube, elimină pagina principală youtube, dezactivează feedul youtube, ascunde recomandările youtube, redirecționează pagina principală youtube",
+      "h1": "Cum blochezi feedul paginii principale YouTube",
+      "standfirst": "Feedul paginii principale este cea mai mare capcană de timp de pe YouTube. Iată cea mai rapidă metodă de a-l elimina definitiv — fără să strici căutarea, videoclipurile sau abonamentele.",
+      "body": [
+        { "t": "p", "html": "Deschizi YouTube ca să faci un singur lucru, iar feedul paginii principale îți servește în schimb un zid de recomandări. Douăzeci de minute mai târziu ai uitat deja de ce ai intrat. Vestea bună: nu trebuie să lupți cu feedul folosind voința — poți face să nu se mai încarce deloc." },
+        { "t": "h2", "text": "Metoda cea mai rapidă: redirecționează pagina principală" },
+        { "t": "p", "html": "Majoritatea extensiilor de concentrare <em>ascund</em> feedul după ce pagina se încarcă, așa că el tot se afișează pentru o fracțiune de secundă și te poate tenta în continuare. O abordare mai curată este să redirecționezi pagina principală în întregime, astfel încât <code>youtube.com</code> să te ducă pe o pagină pe care chiar o vrei. Exact asta face <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — o extensie Chrome gratuită și open-source care redirecționează pagina principală în clipa în care se deschide, înainte ca feedul să fie afișat." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Pas cu pas" },
+        { "t": "ul", "items": [
+          "<strong>Instalează extensia.</strong> Adaugă <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> din Chrome Web Store. Pictograma apare în bara de instrumente.",
+          "<strong>Alege o destinație.</strong> Apasă pe pictogramă și introdu URL-ul pe care ai prefera să-l vezi — lista ta de sarcini, calendarul, un tablou de bord sau o filă goală. Implicit este vizualizarea Astăzi din Todoist.",
+          "<strong>Deschide YouTube.</strong> Intră pe <code>youtube.com</code> și ajungi pe pagina ta în loc de feed. Asta e tot."
+        ] },
+        { "t": "h2", "text": "De ce redirecționarea bate ascunderea feedului" },
+        { "t": "ul", "items": [
+          "<strong>Fără sclipiri de recomandări.</strong> Redirecționarea rulează la <code>document_start</code>, înainte ca feedul să fie desenat — nu există nimic care să-ți atragă privirea.",
+          "<strong>Nimic altceva nu se strică.</strong> Doar pagina principală exactă este redirecționată. Căutarea, paginile video, abonamentele și istoricul rămân neatinse.",
+          "<strong>Fără voință necesară.</strong> Nu te opui unui feed care e chiar acolo — pur și simplu nu e acolo."
+        ] },
+        { "t": "h2", "text": "Ce continuă să funcționeze" },
+        { "t": "p", "html": "Este un bisturiu, nu un baros. După ce îl instalezi, toate acestea funcționează exact ca înainte:" },
+        { "t": "ul", "items": [
+          "Căutarea și fiecare rezultat",
+          "Paginile individuale de videoclip și de vizionare (inclusiv linkurile directe pe care ți le trimit alții)",
+          "Abonamentele, playlisturile, istoricul și canalele"
+        ] },
+        { "t": "h2", "text": "Alte moduri de a-l bloca" },
+        { "t": "p", "html": "Poți folosi și o extensie care ascunde feedul, eliminând elemente de pe pagina principală după ce aceasta se încarcă. Acelea îți oferă un control granular pe tot YouTube, dar lasă feedul să fie afișat mai întâi. Dacă ai folosit una înainte, iată cum se compară abordarea prin redirecționare în <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">ghidul de alternativă la Unhook</a>." }
+      ],
+      "faqH2": "Blocarea paginii principale YouTube",
+      "faq": [
+        { "q": "Cum blochez doar pagina principală YouTube și nimic altceva?", "a": "Instalează YouTube Home Blocker. Redirecționează doar pagina principală exactă (youtube.com) către o pagină aleasă de tine și lasă căutarea, paginile video, abonamentele și istoricul să funcționeze normal." },
+        { "q": "Există o metodă gratuită de a bloca feedul YouTube?", "a": "Da. YouTube Home Blocker este complet gratuit și open-source. Nu există conturi, planuri plătite sau urmărire — URL-ul tău de redirecționare este stocat doar în Chrome sync." },
+        { "q": "Blocarea paginii principale oprește și Shorts-urile și recomandările?", "a": "Elimină feedul principal, care este sursa principală a derulării nesfârșite și a recomandărilor personalizate. Vezi YouTube doar când cauți sau deschizi în mod deliberat un videoclip, așa că nu mai rămâne nimic de derulat compulsiv pe pagina principală." },
+        { "q": "Va funcționa pe Edge, Brave și alte browsere Chromium?", "a": "Da. Este o extensie Manifest V3 creată pentru Chrome și rulează pe orice browser Chromium, inclusiv Microsoft Edge, Brave, Arc și Opera." }
+      ],
+      "finalKicker": "Recuperează-ți fila",
+      "finalH2": "Blochează feedul paginii principale în 20 de secunde."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternativă la Unhook",
+      "title": "Alternativă la Unhook Care Redirecționează Pagina Principală YouTube (Gratuit)",
+      "desc": "Cauți o alternativă la Unhook? Această extensie gratuită și open-source redirecționează pagina principală YouTube în întregime, în loc să ascundă elemente din feed — căutarea și videoclipurile continuă să funcționeze.",
+      "keywords": "alternativă unhook, alternativă la unhook youtube, înlocuitor unhook, ascunde recomandările youtube, extensie blocare feed youtube, youtube fără distrageri",
+      "h1": "O alternativă la Unhook care redirecționează pagina principală în loc să o ascundă",
+      "standfirst": "Unhook ascunde părți din YouTube după ce pagina se încarcă. YouTube Home Blocker scoate pagina principală din ecuație complet — feedul nu se afișează niciodată. Iată prin ce diferă și când să alegi fiecare.",
+      "body": [
+        { "t": "p", "html": "Unhook este o extensie populară pentru a face curat pe YouTube: îți permite să ascunzi feedul principal, bara laterală, recomandările, Shorts-urile, comentariile și altele. Dacă vrei acest tip de control granular, element cu element, este excelentă. Dar unii oameni vor ceva mai simplu — pagina principală dispărută, restul lăsat în pace, zero configurare." },
+        { "t": "h2", "text": "Ce face Unhook" },
+        { "t": "p", "html": "Unhook funcționează ascunzând elemente cu CSS și scripturi după ce o pagină YouTube s-a încărcat. Primești o listă lungă de comutatoare pentru a activa sau dezactiva bucăți individuale din interfață pe tot site-ul." },
+        { "t": "h2", "text": "Ce face YouTube Home Blocker diferit" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> nu ascunde nimic. Redirecționează pagina principală exactă către o pagină aleasă de tine — lista ta de sarcini, calendarul sau o filă goală — în clipa în care <code>youtube.com</code> se deschide, la <code>document_start</code>, înainte ca feedul să fie afișat. Feedul paginii principale nu se încarcă deloc, iar orice altă parte a YouTube rămâne complet neatinsă." },
+        { "t": "h2", "text": "Comparație directă" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Abordare", "Ascunde elemente după încărcare", "Redirecționează pagina principală înainte de încărcare"],
+            ["Feed principal", "Ascuns (tot se încarcă)", "Nu se încarcă niciodată"],
+            ["Unde ajungi", "Pagină principală YouTube aproape goală", "Orice pagină alegi"],
+            ["Căutare &amp; videoclipuri", "Neatinse", "Neatinse"],
+            ["Ascundere granulară (bară laterală, comentarii, Shorts)", "Da — multe comutatoare", "Nu — doar pagina principală, prin design"],
+            ["Configurare", "Multe opțiuni", "Un singur câmp: URL-ul tău de redirecționare"],
+            ["Urmărire", "Niciuna", "Niciuna"],
+            ["Preț", "Gratuit", "Gratuit"],
+            ["Open source", "Da", "Da (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Când să alegi fiecare" },
+        { "t": "p", "html": "Alege <strong>Unhook</strong> dacă vrei un control fin asupra multor părți din YouTube — să ascunzi bara laterală, comentariile, raftul de Shorts, cardurile finale și așa mai departe, în timp ce încă navighezi pe pagina principală." },
+        { "t": "p", "html": "Alege <strong>YouTube Home Blocker</strong> dacă problema ta este în mod specific feedul paginii principale și ai prefera să ajungi undeva util decât să te uiți la un YouTube ciopârțit. Este o singură setare, feedul nu se afișează niciodată, iar nimic altceva nu se schimbă." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Configurează-l în 20 de secunde" },
+        { "t": "ul", "items": [
+          "Instalează-l din <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Apasă pe pictogramă și introdu unde ar trebui să te trimită pagina principală.",
+          "Deschide <code>youtube.com</code> — ajungi pe pagina ta, nu pe feed. Ești nou la asta? Vezi <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">ghidul pas cu pas</a>."
+        ] }
+      ],
+      "faqH2": "Trecerea de la Unhook",
+      "faq": [
+        { "q": "Este YouTube Home Blocker o alternativă gratuită la Unhook?", "a": "Da. Este gratuit și open-source (MIT), fără conturi și fără urmărire. Are o abordare diferită de Unhook: în loc să ascundă feedul după ce se încarcă, redirecționează pagina principală astfel încât feedul să nu se afișeze niciodată." },
+        { "q": "Poate ascunde bara laterală, comentariile și Shorts-urile ca Unhook?", "a": "Nu — și asta e intenționat. YouTube Home Blocker redirecționează doar feedul paginii principale. Dacă ai nevoie de ascundere granulară pe tot YouTube, Unhook se potrivește mai bine; dacă vrei doar pagina principală dispărută, fără configurare, acesta este mai simplu." },
+        { "q": "Le pot rula pe amândouă în același timp?", "a": "Da. Fac lucruri diferite și nu intră în conflict: redirecționarea se declanșează pe pagina principală, iar Unhook poate în continuare să facă ordine pe paginile pe care le vizitezi." },
+        { "q": "Încetinește YouTube?", "a": "Nu. Sunt câțiva kilobiți de JavaScript simplu, fără proces în fundal, iar redirecționarea rulează înainte ca pagina să fie randată." }
+      ],
+      "finalKicker": "O abordare mai simplă",
+      "finalH2": "Sari peste feed. Ajungi la sarcinile tale."
+    }
+  ]
+}

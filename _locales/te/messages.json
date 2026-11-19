@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — మీ పనులపై దృష్టి పెట్టండి"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "YouTube హోమ్ ఫీడ్‌ను బ్లాక్ చేసి, ఏదైనా URLకి మళ్లించండి. అంతులేని స్క్రోలింగ్‌ను ఆపండి — శోధన మరియు వీడియోలు యథావిధిగా పనిచేస్తాయి."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "డెవలపర్:"
+  },
+  "ratePrompt": {
+    "message": "ఏకాగ్రత నిలుపుకోవడంలో సహాయపడుతోందా?"
+  },
+  "rateCta": {
+    "message": "రేట్ చేయండి ★"
   }
 }

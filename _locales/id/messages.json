@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — fokus pada tugas Anda"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Blokir feed beranda YouTube dan alihkan ke URL mana pun. Hentikan scroll tanpa henti — penelusuran dan video tetap berfungsi."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Pengembang:"
+  },
+  "ratePrompt": {
+    "message": "Membantu Anda tetap fokus?"
+  },
+  "rateCta": {
+    "message": "Beri nilai ★"
   }
 }

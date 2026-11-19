@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube 홈 차단기 — 할 일에 집중하세요"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "YouTube 홈 피드를 차단하고 원하는 URL로 리디렉션하세요. 끝없는 스크롤을 멈추세요 — 검색과 동영상은 그대로 작동합니다."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "개발자:"
+  },
+  "ratePrompt": {
+    "message": "집중에 도움이 되나요?"
+  },
+  "rateCta": {
+    "message": "평가하기 ★"
   }
 }

@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — روی کارهایتان تمرکز کنید"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "فید صفحه اصلی یوتیوب را مسدود و به هر URL هدایت کنید. پایان اسکرول بی‌پایان — جستجو و ویدیوها کار می‌کنند."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "توسعه‌دهنده:"
+  },
+  "ratePrompt": {
+    "message": "به تمرکزت کمک می‌کند؟"
+  },
+  "rateCta": {
+    "message": "امتیاز بده ★"
   }
 }

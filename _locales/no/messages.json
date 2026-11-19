@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — fokusér på oppgavene dine"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Blokker YouTubes startside-feed og omdiriger den til en vilkårlig URL. Stopp endeløs skrolling — søk og videoer virker."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Utvikler:"
+  },
+  "ratePrompt": {
+    "message": "Hjelper det deg å holde fokus?"
+  },
+  "rateCta": {
+    "message": "Vurder ★"
   }
 }

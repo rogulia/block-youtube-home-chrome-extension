@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — keskity tehtäviisi"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Estä YouTuben etusivun syöte ja ohjaa se mihin tahansa URL-osoitteeseen. Lopeta loputon selaus — haku ja videot toimivat."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Kehittäjä:"
+  },
+  "ratePrompt": {
+    "message": "Auttaako se keskittymään?"
+  },
+  "rateCta": {
+    "message": "Arvioi ★"
   }
 }

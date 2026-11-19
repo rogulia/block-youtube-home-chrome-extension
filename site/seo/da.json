@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Sådan blokerer du YouTubes forside",
+      "title": "Sådan blokerer du YouTubes forsidefeed (gratis, guide 2026)",
+      "desc": "En gratis metode på 20 sekunder til at blokere YouTubes forsidefeed: omdirigér det til en side, du selv vælger, så feedet aldrig indlæses — mens søgning, videoer og abonnementer stadig fungerer.",
+      "keywords": "bloker youtube forside, fjern youtube forsidefeed, stop youtube forside, slå youtube feed fra, skjul youtube anbefalinger, hvordan blokerer man youtube forside",
+      "h1": "Sådan blokerer du YouTubes forsidefeed",
+      "standfirst": "Forsidefeedet er den største tidsrøver på YouTube. Her er den hurtigste måde at fjerne det for altid — uden at ødelægge søgning, videoer eller abonnementer.",
+      "body": [
+        { "t": "p", "html": "Du åbner YouTube for at gøre én ting, og forsidefeedet giver dig i stedet en mur af anbefalinger. Tyve minutter senere har du glemt, hvorfor du kom. Den gode nyhed: du behøver ikke bekæmpe feedet med viljestyrke — du kan forhindre det i overhovedet at indlæse." },
+        { "t": "h2", "text": "Den hurtigste metode: omdirigér forsiden" },
+        { "t": "p", "html": "De fleste fokus-udvidelser <em>skjuler</em> feedet, efter siden er indlæst, så det stadig gengives et kort øjeblik og stadig kan friste dig. En renere tilgang er at omdirigere forsiden helt væk, så <code>youtube.com</code> lander dig på en side, du faktisk vil se. Det er præcis, hvad <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> gør — en gratis Chrome-udvidelse med åben kildekode, der omdirigerer forsiden i det øjeblik, den åbnes, før feedet gengives." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Trin for trin" },
+        { "t": "ul", "items": [
+          "<strong>Installer udvidelsen.</strong> Tilføj <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> fra Chrome Web Store. Ikonet vises i din værktøjslinje.",
+          "<strong>Vælg en destination.</strong> Klik på ikonet og skriv den URL, du hellere vil se — din opgaveliste, kalender, et dashboard eller en tom fane. Standard er din Todoist I dag-visning.",
+          "<strong>Åbn YouTube.</strong> Gå til <code>youtube.com</code>, og du lander på din side i stedet for feedet. Det er hele sagen."
+        ] },
+        { "t": "h2", "text": "Hvorfor omdirigering slår at skjule feedet" },
+        { "t": "ul", "items": [
+          "<strong>Ingen glimt af anbefalinger.</strong> Omdirigeringen kører ved <code>document_start</code>, før feedet tegnes — der er intet, der fanger dit blik.",
+          "<strong>Intet andet går i stykker.</strong> Kun selve forsiden omdirigeres. Søgning, videosider, abonnementer og historik er urørte.",
+          "<strong>Ingen viljestyrke nødvendig.</strong> Du modstår ikke et feed, der er lige der — det er simpelthen ikke der."
+        ] },
+        { "t": "h2", "text": "Hvad der stadig fungerer" },
+        { "t": "p", "html": "Det er en skalpel, ikke en forhammer. Efter du har installeret den, fortsætter alt dette med at fungere præcis som før:" },
+        { "t": "ul", "items": [
+          "Søgning og alle resultater",
+          "Individuelle video- og afspilningssider (inklusive direkte links, folk sender dig)",
+          "Abonnementer, spillelister, historik og kanaler"
+        ] },
+        { "t": "h2", "text": "Andre måder at blokere det på" },
+        { "t": "p", "html": "Du kan også bruge en feed-skjulende udvidelse, der fjerner forsideelementer, efter siden er indlæst. Dem giver dig detaljeret kontrol overalt på YouTube, men lader feedet gengives først. Hvis du har brugt sådan en før, kan du se, hvordan omdirigeringstilgangen står i sammenligning i <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook-alternativguiden</a>." }
+      ],
+      "faqH2": "Blokering af YouTubes forside",
+      "faq": [
+        { "q": "Hvordan blokerer jeg kun YouTubes forside og intet andet?", "a": "Installer YouTube Home Blocker. Den omdirigerer kun selve forsiden (youtube.com) til en side, du vælger, og lader søgning, videosider, abonnementer og historik fungere normalt." },
+        { "q": "Findes der en gratis måde at blokere YouTube-feedet på?", "a": "Ja. YouTube Home Blocker er helt gratis og har åben kildekode. Der er ingen konti, ingen betalte niveauer og ingen sporing — din omdirigerings-URL gemmes kun i Chromes sync-lager." },
+        { "q": "Stopper blokering af forsiden også Shorts og anbefalinger?", "a": "Den fjerner forsidefeedet, som er hovedkilden til endeløs scrolling og personlige anbefalinger. Du ser kun YouTube, når du bevidst søger eller åbner en video, så der er intet tilbage at doomscrolle på forsiden." },
+        { "q": "Virker den på Edge, Brave og andre Chromium-browsere?", "a": "Ja. Det er en Manifest V3-udvidelse bygget til Chrome, og den kører på enhver Chromium-browser, herunder Microsoft Edge, Brave, Arc og Opera." }
+      ],
+      "finalKicker": "Tag fanen tilbage",
+      "finalH2": "Bloker forsidefeedet på 20 sekunder."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook-alternativ",
+      "title": "Unhook-alternativ, der omdirigerer YouTubes forside (gratis)",
+      "desc": "Leder du efter et Unhook-alternativ? Denne gratis udvidelse med åben kildekode omdirigerer YouTubes forside helt væk i stedet for at skjule feed-elementer — søgning og videoer fungerer stadig.",
+      "keywords": "unhook alternativ, alternativ til unhook, unhook youtube alternativ, skjul youtube anbefalinger, bloker youtube feed udvidelse, distraktionsfri youtube",
+      "h1": "Et Unhook-alternativ, der omdirigerer forsiden i stedet for at skjule den",
+      "standfirst": "Unhook skjuler dele af YouTube, efter siden er indlæst. YouTube Home Blocker tager forsiden helt af bordet — feedet gengives aldrig. Her er, hvordan de adskiller sig, og hvornår du bør vælge hvad.",
+      "body": [
+        { "t": "p", "html": "Unhook er en populær udvidelse til at rydde op på YouTube: den lader dig skjule forsidefeedet, sidepanelet, anbefalinger, Shorts, kommentarer og meget mere. Vil du have den slags detaljeret kontrol element for element, er den fremragende. Men nogle vil have noget enklere — forsiden væk, alt andet urørt, nul opsætning." },
+        { "t": "h2", "text": "Hvad Unhook gør" },
+        { "t": "p", "html": "Unhook fungerer ved at skjule elementer med CSS og scripts, efter en YouTube-side er indlæst. Du får en lang liste af kontakter til at slå enkelte dele af grænsefladen til eller fra på hele siden." },
+        { "t": "h2", "text": "Hvad YouTube Home Blocker gør anderledes" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> skjuler ikke noget. Den omdirigerer selve forsiden til en side, du vælger — din opgaveliste, kalender eller en tom fane — i det øjeblik <code>youtube.com</code> åbnes, ved <code>document_start</code>, før feedet gengives. Forsidefeedet indlæses aldrig overhovedet, og hver anden del af YouTube forbliver fuldstændig urørt." },
+        { "t": "h2", "text": "Side om side" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Tilgang", "Skjuler elementer efter indlæsning", "Omdirigerer forsiden før indlæsning"],
+            ["Forsidefeed", "Skjult (indlæses stadig)", "Indlæses aldrig"],
+            ["Hvor du lander", "Næsten tom YouTube-forside", "En valgfri side"],
+            ["Søgning &amp; videoer", "Urørt", "Urørt"],
+            ["Detaljeret skjul (sidepanel, kommentarer, Shorts)", "Ja — mange kontakter", "Nej — kun forsiden, med vilje"],
+            ["Konfiguration", "Masser af indstillinger", "Ét felt: din omdirigerings-URL"],
+            ["Sporing", "Ingen", "Ingen"],
+            ["Pris", "Gratis", "Gratis"],
+            ["Åben kildekode", "Ja", "Ja (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Hvornår du bør vælge hvad" },
+        { "t": "p", "html": "Vælg <strong>Unhook</strong>, hvis du vil have finkornet kontrol over mange dele af YouTube — skjule sidepanelet, kommentarer, Shorts-hylden, slutkort og så videre, mens du stadig browser forsiden." },
+        { "t": "p", "html": "Vælg <strong>YouTube Home Blocker</strong>, hvis dit problem specifikt er forsidefeedet, og du hellere vil lande et nyttigt sted end at kigge på et afklædt YouTube. Det er en enkelt indstilling, feedet gengives aldrig, og intet andet ændrer sig." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Sæt det op på 20 sekunder" },
+        { "t": "ul", "items": [
+          "Installer den fra <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Klik på ikonet og indtast, hvor forsiden skal sende dig hen.",
+          "Åbn <code>youtube.com</code> — du lander på din side, ikke feedet. Ny til det her? Se <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">trin for trin-guiden</a>."
+        ] }
+      ],
+      "faqH2": "Skift fra Unhook",
+      "faq": [
+        { "q": "Er YouTube Home Blocker et gratis Unhook-alternativ?", "a": "Ja. Den er gratis og har åben kildekode (MIT), uden konti og uden sporing. Den bruger en anden tilgang end Unhook: i stedet for at skjule feedet efter det indlæses, omdirigerer den forsiden helt væk, så feedet aldrig gengives." },
+        { "q": "Kan den skjule sidepanelet, kommentarer og Shorts ligesom Unhook?", "a": "Nej — og det er med vilje. YouTube Home Blocker omdirigerer kun forsidefeedet. Har du brug for detaljeret skjul overalt på YouTube, er Unhook det bedre valg; vil du bare have forsiden væk uden opsætning, er denne enklere." },
+        { "q": "Kan jeg køre begge samtidig?", "a": "Ja. De gør forskellige ting og er ikke i konflikt: omdirigeringen udløses på forsiden, og Unhook kan stadig rydde op på de sider, du faktisk besøger." },
+        { "q": "Gør den YouTube langsommere?", "a": "Nej. Det er nogle få kilobyte almindelig JavaScript uden nogen baggrundsproces, og omdirigeringen sker, før siden gengives." }
+      ],
+      "finalKicker": "En enklere tilgang",
+      "finalH2": "Spring feedet over. Land på dine opgaver."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Comment bloquer la page d'accueil YouTube",
+      "title": "Comment bloquer le fil d'accueil YouTube (gratuit, guide 2026)",
+      "desc": "Une méthode gratuite en 20 secondes pour bloquer le fil d'accueil YouTube : redirigez-le vers la page de votre choix pour que le fil ne se charge jamais — tandis que la recherche, les vidéos et les abonnements continuent de fonctionner.",
+      "keywords": "bloquer page d'accueil youtube, supprimer fil d'accueil youtube, désactiver fil youtube, masquer recommandations youtube, arrêter page d'accueil youtube, rediriger page d'accueil youtube",
+      "h1": "Comment bloquer le fil d'accueil YouTube",
+      "standfirst": "Le fil d'accueil est le plus grand gouffre à temps de YouTube. Voici la façon la plus rapide de le supprimer pour de bon — sans casser la recherche, les vidéos ni les abonnements.",
+      "body": [
+        { "t": "p", "html": "Vous ouvrez YouTube pour une seule chose, et le fil d'accueil vous tend un mur de recommandations à la place. Vingt minutes plus tard, vous avez oublié pourquoi vous étiez venu. La bonne nouvelle : vous n'avez pas à combattre le fil à la force de la volonté — vous pouvez l'empêcher de se charger." },
+        { "t": "h2", "text": "La méthode la plus rapide : rediriger la page d'accueil" },
+        { "t": "p", "html": "La plupart des extensions de concentration <em>masquent</em> le fil une fois la page chargée, si bien qu'il s'affiche une fraction de seconde et peut encore vous tenter. Une approche plus nette consiste à rediriger entièrement la page d'accueil, pour que <code>youtube.com</code> vous dépose sur une page que vous voulez vraiment voir. C'est exactement ce que fait <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — une extension Chrome gratuite et open-source qui redirige la page d'accueil dès qu'elle s'ouvre, avant que le fil ne s'affiche." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Étape par étape" },
+        { "t": "ul", "items": [
+          "<strong>Installez l'extension.</strong> Ajoutez <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> depuis le Chrome Web Store. L'icône apparaît dans votre barre d'outils.",
+          "<strong>Choisissez une destination.</strong> Cliquez sur l'icône et saisissez l'URL que vous préféreriez voir — votre liste de tâches, votre agenda, un tableau de bord ou un onglet vierge. Par défaut, c'est votre vue Todoist Today.",
+          "<strong>Ouvrez YouTube.</strong> Allez sur <code>youtube.com</code> et vous atterrissez sur votre page au lieu du fil. C'est tout."
+        ] },
+        { "t": "h2", "text": "Pourquoi rediriger vaut mieux que masquer le fil" },
+        { "t": "ul", "items": [
+          "<strong>Aucun éclair de recommandations.</strong> La redirection se déclenche au <code>document_start</code>, avant que le fil ne s'affiche — rien ne vient accrocher votre regard.",
+          "<strong>Rien d'autre ne casse.</strong> Seule la page d'accueil exacte est redirigée. La recherche, les pages de visionnage, les abonnements et l'historique restent intacts.",
+          "<strong>Aucune volonté requise.</strong> Vous ne résistez pas à un fil qui est juste là — il n'est tout simplement pas là."
+        ] },
+        { "t": "h2", "text": "Ce qui fonctionne toujours" },
+        { "t": "p", "html": "C'est un scalpel, pas une masse. Après l'installation, tout ceci continue de fonctionner exactement comme avant :" },
+        { "t": "ul", "items": [
+          "La recherche et chaque résultat",
+          "Les pages de vidéos et de visionnage individuelles (y compris les liens directs qu'on vous envoie)",
+          "Les abonnements, playlists, historique et chaînes"
+        ] },
+        { "t": "h2", "text": "Autres façons de le bloquer" },
+        { "t": "p", "html": "Vous pouvez aussi utiliser une extension qui masque le fil en retirant des éléments de la page d'accueil après son chargement. Ces extensions offrent un contrôle granulaire sur tout YouTube, mais laissent le fil s'afficher d'abord. Si vous en avez déjà utilisé une, voici comment l'approche par redirection se compare dans le <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">guide de l'alternative à Unhook</a>." }
+      ],
+      "faqH2": "Bloquer la page d'accueil YouTube",
+      "faq": [
+        { "q": "Comment bloquer uniquement la page d'accueil YouTube et rien d'autre ?", "a": "Installez YouTube Home Blocker. Il redirige seulement la page d'accueil exacte (youtube.com) vers une page de votre choix, et laisse la recherche, les pages vidéo, les abonnements et l'historique fonctionner normalement." },
+        { "q": "Existe-t-il un moyen gratuit de bloquer le fil YouTube ?", "a": "Oui. YouTube Home Blocker est entièrement gratuit et open source. Pas de comptes, pas d'offres payantes et aucun suivi — votre URL de redirection est stockée uniquement dans le stockage synchronisé de Chrome." },
+        { "q": "Bloquer la page d'accueil arrête-t-il aussi les Shorts et les recommandations ?", "a": "Il supprime le fil d'accueil, principale source du défilement infini et des recommandations personnalisées. Vous ne voyez YouTube que lorsque vous cherchez ou ouvrez une vidéo délibérément, donc il ne reste plus rien à parcourir compulsivement sur la page d'accueil." },
+        { "q": "Fonctionne-t-il sur Edge, Brave et les autres navigateurs Chromium ?", "a": "Oui. C'est une extension Manifest V3 conçue pour Chrome, et elle fonctionne sur tout navigateur Chromium, y compris Microsoft Edge, Brave, Arc et Opera." }
+      ],
+      "finalKicker": "Reprenez l'onglet",
+      "finalH2": "Bloquez le fil d'accueil en 20 secondes."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternative à Unhook",
+      "title": "Alternative à Unhook qui redirige la page d'accueil YouTube (gratuit)",
+      "desc": "Vous cherchez une alternative à Unhook ? Cette extension gratuite et open-source redirige entièrement la page d'accueil YouTube au lieu de masquer les éléments du fil — la recherche et les vidéos continuent de fonctionner.",
+      "keywords": "alternative unhook, alternative à unhook youtube, remplacer unhook, masquer recommandations youtube, extension bloquer fil youtube, youtube sans distraction",
+      "h1": "Une alternative à Unhook qui redirige la page d'accueil au lieu de la masquer",
+      "standfirst": "Unhook masque des parties de YouTube après le chargement de la page. YouTube Home Blocker retire complètement la page d'accueil de l'équation — le fil ne s'affiche jamais. Voici comment ils diffèrent et quand choisir l'un ou l'autre.",
+      "body": [
+        { "t": "p", "html": "Unhook est une extension populaire pour nettoyer YouTube : elle vous permet de masquer le fil d'accueil, la barre latérale, les recommandations, les Shorts, les commentaires et plus encore. Si vous voulez ce genre de contrôle granulaire, élément par élément, c'est excellent. Mais certaines personnes veulent quelque chose de plus simple — la page d'accueil disparue, tout le reste laissé tranquille, zéro configuration." },
+        { "t": "h2", "text": "Ce que fait Unhook" },
+        { "t": "p", "html": "Unhook fonctionne en masquant des éléments avec du CSS et des scripts après le chargement d'une page YouTube. Vous obtenez une longue liste d'interrupteurs pour activer ou désactiver chaque partie de l'interface sur tout le site." },
+        { "t": "h2", "text": "Ce que YouTube Home Blocker fait différemment" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ne masque rien. Il redirige la page d'accueil exacte vers une page de votre choix — votre liste de tâches, votre agenda ou un onglet vierge — à l'instant où <code>youtube.com</code> s'ouvre, au <code>document_start</code>, avant que le fil ne s'affiche. Le fil d'accueil ne se charge pas du tout, et toutes les autres parties de YouTube restent complètement intactes." },
+        { "t": "h2", "text": "Côte à côte" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Approche", "Masque les éléments après chargement", "Redirige la page d'accueil avant chargement"],
+            ["Fil d'accueil", "Masqué (se charge quand même)", "Ne se charge jamais"],
+            ["Où vous atterrissez", "Page d'accueil YouTube quasi vide", "N'importe quelle page de votre choix"],
+            ["Recherche &amp; vidéos", "Intactes", "Intactes"],
+            ["Masquage granulaire (barre latérale, commentaires, Shorts)", "Oui — de nombreux interrupteurs", "Non — page d'accueil seulement, par choix"],
+            ["Configuration", "Beaucoup d'options", "Un seul champ : votre URL de redirection"],
+            ["Suivi", "Aucun", "Aucun"],
+            ["Prix", "Gratuit", "Gratuit"],
+            ["Open source", "Oui", "Oui (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Quand choisir l'un ou l'autre" },
+        { "t": "p", "html": "Choisissez <strong>Unhook</strong> si vous voulez un contrôle fin sur de nombreuses parties de YouTube — masquer la barre latérale, les commentaires, l'étagère Shorts, les cartes de fin, etc., tout en continuant à parcourir la page d'accueil." },
+        { "t": "p", "html": "Choisissez <strong>YouTube Home Blocker</strong> si votre problème, c'est précisément le fil d'accueil et que vous préférez atterrir sur quelque chose d'utile plutôt que de regarder un YouTube dépouillé. C'est un seul réglage, le fil ne s'affiche jamais, et rien d'autre ne change." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Configurez-le en 20 secondes" },
+        { "t": "ul", "items": [
+          "Installez-le depuis le <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Cliquez sur l'icône et indiquez où la page d'accueil doit vous envoyer.",
+          "Ouvrez <code>youtube.com</code> — vous atterrissez sur votre page, pas sur le fil. Nouveau sur le sujet ? Consultez le <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">guide pas à pas</a>."
+        ] }
+      ],
+      "faqH2": "Passer d'Unhook",
+      "faq": [
+        { "q": "YouTube Home Blocker est-il une alternative gratuite à Unhook ?", "a": "Oui. Il est gratuit et open source (MIT), sans comptes ni suivi. Il adopte une approche différente d'Unhook : au lieu de masquer le fil après son chargement, il redirige la page d'accueil pour que le fil ne s'affiche jamais." },
+        { "q": "Peut-il masquer la barre latérale, les commentaires et les Shorts comme Unhook ?", "a": "Non — et c'est délibéré. YouTube Home Blocker redirige uniquement le fil d'accueil. Si vous avez besoin d'un masquage granulaire sur tout YouTube, Unhook convient mieux ; si vous voulez juste faire disparaître la page d'accueil sans aucune configuration, c'est plus simple." },
+        { "q": "Puis-je utiliser les deux en même temps ?", "a": "Oui. Ils font des choses différentes et n'entrent pas en conflit : la redirection s'active sur la page d'accueil, et Unhook peut toujours nettoyer les pages que vous visitez." },
+        { "q": "Est-ce que ça ralentit YouTube ?", "a": "Non. C'est quelques kilo-octets de JavaScript pur sans processus en arrière-plan, et la redirection se déclenche avant l'affichage de la page." }
+      ],
+      "finalKicker": "Une approche plus simple",
+      "finalH2": "Passez le fil. Atterrissez sur vos tâches."
+    }
+  ]
+}

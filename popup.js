@@ -5,6 +5,14 @@ const hint = document.getElementById("hint");
 const enabled = document.getElementById("enabled");
 const toggleLabel = document.getElementById("toggleLabel");
 const stat = document.getElementById("stat");
+const rate = document.getElementById("rate");
+const rateLink = document.getElementById("rateLink");
+const rateClose = document.getElementById("rateClose");
+
+const REVIEW_URL =
+  "https://chromewebstore.google.com/detail/iicjmmpbljanedonobppjkndnhjdflgp/reviews";
+// Ask for a store review only once the extension has clearly earned it.
+const RATE_PROMPT_THRESHOLD = 15;
 
 // Localize static markup via chrome.i18n. Elements carry data-i18n="<key>".
 function applyI18n() {
@@ -79,14 +87,35 @@ chrome.storage.sync.get(
 
 chrome.storage.local.get({ redirectCount: 0 }, (data) => {
   renderCount(data.redirectCount);
+  maybeShowRate(data.redirectCount);
 });
 
 // Keep the counter live if a redirect happens while the popup is open.
 chrome.storage.onChanged.addListener((changes, area) => {
   if (area === "local" && changes.redirectCount) {
     renderCount(changes.redirectCount.newValue);
+    maybeShowRate(changes.redirectCount.newValue);
   }
 });
+
+function maybeShowRate(count) {
+  if (count < RATE_PROMPT_THRESHOLD) return;
+  chrome.storage.local.get({ ratePromptDone: false }, (data) => {
+    if (!data.ratePromptDone) rate.hidden = false;
+  });
+}
+
+function dismissRate() {
+  rate.hidden = true;
+  chrome.storage.local.set({ ratePromptDone: true });
+}
+
+rateLink.addEventListener("click", () => {
+  chrome.tabs.create({ url: REVIEW_URL });
+  dismissRate();
+});
+
+rateClose.addEventListener("click", dismissRate);
 
 enabled.addEventListener("change", () => {
   const isOn = enabled.checked;

@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "YouTube ana sayfası nasıl engellenir",
+      "title": "YouTube Ana Sayfa Akışı Nasıl Engellenir (Ücretsiz, 2026 Rehberi)",
+      "desc": "YouTube ana sayfa akışını engellemenin ücretsiz, 20 saniyelik yolu: onu seçtiğiniz herhangi bir sayfaya yönlendirin, böylece akış hiç yüklenmesin — arama, videolar ve abonelikler çalışmaya devam ederken.",
+      "keywords": "youtube ana sayfası nasıl engellenir, youtube ana sayfa akışını engelle, youtube ana sayfasını kaldır, youtube ana sayfasını durdur, youtube akışını kapat, youtube önerilerini gizle",
+      "h1": "YouTube ana sayfa akışı nasıl engellenir",
+      "standfirst": "Ana sayfa akışı, YouTube'daki en büyük zaman kaybının kaynağıdır. İşte onu kalıcı olarak kaldırmanın en hızlı yolu — arama, videolar veya abonelikleri bozmadan.",
+      "body": [
+        { "t": "p", "html": "YouTube'u tek bir şey yapmak için açarsınız, ama ana sayfa akışı bunun yerine size bir öneri duvarı uzatır. Yirmi dakika sonra neden geldiğinizi bile unutmuşsunuzdur. İyi haber: akışla irade gücüyle savaşmak zorunda değilsiniz — onun hiç yüklenmesini engelleyebilirsiniz." },
+        { "t": "h2", "text": "En hızlı yöntem: ana sayfayı yönlendirin" },
+        { "t": "p", "html": "Çoğu odaklanma uzantısı, sayfa yüklendikten sonra akışı <em>gizler</em>, bu yüzden akış bir anlığına yine de çizilir ve sizi hâlâ cezbedebilir. Daha temiz bir yaklaşım, ana sayfayı tamamen başka bir yere yönlendirmektir; böylece <code>youtube.com</code> sizi gerçekten görmek istediğiniz bir sayfaya düşürür. <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> tam olarak bunu yapar — ana sayfayı açıldığı anda, akış çizilmeden önce yönlendiren, ücretsiz ve açık kaynaklı bir Chrome uzantısı." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Adım adım" },
+        { "t": "ul", "items": [
+          "<strong>Uzantıyı yükleyin.</strong> Chrome Web Store'dan <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a>'ı ekleyin. Simge araç çubuğunuzda belirir.",
+          "<strong>Bir hedef seçin.</strong> Simgeye tıklayın ve görmeyi tercih ettiğiniz URL'yi yazın — görev listeniz, takviminiz, bir kontrol paneli veya boş bir sekme. Varsayılan olarak Todoist Bugün görünümünüze ayarlıdır.",
+          "<strong>YouTube'u açın.</strong> <code>youtube.com</code>'a girin ve akış yerine kendi sayfanıza düşün. Hepsi bu kadar."
+        ] },
+        { "t": "h2", "text": "Yönlendirmek neden akışı gizlemekten iyidir" },
+        { "t": "ul", "items": [
+          "<strong>Bir anlık öneri belirmesi yok.</strong> Yönlendirme <code>document_start</code> anında, akış çizilmeden önce çalışır — gözünüze takılacak hiçbir şey yoktur.",
+          "<strong>Başka hiçbir şey bozulmaz.</strong> Yalnızca ana sayfanın kendisi yönlendirilir. Arama, izleme sayfaları, abonelikler ve geçmiş dokunulmadan kalır.",
+          "<strong>İrade gücü gerekmez.</strong> Tam karşınızda duran bir akışa direnmiyorsunuz — o akış orada bile değil."
+        ] },
+        { "t": "h2", "text": "Hâlâ çalışan ne var" },
+        { "t": "p", "html": "Bu bir balyoz değil, bir neşter. Yükledikten sonra, tüm bunlar tıpkı eskisi gibi çalışmaya devam eder:" },
+        { "t": "ul", "items": [
+          "Arama ve her sonuç",
+          "Tek tek video ve izleme sayfaları (insanların size gönderdiği doğrudan bağlantılar dahil)",
+          "Abonelikler, oynatma listeleri, geçmiş ve kanallar"
+        ] },
+        { "t": "h2", "text": "Onu engellemenin diğer yolları" },
+        { "t": "p", "html": "Sayfa yüklendikten sonra ana sayfa öğelerini kaldıran, akış gizleyen bir uzantı da kullanabilirsiniz. Bunlar YouTube'un tamamında ayrıntılı denetim verir ama akışın önce çizilmesine izin verir. Daha önce böyle bir uzantı kullandıysanız, yönlendirme yaklaşımının nasıl karşılaştırıldığını <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook alternatifi rehberinde</a> görün." }
+      ],
+      "faqH2": "YouTube ana sayfasını engelleme",
+      "faq": [
+        { "q": "Yalnızca YouTube ana sayfasını, başka bir şeyi değil, nasıl engellerim?", "a": "YouTube Home Blocker'ı yükleyin. Yalnızca tam ana sayfayı (youtube.com) seçtiğiniz bir sayfaya yönlendirir ve arama, video sayfaları, abonelikler ve geçmişi normal çalışır halde bırakır." },
+        { "q": "YouTube akışını engellemenin ücretsiz bir yolu var mı?", "a": "Evet. YouTube Home Blocker tamamen ücretsiz ve açık kaynaklıdır. Hesap yok, ücretli katman yok ve izleme yok — yönlendirme URL'niz yalnızca Chrome'un eşitleme deposunda saklanır." },
+        { "q": "Ana sayfayı engellemek Shorts ve önerileri de durdurur mu?", "a": "Sonsuz kaydırmanın ve kişiselleştirilmiş önerilerin ana kaynağı olan ana sayfa akışını kaldırır. YouTube'u yalnızca bilerek arama yaptığınızda veya bir video açtığınızda görürsünüz; böylece ana sayfada kaygıyla kaydıracak hiçbir şey kalmaz." },
+        { "q": "Edge, Brave ve diğer Chromium tarayıcılarında çalışır mı?", "a": "Evet. Chrome için oluşturulmuş bir Manifest V3 uzantısıdır ve Microsoft Edge, Brave, Arc ve Opera dahil herhangi bir Chromium tarayıcısında çalışır." }
+      ],
+      "finalKicker": "Sekmeyi geri kazan",
+      "finalH2": "Ana sayfa akışını 20 saniyede engelleyin."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook alternatifi",
+      "title": "YouTube Ana Sayfasını Yönlendiren Unhook Alternatifi (Ücretsiz)",
+      "desc": "Bir Unhook alternatifi mi arıyorsunuz? Bu ücretsiz, açık kaynaklı uzantı, akış öğelerini gizlemek yerine YouTube ana sayfasını tamamen başka bir yere yönlendirir — arama ve videolar çalışmaya devam eder.",
+      "keywords": "unhook alternatifi, unhook youtube alternatifi, unhook yerine, youtube önerilerini gizle, youtube akış engelleme uzantısı, dikkat dağıtmayan youtube",
+      "h1": "Ana sayfayı gizlemek yerine yönlendiren bir Unhook alternatifi",
+      "standfirst": "Unhook, sayfa yüklendikten sonra YouTube'un bazı bölümlerini gizler. YouTube Home Blocker ise ana sayfayı tamamen devre dışı bırakır — akış hiç çizilmez. İşte aralarındaki fark ve hangisini ne zaman seçmeli.",
+      "body": [
+        { "t": "p", "html": "Unhook, YouTube'u toparlamak için popüler bir uzantıdır: ana sayfa akışını, kenar çubuğunu, önerileri, Shorts'u, yorumları ve daha fazlasını gizlemenize olanak tanır. Bu tür ayrıntılı, öğe öğe denetim istiyorsanız harikadır. Ancak bazı insanlar daha basit bir şey ister — ana sayfa gitsin, geri kalan her şeye dokunulmasın, hiçbir yapılandırma olmasın." },
+        { "t": "h2", "text": "Unhook ne yapar" },
+        { "t": "p", "html": "Unhook, bir YouTube sayfası yüklendikten sonra öğeleri CSS ve betiklerle gizleyerek çalışır. Arayüzün tek tek parçalarını sitenin genelinde açıp kapatmak için uzun bir düğme listesi elde edersiniz." },
+        { "t": "h2", "text": "YouTube Home Blocker neyi farklı yapar" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> hiçbir şey gizlemez. <code>youtube.com</code> açılır açılmaz, <code>document_start</code> anında, akış çizilmeden önce, tam ana sayfayı seçtiğiniz bir sayfaya yönlendirir — görev listeniz, takviminiz veya boş bir sekme. Ana sayfa akışı hiç yüklenmez ve YouTube'un diğer her bölümü tamamen dokunulmadan kalır." },
+        { "t": "h2", "text": "Yan yana" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Yaklaşım", "Yüklemeden sonra öğeleri gizler", "Yüklemeden önce ana sayfayı yönlendirir"],
+            ["Ana sayfa akışı", "Gizli (yine de yüklenir)", "Hiç yüklenmez"],
+            ["Nereye düştüğünüz", "Boşaltılmış YouTube ana sayfası", "Seçtiğiniz herhangi bir sayfa"],
+            ["Arama &amp; videolar", "Dokunulmadan", "Dokunulmadan"],
+            ["Ayrıntılı gizleme (kenar çubuğu, yorumlar, Shorts)", "Evet — birçok düğme", "Hayır — tasarımdan gereği yalnızca ana sayfa"],
+            ["Yapılandırma", "Çok sayıda seçenek", "Tek alan: yönlendirme URL'niz"],
+            ["İzleme", "Yok", "Yok"],
+            ["Fiyat", "Ücretsiz", "Ücretsiz"],
+            ["Açık kaynak", "Evet", "Evet (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Hangisini ne zaman seçmeli" },
+        { "t": "p", "html": "YouTube'un birçok bölümü üzerinde ince ayarlı denetim istiyorsanız <strong>Unhook</strong>'u seçin — ana sayfaya göz atmaya devam ederken kenar çubuğunu, yorumları, Shorts rafını, bitiş kartlarını vb. gizleyin." },
+        { "t": "p", "html": "Sorununuz özellikle ana sayfa akışıysa ve soyulmuş bir YouTube'a bakmaktansa yararlı bir yere düşmeyi tercih ediyorsanız <strong>YouTube Home Blocker</strong>'ı seçin. Tek bir ayardır, akış hiç çizilmez ve başka hiçbir şey değişmez." },
+        { "t": "cta" },
+        { "t": "h2", "text": "20 saniyede kur" },
+        { "t": "ul", "items": [
+          "<a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>'dan yükleyin.",
+          "Simgeye tıklayın ve ana sayfanın sizi nereye göndermesi gerektiğini girin.",
+          "<code>youtube.com</code>'u açın — akışa değil, kendi sayfanıza düşersiniz. Yeni misiniz? <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">Adım adım rehbere</a> bakın."
+        ] }
+      ],
+      "faqH2": "Unhook'tan geçiş",
+      "faq": [
+        { "q": "YouTube Home Blocker ücretsiz bir Unhook alternatifi mi?", "a": "Evet. Ücretsiz ve açık kaynaklıdır (MIT), hesap yok ve izleme yok. Unhook'tan farklı bir yaklaşım benimser: akışı yüklendikten sonra gizlemek yerine, ana sayfayı başka bir yere yönlendirir, böylece akış hiç çizilmez." },
+        { "q": "Unhook gibi kenar çubuğunu, yorumları ve Shorts'u gizleyebilir mi?", "a": "Hayır — ve bu bilinçlidir. YouTube Home Blocker yalnızca ana sayfa akışını yönlendirir. YouTube'un tamamında ayrıntılı gizlemeye ihtiyacınız varsa Unhook daha uygundur; yalnızca ana sayfanın hiçbir yapılandırma olmadan gitmesini istiyorsanız bu daha basittir." },
+        { "q": "İkisini aynı anda çalıştırabilir miyim?", "a": "Evet. Farklı işler yaparlar ve çakışmazlar: yönlendirme ana sayfada tetiklenir, Unhook ise ziyaret ettiğiniz sayfaları hâlâ derleyip toparlayabilir." },
+        { "q": "YouTube'u yavaşlatır mı?", "a": "Hayır. Arka plan işlemi olmayan, birkaç kilobaytlık düz JavaScript'tir ve yönlendirme sayfa çizilmeden önce çalışır." }
+      ],
+      "finalKicker": "Daha basit bir yaklaşım",
+      "finalH2": "Akışı atla. Görevlerine düş."
+    }
+  ]
+}

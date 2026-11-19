@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "如何屏蔽 YouTube 首页",
+      "title": "如何屏蔽 YouTube 首页信息流（免费，2026 指南）",
+      "desc": "一个免费、只需 20 秒的方法屏蔽 YouTube 首页信息流：把它跳转到你选择的任意页面，让信息流永不加载——同时搜索、视频和订阅照常运作。",
+      "keywords": "如何屏蔽 youtube 首页, 屏蔽 youtube 首页信息流, 移除 youtube 首页, 关闭 youtube 首页, 禁用 youtube 信息流, 隐藏 youtube 推荐",
+      "h1": "如何屏蔽 YouTube 首页信息流",
+      "standfirst": "首页信息流是 YouTube 上最耗时间的东西。这是彻底摆脱它的最快方法——同时不破坏搜索、视频或订阅。",
+      "body": [
+        { "t": "p", "html": "你打开 YouTube 本来只想做一件事，首页信息流却甩给你一整墙推荐。二十分钟后，你已经忘了自己为什么进来。好消息是：你不必靠意志力和信息流较劲——你可以让它压根不加载。" },
+        { "t": "h2", "text": "最快的方法：跳转首页" },
+        { "t": "p", "html": "大多数专注类扩展是在页面加载后<em>隐藏</em>信息流，所以它仍会一闪而过，仍然能勾住你。更干净的做法是把首页整个跳转走，让 <code>youtube.com</code> 直接把你带到你真正想要的页面。这正是 <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> 所做的——一款免费开源的 Chrome 扩展，它在首页一打开的瞬间、赶在信息流渲染之前就完成跳转。" },
+        { "t": "cta" },
+        { "t": "h2", "text": "分步操作" },
+        { "t": "ul", "items": [
+          "<strong>安装扩展。</strong>从 Chrome Web Store 添加 <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a>。图标会出现在你的工具栏上。",
+          "<strong>选择目标。</strong>点击图标，输入你更想看到的网址——你的任务清单、日历、仪表盘，或一个空白标签页。默认是你的 Todoist 今天视图。",
+          "<strong>打开 YouTube。</strong>访问 <code>youtube.com</code>，你会进入自己的页面而不是信息流。就这么简单。"
+        ] },
+        { "t": "h2", "text": "为什么跳转胜过隐藏信息流" },
+        { "t": "ul", "items": [
+          "<strong>没有一闪而过的推荐。</strong>跳转在 <code>document_start</code> 阶段运行，赶在信息流绘制之前——没有任何东西能勾住你的目光。",
+          "<strong>其他一切都不会坏。</strong>只有严格意义上的首页会被跳转。搜索、观看页面、订阅和历史记录都毫发无损。",
+          "<strong>无需意志力。</strong>你不是在抵抗一个就在眼前的信息流——它压根就不在那儿。"
+        ] },
+        { "t": "h2", "text": "哪些仍然可用" },
+        { "t": "p", "html": "这是一把手术刀，而非一柄大锤。安装之后，以下这一切都和从前完全一样正常运作：" },
+        { "t": "ul", "items": [
+          "搜索及每一条结果",
+          "单个视频页面和观看页面（包括别人发给你的直链）",
+          "订阅、播放列表、历史记录和频道"
+        ] },
+        { "t": "h2", "text": "屏蔽它的其他方法" },
+        { "t": "p", "html": "你也可以用一款隐藏信息流的扩展，在页面加载后移除首页元素。这类扩展让你对整个 YouTube 进行精细控制，但会先让信息流渲染出来。如果你以前用过，可以在<a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook 替代方案指南</a>里看看跳转方式的对比。" }
+      ],
+      "faqH2": "屏蔽 YouTube 首页",
+      "faq": [
+        { "q": "我如何只屏蔽 YouTube 首页而不影响其他？", "a": "安装 YouTube Home Blocker。它只把严格意义上的首页（youtube.com）跳转到你选择的页面，而让搜索、视频页面、订阅和历史记录照常运作。" },
+        { "q": "有免费的方法屏蔽 YouTube 信息流吗？", "a": "有。YouTube Home Blocker 完全免费且开源。没有账户、没有付费档位、没有追踪——你的跳转网址只存储在 Chrome 的同步存储中。" },
+        { "q": "屏蔽首页是否也会阻止 Shorts 和推荐？", "a": "它移除了首页信息流，那是无限滚动和个性化推荐的主要源头。只有当你主动搜索或打开视频时才会看到 YouTube，因此首页上再也没有可供沉迷刷屏的内容。" },
+        { "q": "它能在 Edge、Brave 和其他 Chromium 浏览器上用吗？", "a": "能。这是一款为 Chrome 打造的 Manifest V3 扩展，可在任何 Chromium 浏览器上运行，包括 Microsoft Edge、Brave、Arc 和 Opera。" }
+      ],
+      "finalKicker": "夺回这个标签页",
+      "finalH2": "20 秒屏蔽首页信息流。"
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook 替代方案",
+      "title": "跳转 YouTube 首页的 Unhook 替代方案（免费）",
+      "desc": "在找 Unhook 的替代方案？这款免费开源的扩展会把 YouTube 首页整个跳转走，而不是隐藏信息流元素——搜索和视频照常可用。",
+      "keywords": "unhook 替代方案, unhook youtube 替代, 替代 unhook, 隐藏 youtube 推荐, youtube 信息流屏蔽扩展, 无干扰 youtube",
+      "h1": "一款跳转首页而非隐藏首页的 Unhook 替代方案",
+      "standfirst": "Unhook 在页面加载后隐藏 YouTube 的部分内容。YouTube Home Blocker 则把首页彻底拿下——信息流从不渲染。下面讲讲它们的区别，以及何时该选哪个。",
+      "body": [
+        { "t": "p", "html": "Unhook 是一款清理 YouTube 的热门扩展：它能让你隐藏首页信息流、侧边栏、推荐、Shorts、评论等等。如果你想要那种逐个元素的精细控制，它非常出色。但有些人想要更简单的东西——首页消失，其余一切原封不动，零配置。" },
+        { "t": "h2", "text": "Unhook 做什么" },
+        { "t": "p", "html": "Unhook 的工作方式是在 YouTube 页面加载之后，用 CSS 和脚本隐藏元素。你会得到一长串开关，用来在整个网站范围内逐一开启或关闭界面的各个部分。" },
+        { "t": "h2", "text": "YouTube Home Blocker 有何不同" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> 不隐藏任何东西。它在 <code>youtube.com</code> 打开的一瞬间、于 <code>document_start</code> 阶段、赶在信息流渲染之前，把严格意义上的首页跳转到你选择的页面——你的任务清单、日历，或一个空白标签页。首页信息流根本不会加载，而 YouTube 的其他每一部分都完全不受影响。" },
+        { "t": "h2", "text": "并排对比" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["方式", "加载后隐藏元素", "加载前跳转首页"],
+            ["首页信息流", "隐藏（仍会加载）", "从不加载"],
+            ["你落到哪里", "空荡荡的 YouTube 首页", "你选择的任意页面"],
+            ["搜索 &amp; 视频", "不受影响", "不受影响"],
+            ["精细隐藏（侧边栏、评论、Shorts）", "可以——众多开关", "不行——按设计只管首页"],
+            ["配置", "大量选项", "一个字段：你的跳转网址"],
+            ["追踪", "无", "无"],
+            ["价格", "免费", "免费"],
+            ["开源", "是", "是（MIT）"]
+          ]
+        },
+        { "t": "h2", "text": "何时该选哪个" },
+        { "t": "p", "html": "如果你想对 YouTube 的许多部分进行精细控制——隐藏侧边栏、评论、Shorts 展架、片尾卡片等等，同时仍然浏览首页——那就选 <strong>Unhook</strong>。" },
+        { "t": "p", "html": "如果你的问题恰恰是首页信息流，而且你宁愿落到一个有用的地方，也不想看一个被剥得精光的 YouTube——那就选 <strong>YouTube Home Blocker</strong>。它只有一个设置，信息流从不渲染，其他一切都不改变。" },
+        { "t": "cta" },
+        { "t": "h2", "text": "20 秒完成设置" },
+        { "t": "ul", "items": [
+          "从 <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a> 安装。",
+          "点击图标，输入首页应该把你送到哪里。",
+          "打开 <code>youtube.com</code>——你会落到自己的页面，而不是信息流。第一次用？看看<a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">分步指南</a>。"
+        ] }
+      ],
+      "faqH2": "从 Unhook 切换过来",
+      "faq": [
+        { "q": "YouTube Home Blocker 是免费的 Unhook 替代方案吗？", "a": "是的。它免费且开源（MIT），没有账户，也没有追踪。它采用了与 Unhook 不同的方式：不是在信息流加载后隐藏它，而是把首页跳转走，让信息流从不渲染。" },
+        { "q": "它能像 Unhook 那样隐藏侧边栏、评论和 Shorts 吗？", "a": "不能——而且这是有意为之。YouTube Home Blocker 只跳转首页信息流。如果你需要对整个 YouTube 进行精细隐藏，Unhook 更合适；如果你只是想让首页消失且零配置，这款更简单。" },
+        { "q": "我能同时运行这两个吗？", "a": "能。它们做的是不同的事，互不冲突：跳转在首页触发，而 Unhook 仍能整理你实际访问的页面。" },
+        { "q": "它会让 YouTube 变慢吗？", "a": "不会。它只是几 KB 的纯 JavaScript，没有后台进程，而且跳转在页面渲染之前就完成了。" }
+      ],
+      "finalKicker": "更简单的方式",
+      "finalH2": "跳过信息流，落到你的任务上。"
+    }
+  ]
+}

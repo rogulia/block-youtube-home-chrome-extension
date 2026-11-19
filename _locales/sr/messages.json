@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — усредсредите се на своје задатке"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Блокирајте почетни фид YouTube-а и преусмерите га на било који URL. Крај бескрајног скроловања — претрага и видео раде."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Програмер:"
+  },
+  "ratePrompt": {
+    "message": "Помаже ли ти да останеш фокусиран?"
+  },
+  "rateCta": {
+    "message": "Оцени ★"
   }
 }

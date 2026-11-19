@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — ركّز على مهامك"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "احظر موجز صفحة YouTube الرئيسية وأعد توجيهه إلى أي رابط. أوقف التمرير اللانهائي وركّز — البحث والفيديوهات تعمل كالمعتاد."
@@ -32,5 +32,11 @@
   },
   "footerDeveloper": {
     "message": "المطوّر:"
+  },
+  "ratePrompt": {
+    "message": "يساعدك على التركيز؟"
+  },
+  "rateCta": {
+    "message": "قيّمه ★"
   }
 }

@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — התמקדו במשימות שלכם"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "חסמו את פיד דף הבית של YouTube והפנו אותו לכל כתובת URL. די לגלילה אינסופית — החיפוש והסרטונים ממשיכים לעבוד."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "מפתח:"
+  },
+  "ratePrompt": {
+    "message": "עוזר לך להישאר ממוקד?"
+  },
+  "rateCta": {
+    "message": "דרג ★"
   }
 }

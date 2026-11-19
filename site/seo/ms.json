@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Cara menyekat laman utama YouTube",
+      "title": "Cara Menyekat Suapan Laman Utama YouTube (Percuma, Panduan 2026)",
+      "desc": "Cara percuma dalam 20 saat untuk menyekat suapan laman utama YouTube: ubah halanya ke mana-mana halaman pilihan anda supaya suapan itu tidak pernah dimuatkan — sementara carian, video dan langganan terus berfungsi.",
+      "keywords": "cara sekat laman utama youtube, sekat suapan youtube, buang laman utama youtube, hentikan laman utama youtube, matikan suapan youtube, sembunyi cadangan youtube, ubah hala laman utama youtube",
+      "h1": "Cara menyekat suapan laman utama YouTube",
+      "standfirst": "Suapan laman utama ialah pembazir masa terbesar di YouTube. Ini cara terpantas untuk membuangnya buat selama-lamanya — tanpa merosakkan carian, video atau langganan.",
+      "body": [
+        { "t": "p", "html": "Anda membuka YouTube untuk melakukan satu perkara, tetapi suapan laman utama menyodorkan anda dinding penuh cadangan sebaliknya. Dua puluh minit kemudian anda sudah terlupa mengapa anda datang. Berita baiknya: anda tidak perlu melawan suapan itu dengan kemahuan semata — anda boleh menghalangnya daripada dimuatkan sama sekali." },
+        { "t": "h2", "text": "Kaedah terpantas: ubah hala laman utama" },
+        { "t": "p", "html": "Kebanyakan sambungan fokus <em>menyembunyikan</em> suapan selepas halaman dimuatkan, jadi ia masih terpapar seketika dan masih boleh menggoda anda. Pendekatan yang lebih kemas ialah mengubah hala laman utama sepenuhnya, supaya <code>youtube.com</code> membawa anda ke halaman yang benar-benar anda mahukan. Itulah tepatnya yang dilakukan oleh <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — sambungan Chrome percuma dan sumber terbuka yang mengubah hala laman utama sebaik sahaja ia dibuka, sebelum suapan sempat dipaparkan." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Langkah demi langkah" },
+        { "t": "ul", "items": [
+          "<strong>Pasang sambungan.</strong> Tambah <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> daripada Chrome Web Store. Ikonnya muncul di bar alat anda.",
+          "<strong>Pilih destinasi.</strong> Klik ikon dan taip URL yang lebih anda mahu lihat — senarai tugasan, kalendar, papan pemuka atau tab kosong anda. Lalainya ialah paparan Todoist Today anda.",
+          "<strong>Buka YouTube.</strong> Layari <code>youtube.com</code> dan anda tiba di halaman anda, bukan suapan. Itu sahaja keseluruhannya."
+        ] },
+        { "t": "h2", "text": "Mengapa mengubah hala lebih baik daripada menyembunyikan suapan" },
+        { "t": "ul", "items": [
+          "<strong>Tiada kilasan cadangan.</strong> Ubah hala berjalan pada <code>document_start</code>, sebelum suapan dilukis — tiada apa-apa untuk menangkap perhatian anda.",
+          "<strong>Tiada apa lagi yang rosak.</strong> Hanya laman utama yang tepat sahaja diubah hala. Carian, halaman tontonan, langganan dan sejarah tidak tersentuh.",
+          "<strong>Tiada kemahuan diperlukan.</strong> Anda tidak menahan diri daripada suapan yang berada betul di depan mata — ia hanya tiada di situ."
+        ] },
+        { "t": "h2", "text": "Apa yang masih berfungsi" },
+        { "t": "p", "html": "Ini pisau bedah, bukan tukul godam. Selepas anda memasangnya, semua ini terus berfungsi sama seperti sebelumnya:" },
+        { "t": "ul", "items": [
+          "Carian dan setiap hasilnya",
+          "Halaman video individu dan tontonan (termasuk pautan terus yang dihantar orang kepada anda)",
+          "Langganan, senarai main, sejarah dan saluran"
+        ] },
+        { "t": "h2", "text": "Cara lain untuk menyekatnya" },
+        { "t": "p", "html": "Anda juga boleh menggunakan sambungan penyembunyi suapan yang membuang elemen laman utama selepas halaman dimuatkan. Yang itu memberi anda kawalan terperinci merentas seluruh YouTube tetapi membiarkan suapan dipaparkan dahulu. Jika anda pernah menggunakannya, inilah perbandingan pendekatan ubah hala dalam <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">panduan alternatif Unhook</a>." }
+      ],
+      "faqH2": "Menyekat laman utama YouTube",
+      "faq": [
+        { "q": "Bagaimana saya menyekat laman utama YouTube sahaja dan tiada apa lagi?", "a": "Pasang YouTube Home Blocker. Ia mengubah hala hanya laman utama yang tepat (youtube.com) ke halaman pilihan anda, dan membiarkan carian, halaman video, langganan dan sejarah terus berfungsi seperti biasa." },
+        { "q": "Adakah cara percuma untuk menyekat suapan YouTube?", "a": "Ya. YouTube Home Blocker sepenuhnya percuma dan sumber terbuka. Tiada akaun, tiada peringkat berbayar dan tiada penjejakan — URL ubah hala anda disimpan hanya dalam storan penyegerakan Chrome." },
+        { "q": "Adakah menyekat laman utama juga menghentikan Shorts dan cadangan?", "a": "Ia membuang suapan utama, iaitu sumber utama tatal tanpa henti dan cadangan diperibadikan. Anda hanya melihat YouTube apabila anda dengan sengaja mencari atau membuka video, jadi tiada apa lagi untuk ditatal tanpa henti di laman utama." },
+        { "q": "Adakah ia berfungsi pada Edge, Brave dan pelayar Chromium lain?", "a": "Ya. Ia sambungan Manifest V3 yang dibina untuk Chrome dan berjalan pada mana-mana pelayar Chromium, termasuk Microsoft Edge, Brave, Arc dan Opera." }
+      ],
+      "finalKicker": "Tuntut semula tab itu",
+      "finalH2": "Sekat suapan laman utama dalam 20 saat."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternatif Unhook",
+      "title": "Alternatif Unhook Yang Mengubah Hala Laman Utama YouTube (Percuma)",
+      "desc": "Mencari alternatif Unhook? Sambungan percuma dan sumber terbuka ini mengubah hala laman utama YouTube sepenuhnya, bukan menyembunyikan elemen suapan — carian dan video terus berfungsi.",
+      "keywords": "alternatif unhook, alternatif unhook youtube, ganti unhook, sembunyi cadangan youtube, sambungan sekat suapan youtube, youtube bebas gangguan, ubah hala laman utama youtube",
+      "h1": "Alternatif Unhook yang mengubah hala laman utama, bukan menyembunyikannya",
+      "standfirst": "Unhook menyembunyikan sebahagian YouTube selepas halaman dimuatkan. YouTube Home Blocker menyingkirkan laman utama sepenuhnya — suapan tidak pernah dipaparkan. Inilah perbezaannya dan bila hendak memilih yang mana.",
+      "body": [
+        { "t": "p", "html": "Unhook ialah sambungan popular untuk mengemaskan YouTube: ia membolehkan anda menyembunyikan suapan utama, bar sisi, cadangan, Shorts, komen dan banyak lagi. Jika anda mahukan kawalan terperinci elemen demi elemen sebegitu, ia sangat baik. Tetapi sesetengah orang mahukan sesuatu yang lebih ringkas — laman utama hilang, segala-galanya lain dibiarkan, tanpa konfigurasi." },
+        { "t": "h2", "text": "Apa yang Unhook lakukan" },
+        { "t": "p", "html": "Unhook berfungsi dengan menyembunyikan elemen menggunakan CSS dan skrip selepas sesuatu halaman YouTube dimuatkan. Anda mendapat senarai panjang togol untuk menghidupkan atau mematikan bahagian antara muka secara individu merentas seluruh laman." },
+        { "t": "h2", "text": "Apa yang YouTube Home Blocker lakukan secara berbeza" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> tidak menyembunyikan apa-apa. Ia mengubah hala laman utama yang tepat ke halaman pilihan anda — senarai tugasan, kalendar atau tab kosong anda — sebaik sahaja <code>youtube.com</code> dibuka, pada <code>document_start</code>, sebelum suapan dipaparkan. Suapan laman utama tidak pernah dimuatkan langsung, dan setiap bahagian lain YouTube dibiarkan tidak tersentuh sepenuhnya." },
+        { "t": "h2", "text": "Perbandingan bersebelahan" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Pendekatan", "Menyembunyikan elemen selepas dimuatkan", "Mengubah hala laman utama sebelum dimuatkan"],
+            ["Suapan utama", "Disembunyikan (masih dimuatkan)", "Tidak pernah dimuatkan"],
+            ["Ke mana anda tiba", "Laman utama YouTube yang hampir kosong", "Mana-mana halaman pilihan anda"],
+            ["Carian &amp; video", "Tidak tersentuh", "Tidak tersentuh"],
+            ["Penyembunyian terperinci (bar sisi, komen, Shorts)", "Ya — banyak togol", "Tidak — laman utama sahaja, memang begitu direka"],
+            ["Konfigurasi", "Banyak pilihan", "Satu medan: URL ubah hala anda"],
+            ["Penjejakan", "Tiada", "Tiada"],
+            ["Harga", "Percuma", "Percuma"],
+            ["Sumber terbuka", "Ya", "Ya (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Bila hendak memilih yang mana" },
+        { "t": "p", "html": "Pilih <strong>Unhook</strong> jika anda mahukan kawalan terperinci ke atas banyak bahagian YouTube — menyembunyikan bar sisi, komen, rak Shorts, kad tamat dan sebagainya, sambil masih melayari laman utama." },
+        { "t": "p", "html": "Pilih <strong>YouTube Home Blocker</strong> jika masalah anda khususnya suapan laman utama dan anda lebih rela tiba di tempat yang berguna daripada memandang YouTube yang dilucutkan. Ia satu tetapan sahaja, suapan tidak pernah dipaparkan, dan tiada apa lagi yang berubah." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Sediakannya dalam 20 saat" },
+        { "t": "ul", "items": [
+          "Pasangnya daripada <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Klik ikon dan masukkan ke mana laman utama patut menghantar anda.",
+          "Buka <code>youtube.com</code> — anda tiba di halaman anda, bukan suapan. Baru dalam hal ini? Lihat <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">panduan langkah demi langkah</a>."
+        ] }
+      ],
+      "faqH2": "Beralih daripada Unhook",
+      "faq": [
+        { "q": "Adakah YouTube Home Blocker alternatif Unhook yang percuma?", "a": "Ya. Ia percuma dan sumber terbuka (MIT), tanpa akaun dan tanpa penjejakan. Ia mengambil pendekatan berbeza daripada Unhook: bukannya menyembunyikan suapan selepas ia dimuatkan, ia mengubah hala laman utama sepenuhnya supaya suapan tidak pernah dipaparkan." },
+        { "q": "Bolehkah ia menyembunyikan bar sisi, komen dan Shorts seperti Unhook?", "a": "Tidak — dan itu memang disengajakan. YouTube Home Blocker hanya mengubah hala suapan laman utama. Jika anda perlukan penyembunyian terperinci merentas seluruh YouTube, Unhook lebih sesuai; jika anda cuma mahu laman utama hilang tanpa konfigurasi, yang ini lebih ringkas." },
+        { "q": "Bolehkah saya menjalankan kedua-duanya serentak?", "a": "Ya. Ia melakukan perkara yang berbeza dan tidak bercanggah: ubah hala berlaku pada laman utama, dan Unhook masih boleh mengemaskan halaman yang anda lawati." },
+        { "q": "Adakah ia melambatkan YouTube?", "a": "Tidak. Ia hanya beberapa kilobait JavaScript biasa tanpa proses latar belakang, dan ubah hala berjalan sebelum halaman dipaparkan." }
+      ],
+      "finalKicker": "Pendekatan yang lebih ringkas",
+      "finalH2": "Langkau suapan. Tiba di tugasan anda."
+    }
+  ]
+}

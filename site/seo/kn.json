@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "YouTube ಮುಖಪುಟ ಫೀಡ್ ಬ್ಲಾಕ್ ಮಾಡುವುದು ಹೇಗೆ",
+      "title": "YouTube ಮುಖಪುಟ ಫೀಡ್ ಬ್ಲಾಕ್ ಮಾಡುವುದು ಹೇಗೆ (ಉಚಿತ, 2026 ಮಾರ್ಗದರ್ಶಿ)",
+      "desc": "YouTube ಮುಖಪುಟ ಫೀಡ್ ಬ್ಲಾಕ್ ಮಾಡುವ ಉಚಿತ 20-ಸೆಕೆಂಡಿನ ವಿಧಾನ: ಅದನ್ನು ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಪುಟಕ್ಕೆ redirect ಮಾಡಿ, ಫೀಡ್ ಎಂದಿಗೂ load ಆಗುವುದೇ ಇಲ್ಲ — ಹುಡುಕಾಟ, ವೀಡಿಯೊ ಮತ್ತು subscriptions ಕೆಲಸ ಮಾಡುತ್ತಲೇ ಇರುತ್ತವೆ.",
+      "keywords": "youtube ಮುಖಪುಟ block ಮಾಡುವುದು ಹೇಗೆ, youtube home feed block, youtube ಮುಖಪುಟ ತೆಗೆದುಹಾಕಿ, youtube ಮುಖಪುಟ ನಿಲ್ಲಿಸಿ, youtube feed disable, youtube ಶಿಫಾರಸುಗಳನ್ನು ಮರೆಮಾಡಿ",
+      "h1": "YouTube ಮುಖಪುಟ ಫೀಡ್ ಬ್ಲಾಕ್ ಮಾಡುವುದು ಹೇಗೆ",
+      "standfirst": "ಮುಖಪುಟ ಫೀಡ್ YouTube ನಲ್ಲಿ ಸಮಯ ನುಂಗುವ ಅತಿದೊಡ್ಡ ಕಳ್ಳ. ಹುಡುಕಾಟ, ವೀಡಿಯೊ ಅಥವಾ subscriptions ಹಾಳು ಮಾಡದೆ ಅದನ್ನು ಶಾಶ್ವತವಾಗಿ ತೆಗೆದುಹಾಕುವ ಅತಿ ವೇಗದ ವಿಧಾನ ಇಲ್ಲಿದೆ.",
+      "body": [
+        { "t": "p", "html": "ನೀವು ಒಂದೇ ಕೆಲಸಕ್ಕಾಗಿ YouTube ತೆರೆಯುತ್ತೀರಿ, ಆದರೆ ಮುಖಪುಟ ಫೀಡ್ ಬದಲಿಗೆ ಶಿಫಾರಸುಗಳ ಗೋಡೆಯನ್ನೇ ನಿಮ್ಮ ಮುಂದೆ ಇಡುತ್ತದೆ. ಇಪ್ಪತ್ತು ನಿಮಿಷಗಳ ನಂತರ ನೀವು ಏಕೆ ಬಂದಿದ್ದೀರಿ ಎಂಬುದೇ ಮರೆತು ಹೋಗಿರುತ್ತೀರಿ. ಒಳ್ಳೆಯ ಸುದ್ದಿ: ಇಚ್ಛಾಶಕ್ತಿಯಿಂದ ಫೀಡ್ ಜೊತೆ ಹೋರಾಡಬೇಕಾಗಿಲ್ಲ — ಅದು load ಆಗುವುದನ್ನೇ ನೀವು ತಡೆಯಬಹುದು." },
+        { "t": "h2", "text": "ಅತಿ ವೇಗದ ವಿಧಾನ: ಮುಖಪುಟವನ್ನು redirect ಮಾಡಿ" },
+        { "t": "p", "html": "ಹೆಚ್ಚಿನ focus extensions ಪುಟ load ಆದ ನಂತರ ಫೀಡ್ ಅನ್ನು <em>ಮರೆಮಾಡುತ್ತವೆ</em>, ಆದ್ದರಿಂದ ಅದು ಒಂದು ಕ್ಷಣ render ಆಗಿ ಇನ್ನೂ ನಿಮ್ಮನ್ನು ಸೆಳೆಯಬಲ್ಲದು. ಸ್ವಚ್ಛವಾದ ಮಾರ್ಗವೆಂದರೆ ಮುಖಪುಟವನ್ನೇ ಸಂಪೂರ್ಣವಾಗಿ redirect ಮಾಡುವುದು, ಇದರಿಂದ <code>youtube.com</code> ನಿಮ್ಮನ್ನು ನೀವು ನಿಜವಾಗಿ ಬಯಸುವ ಪುಟಕ್ಕೆ ಇಳಿಸುತ್ತದೆ. <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ಮಾಡುವುದು ಇದನ್ನೇ — ಫೀಡ್ render ಆಗುವ ಮೊದಲೇ, ಮುಖಪುಟ ತೆರೆದ ಕ್ಷಣ redirect ಮಾಡುವ ಉಚಿತ, open-source Chrome extension." },
+        { "t": "cta" },
+        { "t": "h2", "text": "ಹಂತ ಹಂತವಾಗಿ" },
+        { "t": "ul", "items": [
+          "<strong>Extension install ಮಾಡಿ.</strong> Chrome Web Store ನಿಂದ <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> ಸೇರಿಸಿ. Icon ನಿಮ್ಮ toolbar ನಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
+          "<strong>Destination ಆಯ್ಕೆ ಮಾಡಿ.</strong> Icon click ಮಾಡಿ, ಬದಲಿಗೆ ನೀವು ನೋಡಲು ಬಯಸುವ URL ಟೈಪ್ ಮಾಡಿ — ನಿಮ್ಮ task list, calendar, dashboard ಅಥವಾ ಖಾಲಿ tab. Default ಆಗಿ Todoist Today view ತೆರೆಯುತ್ತದೆ.",
+          "<strong>YouTube ತೆರೆಯಿರಿ.</strong> <code>youtube.com</code> ಗೆ ಹೋಗಿ — ಫೀಡ್ ಬದಲಿಗೆ ನಿಮ್ಮ ಪುಟದಲ್ಲಿ ಇಳಿಯುತ್ತೀರಿ. ಇಷ್ಟೇ."
+        ] },
+        { "t": "h2", "text": "ಫೀಡ್ ಮರೆಮಾಡುವುದಕ್ಕಿಂತ redirect ಏಕೆ ಉತ್ತಮ" },
+        { "t": "ul", "items": [
+          "<strong>ಶಿಫಾರಸುಗಳ ಮಿನುಗು ಇಲ್ಲ.</strong> Redirect <code>document_start</code> ನಲ್ಲಿ, ಫೀಡ್ paint ಆಗುವ ಮೊದಲೇ ನಡೆಯುತ್ತದೆ — ನಿಮ್ಮ ಕಣ್ಣು ಸೆಳೆಯಲು ಏನೂ ಇಲ್ಲ.",
+          "<strong>ಬೇರೇನೂ ಹಾಳಾಗುವುದಿಲ್ಲ.</strong> ನಿಖರವಾದ ಮುಖಪುಟ ಮಾತ್ರ redirect ಆಗುತ್ತದೆ. ಹುಡುಕಾಟ, watch pages, subscriptions ಮತ್ತು history ಬದಲಾಗದೆ ಉಳಿಯುತ್ತವೆ.",
+          "<strong>ಇಚ್ಛಾಶಕ್ತಿ ಬೇಕಾಗಿಲ್ಲ.</strong> ಎದುರಿಗೇ ಇರುವ ಫೀಡ್ ಅನ್ನು ನೀವು ತಡೆಹಿಡಿಯುತ್ತಿಲ್ಲ — ಅದು ಅಲ್ಲಿ ಇಲ್ಲವೇ ಇಲ್ಲ."
+        ] },
+        { "t": "h2", "text": "ಇನ್ನೂ ಕೆಲಸ ಮಾಡುವುದೇನು" },
+        { "t": "p", "html": "ಇದು ಸ್ಲೆಡ್ಜ್‌ಹ್ಯಾಮರ್ ಅಲ್ಲ, ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಯ ಚಾಕು. Install ಮಾಡಿದ ನಂತರ, ಇವೆಲ್ಲವೂ ಮೊದಲಿನಂತೆಯೇ ಕೆಲಸ ಮಾಡುತ್ತಲೇ ಇರುತ್ತವೆ:" },
+        { "t": "ul", "items": [
+          "ಹುಡುಕಾಟ ಮತ್ತು ಪ್ರತಿ ಫಲಿತಾಂಶ",
+          "ಪ್ರತ್ಯೇಕ ವೀಡಿಯೊ ಮತ್ತು watch pages (ಜನರು ನಿಮಗೆ ಕಳುಹಿಸುವ ನೇರ ಲಿಂಕ್‌ಗಳು ಸೇರಿದಂತೆ)",
+          "Subscriptions, playlists, history ಮತ್ತು channels"
+        ] },
+        { "t": "h2", "text": "ಬ್ಲಾಕ್ ಮಾಡಲು ಇತರ ಮಾರ್ಗಗಳು" },
+        { "t": "p", "html": "ಪುಟ load ಆದ ನಂತರ ಮುಖಪುಟ elements ತೆಗೆದುಹಾಕುವ feed-hiding extension ಅನ್ನೂ ನೀವು ಬಳಸಬಹುದು. ಅವು YouTube ಪೂರ್ತಿ ಮೇಲೆ ಸೂಕ್ಷ್ಮ ನಿಯಂತ್ರಣ ನೀಡುತ್ತವೆ ಆದರೆ ಫೀಡ್ ಮೊದಲು render ಆಗಲು ಬಿಡುತ್ತವೆ. ನೀವು ಮೊದಲೇ ಬಳಸಿದ್ದರೆ, redirect ವಿಧಾನ ಹೇಗೆ ಹೋಲಿಕೆಯಾಗುತ್ತದೆ ಎಂಬುದನ್ನು <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook alternative ಮಾರ್ಗದರ್ಶಿ</a> ಯಲ್ಲಿ ನೋಡಿ." }
+      ],
+      "faqH2": "YouTube ಮುಖಪುಟ ಬ್ಲಾಕ್ ಮಾಡುವುದು",
+      "faq": [
+        { "q": "YouTube ಮುಖಪುಟ ಮಾತ್ರ block ಮಾಡಿ ಉಳಿದೆಲ್ಲ ಬಿಡುವುದು ಹೇಗೆ?", "a": "YouTube Home Blocker install ಮಾಡಿ. ಅದು ನಿಖರ ಮುಖಪುಟವನ್ನು (youtube.com) ಮಾತ್ರ ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಪುಟಕ್ಕೆ redirect ಮಾಡುತ್ತದೆ, ಮತ್ತು ಹುಡುಕಾಟ, ವೀಡಿಯೊ pages, subscriptions ಹಾಗೂ history ಅನ್ನು ಸಾಮಾನ್ಯದಂತೆ ಕೆಲಸ ಮಾಡಲು ಬಿಡುತ್ತದೆ." },
+        { "q": "YouTube feed ಅನ್ನು ಉಚಿತವಾಗಿ block ಮಾಡುವ ದಾರಿ ಇದೆಯೇ?", "a": "ಹೌದು. YouTube Home Blocker ಸಂಪೂರ್ಣ ಉಚಿತ ಮತ್ತು open source. Accounts ಇಲ್ಲ, paid tiers ಇಲ್ಲ, tracking ಇಲ್ಲ — ನಿಮ್ಮ redirect URL Chrome ನ sync storage ನಲ್ಲಿ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತದೆ." },
+        { "q": "ಮುಖಪುಟ block ಮಾಡಿದರೆ Shorts ಮತ್ತು ಶಿಫಾರಸುಗಳೂ ನಿಲ್ಲುತ್ತವೆಯೇ?", "a": "ಇದು ಮುಖಪುಟ ಫೀಡ್ ಅನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ, ಇದೇ infinite scroll ಮತ್ತು personalised recommendations ನ ಮುಖ್ಯ ಮೂಲ. ನೀವು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಹುಡುಕಿದಾಗ ಅಥವಾ ವೀಡಿಯೊ ತೆರೆದಾಗ ಮಾತ್ರ YouTube ನೋಡುತ್ತೀರಿ, ಆದ್ದರಿಂದ ಮುಖಪುಟದಲ್ಲಿ doom-scroll ಮಾಡಲು ಏನೂ ಉಳಿಯುವುದಿಲ್ಲ." },
+        { "q": "ಇದು Edge, Brave ಮತ್ತು ಇತರ Chromium browsers ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆಯೇ?", "a": "ಹೌದು. ಇದು Chrome ಗಾಗಿ ನಿರ್ಮಿಸಿದ Manifest V3 extension ಆಗಿದ್ದು, Microsoft Edge, Brave, Arc ಮತ್ತು Opera ಸೇರಿದಂತೆ ಯಾವುದೇ Chromium browser ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ." }
+      ],
+      "finalKicker": "Tab ಮರಳಿ ಪಡೆಯಿರಿ",
+      "finalH2": "20 ಸೆಕೆಂಡಿನಲ್ಲಿ ಮುಖಪುಟ ಫೀಡ್ block ಮಾಡಿ."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook alternative",
+      "title": "YouTube ಮುಖಪುಟವನ್ನು Redirect ಮಾಡುವ Unhook Alternative (ಉಚಿತ)",
+      "desc": "Unhook alternative ಹುಡುಕುತ್ತಿದ್ದೀರಾ? ಈ ಉಚಿತ, open-source extension feed elements ಮರೆಮಾಡುವ ಬದಲು YouTube ಮುಖಪುಟವನ್ನೇ ಸಂಪೂರ್ಣವಾಗಿ redirect ಮಾಡುತ್ತದೆ — ಹುಡುಕಾಟ ಮತ್ತು ವೀಡಿಯೊ ಕೆಲಸ ಮಾಡುತ್ತಲೇ ಇರುತ್ತವೆ.",
+      "keywords": "unhook alternative, unhook youtube alternative, unhook ಬದಲಿ, youtube ಶಿಫಾರಸುಗಳನ್ನು ಮರೆಮಾಡಿ, youtube feed block extension, distraction free youtube",
+      "h1": "ಮುಖಪುಟವನ್ನು ಮರೆಮಾಡುವ ಬದಲು redirect ಮಾಡುವ Unhook alternative",
+      "standfirst": "Unhook ಪುಟ load ಆದ ನಂತರ YouTube ನ ಭಾಗಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ. YouTube Home Blocker ಮುಖಪುಟವನ್ನೇ ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕುತ್ತದೆ — ಫೀಡ್ ಎಂದಿಗೂ render ಆಗುವುದಿಲ್ಲ. ಇವೆರಡರ ವ್ಯತ್ಯಾಸ ಮತ್ತು ಯಾವುದನ್ನು ಯಾವಾಗ ಆಯ್ಕೆ ಮಾಡಬೇಕು ಎಂಬುದು ಇಲ್ಲಿದೆ.",
+      "body": [
+        { "t": "p", "html": "Unhook YouTube ಸ್ವಚ್ಛಗೊಳಿಸಲು ಜನಪ್ರಿಯ extension: ಇದು home feed, sidebar, ಶಿಫಾರಸುಗಳು, Shorts, comments ಮತ್ತು ಇನ್ನಷ್ಟನ್ನು ಮರೆಮಾಡಲು ಬಿಡುತ್ತದೆ. ಅಂತಹ ಸೂಕ್ಷ್ಮ, element-by-element ನಿಯಂತ್ರಣ ನಿಮಗೆ ಬೇಕಾದರೆ ಇದು ಅತ್ಯುತ್ತಮ. ಆದರೆ ಕೆಲವರಿಗೆ ಇನ್ನೂ ಸರಳವಾದದ್ದು ಬೇಕು — ಮುಖಪುಟ ಮಾಯ, ಉಳಿದೆಲ್ಲ ಹಾಗೆಯೇ, ಶೂನ್ಯ configuration." },
+        { "t": "h2", "text": "Unhook ಏನು ಮಾಡುತ್ತದೆ" },
+        { "t": "p", "html": "Unhook, YouTube ಪುಟ load ಆದ ನಂತರ CSS ಮತ್ತು scripts ಬಳಸಿ elements ಮರೆಮಾಡುವ ಮೂಲಕ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಇಡೀ site ನಾದ್ಯಂತ interface ನ ಪ್ರತ್ಯೇಕ ಭಾಗಗಳನ್ನು ಆನ್/ಆಫ್ ಮಾಡಲು ಉದ್ದನೆಯ toggles ಪಟ್ಟಿ ನಿಮಗೆ ಸಿಗುತ್ತದೆ." },
+        { "t": "h2", "text": "YouTube Home Blocker ಬೇರೆಯಾಗಿ ಏನು ಮಾಡುತ್ತದೆ" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ಏನನ್ನೂ ಮರೆಮಾಡುವುದಿಲ್ಲ. <code>youtube.com</code> ತೆರೆದ ಕ್ಷಣ, <code>document_start</code> ನಲ್ಲಿ, ಫೀಡ್ render ಆಗುವ ಮೊದಲೇ, ನಿಖರ ಮುಖಪುಟವನ್ನು ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಪುಟಕ್ಕೆ — task list, calendar ಅಥವಾ ಖಾಲಿ tab — redirect ಮಾಡುತ್ತದೆ. ಮುಖಪುಟ ಫೀಡ್ ಎಂದಿಗೂ load ಆಗುವುದೇ ಇಲ್ಲ, ಮತ್ತು YouTube ನ ಪ್ರತಿ ಇತರ ಭಾಗ ಸಂಪೂರ್ಣ ಬದಲಾಗದೆ ಉಳಿಯುತ್ತದೆ." },
+        { "t": "h2", "text": "ಅಕ್ಕಪಕ್ಕ ಹೋಲಿಕೆ" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["ವಿಧಾನ", "Load ನಂತರ elements ಮರೆಮಾಡುತ್ತದೆ", "Load ಮೊದಲು ಮುಖಪುಟ redirect ಮಾಡುತ್ತದೆ"],
+            ["Home feed", "ಮರೆಯಾಗಿದೆ (ಆದರೂ load ಆಗುತ್ತದೆ)", "ಎಂದಿಗೂ load ಆಗುವುದಿಲ್ಲ"],
+            ["ನೀವು ಇಳಿಯುವ ಸ್ಥಳ", "ಬಹುತೇಕ ಖಾಲಿ YouTube ಮುಖಪುಟ", "ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಯಾವುದೇ ಪುಟ"],
+            ["ಹುಡುಕಾಟ &amp; ವೀಡಿಯೊ", "ಬದಲಾಗದೆ", "ಬದಲಾಗದೆ"],
+            ["ಸೂಕ್ಷ್ಮ ಮರೆಮಾಡುವಿಕೆ (sidebar, comments, Shorts)", "ಹೌದು — ಹಲವು toggles", "ಇಲ್ಲ — ವಿನ್ಯಾಸದಂತೆ ಮುಖಪುಟ ಮಾತ್ರ"],
+            ["Configuration", "ಬಹಳಷ್ಟು options", "ಒಂದೇ field: ನಿಮ್ಮ redirect URL"],
+            ["Tracking", "ಇಲ್ಲ", "ಇಲ್ಲ"],
+            ["ಬೆಲೆ", "ಉಚಿತ", "ಉಚಿತ"],
+            ["Open source", "ಹೌದು", "ಹೌದು (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "ಯಾವುದನ್ನು ಯಾವಾಗ ಆಯ್ಕೆ ಮಾಡಬೇಕು" },
+        { "t": "p", "html": "ಮುಖಪುಟವನ್ನು ಇನ್ನೂ browse ಮಾಡುತ್ತಲೇ, sidebar, comments, Shorts shelf, end cards ಇತ್ಯಾದಿ ಮರೆಮಾಡುತ್ತಾ, YouTube ನ ಹಲವು ಭಾಗಗಳ ಮೇಲೆ ಸೂಕ್ಷ್ಮ ನಿಯಂತ್ರಣ ಬೇಕಿದ್ದರೆ <strong>Unhook</strong> ಆಯ್ಕೆ ಮಾಡಿ." },
+        { "t": "p", "html": "ನಿಮ್ಮ ಸಮಸ್ಯೆ ನಿರ್ದಿಷ್ಟವಾಗಿ ಮುಖಪುಟ ಫೀಡ್ ಆಗಿದ್ದು, ಕತ್ತರಿಸಿದ YouTube ನೋಡುವ ಬದಲು ಉಪಯುಕ್ತ ಸ್ಥಳದಲ್ಲಿ ಇಳಿಯಲು ಬಯಸಿದರೆ <strong>YouTube Home Blocker</strong> ಆಯ್ಕೆ ಮಾಡಿ. ಇದು ಒಂದೇ setting, ಫೀಡ್ ಎಂದಿಗೂ render ಆಗುವುದಿಲ್ಲ, ಮತ್ತು ಬೇರೇನೂ ಬದಲಾಗುವುದಿಲ್ಲ." },
+        { "t": "cta" },
+        { "t": "h2", "text": "20 ಸೆಕೆಂಡಿನಲ್ಲಿ setup ಮಾಡಿ" },
+        { "t": "ul", "items": [
+          "<a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a> ನಿಂದ install ಮಾಡಿ.",
+          "Icon click ಮಾಡಿ, ಮುಖಪುಟ ನಿಮ್ಮನ್ನು ಎಲ್ಲಿಗೆ ಕಳುಹಿಸಬೇಕು ಎಂಬುದನ್ನು ನಮೂದಿಸಿ.",
+          "<code>youtube.com</code> ತೆರೆಯಿರಿ — ಫೀಡ್ ಅಲ್ಲ, ನಿಮ್ಮ ಪುಟದಲ್ಲಿ ಇಳಿಯುತ್ತೀರಿ. ಹೊಸಬರೇ? <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">ಹಂತ-ಹಂತದ ಮಾರ್ಗದರ್ಶಿ</a> ನೋಡಿ."
+        ] }
+      ],
+      "faqH2": "Unhook ನಿಂದ ಬದಲಾಯಿಸುವುದು",
+      "faq": [
+        { "q": "YouTube Home Blocker ಉಚಿತ Unhook alternative ಆಗಿದೆಯೇ?", "a": "ಹೌದು. ಇದು ಉಚಿತ ಮತ್ತು open source (MIT), accounts ಇಲ್ಲ, tracking ಇಲ್ಲ. ಇದು Unhook ಗಿಂತ ಬೇರೆ ವಿಧಾನ ಬಳಸುತ್ತದೆ: ಫೀಡ್ load ಆದ ನಂತರ ಮರೆಮಾಡುವ ಬದಲು, ಮುಖಪುಟವನ್ನೇ redirect ಮಾಡುತ್ತದೆ, ಆದ್ದರಿಂದ ಫೀಡ್ ಎಂದಿಗೂ render ಆಗುವುದಿಲ್ಲ." },
+        { "q": "ಇದು Unhook ನಂತೆ sidebar, comments ಮತ್ತು Shorts ಮರೆಮಾಡಬಲ್ಲದೇ?", "a": "ಇಲ್ಲ — ಮತ್ತು ಇದು ಉದ್ದೇಶಪೂರ್ವಕ. YouTube Home Blocker ಮುಖಪುಟ ಫೀಡ್ ಅನ್ನು ಮಾತ್ರ redirect ಮಾಡುತ್ತದೆ. YouTube ಪೂರ್ತಿ ಮೇಲೆ ಸೂಕ್ಷ್ಮ ಮರೆಮಾಡುವಿಕೆ ಬೇಕಿದ್ದರೆ Unhook ಉತ್ತಮ; ಶೂನ್ಯ configuration ನೊಂದಿಗೆ ಮುಖಪುಟ ಮಾಯವಾಗಬೇಕಷ್ಟೇ ಎಂದಾದರೆ, ಇದು ಸರಳ." },
+        { "q": "ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ಚಲಾಯಿಸಬಹುದೇ?", "a": "ಹೌದು. ಅವು ಬೇರೆ ಬೇರೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ ಮತ್ತು ಪರಸ್ಪರ ತೊಡಕಾಗುವುದಿಲ್ಲ: redirect ಮುಖಪುಟದಲ್ಲಿ ನಡೆಯುತ್ತದೆ, ಮತ್ತು ನೀವು ಭೇಟಿ ನೀಡುವ ಪುಟಗಳನ್ನು Unhook ಇನ್ನೂ ಸ್ವಚ್ಛಗೊಳಿಸಬಲ್ಲದು." },
+        { "q": "ಇದು YouTube ಅನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತದೆಯೇ?", "a": "ಇಲ್ಲ. ಇದು background process ಇಲ್ಲದ ಕೆಲವೇ kilobytes ನ ಸರಳ JavaScript, ಮತ್ತು redirect ಪುಟ render ಆಗುವ ಮೊದಲೇ ನಡೆಯುತ್ತದೆ." }
+      ],
+      "finalKicker": "ಸರಳ ವಿಧಾನ",
+      "finalH2": "ಫೀಡ್ ಬಿಟ್ಟುಬಿಡಿ. ನಿಮ್ಮ tasks ನಲ್ಲಿ ಇಳಿಯಿರಿ."
+    }
+  ]
+}

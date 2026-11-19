@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — আপনার কাজে মনোযোগ দিন"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "YouTube হোম ফিড ব্লক করুন এবং যেকোনো URL-এ রিডাইরেক্ট করুন। অন্তহীন স্ক্রলিং বন্ধ করুন — সার্চ ও ভিডিও আগের মতোই কাজ করবে।"
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "ডেভেলপার:"
+  },
+  "ratePrompt": {
+    "message": "মনোযোগ ধরে রাখতে সাহায্য করছে?"
+  },
+  "rateCta": {
+    "message": "রেট করুন ★"
   }
 }

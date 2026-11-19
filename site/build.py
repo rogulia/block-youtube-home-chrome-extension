@@ -24,6 +24,28 @@ AUTHOR_URL = "https://iurii.rogulia.fi/projects/block-youtube-home"
 # Brand name shown in the header — identical across all locales.
 BRAND = "YouTube Home Blocker"
 
+# Localized SEO guide pages live in site/seo/<code>.json. Loaded at build time
+# into SEO_DATA (code -> list of page dicts) for the locales that have a file.
+SEO_DIR = os.path.join(ROOT, "site", "seo")
+SEO_DATA = {}
+
+
+def seo_url(code, page_slug):
+    if code == "en":
+        return f"{SITE}{page_slug}/"
+    return f"{SITE}{slug(code)}/{page_slug}/"
+
+
+def build_guide_links(code):
+    """Footer links to the localized guides, shown on every locale that has them."""
+    pages = SEO_DATA.get(code)
+    if not pages:
+        return ""
+    inner = "&nbsp;·&nbsp;".join(
+        f'<a href="{seo_url(code, pg["slug"])}">{et(pg["crumb"])}</a>' for pg in pages
+    )
+    return f'        <span class="guides">{inner}</span>'
+
 # (chrome_code, native_name, dir).  Order = display order in the switcher.
 LOCALES = [
     ("en", "English", "ltr"),
@@ -340,7 +362,7 @@ CSS = """
       filter: blur(10px);
     }
     .demo-frame { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 44px 84px -44px rgba(33, 48, 41, 0.5); }
-    .demo-frame video { width: 100%; height: auto; display: block; }
+    .demo-frame iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; display: block; border: 0; }
 
     /* ---- features ---- */
     .feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
@@ -431,6 +453,33 @@ CSS = """
       * { animation: none !important; transition: none !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+    /* ---- SEO article pages ---- */
+    .article { max-width: 760px; margin: 0 auto; padding: 56px 0 8px; }
+    .crumb { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    .crumb a { color: var(--green-deep); font-weight: 600; }
+    .article h1 { font-size: clamp(32px, 5vw, 50px); font-weight: 700; margin: 10px 0 0; }
+    .article .standfirst { font-size: 19px; color: var(--muted); margin-top: 18px; max-width: 62ch; }
+    .article h2 { font-size: clamp(24px, 3.4vw, 32px); font-weight: 700; margin: 46px 0 0; }
+    .article h3 { font-family: var(--disp); font-size: 20px; font-weight: 700; margin: 30px 0 0; }
+    .article p { margin-top: 16px; max-width: 68ch; }
+    .article ul { margin: 16px 0 0; padding-left: 4px; list-style: none; max-width: 68ch; }
+    .article li { position: relative; padding-left: 30px; margin-top: 12px; }
+    .article li::before {
+      content: ""; position: absolute; left: 4px; top: 9px;
+      width: 8px; height: 8px; border-radius: 50%; background: var(--green);
+      box-shadow: 0 0 0 4px var(--green-soft);
+    }
+    .article a.inline { color: var(--green-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .cta-inline { margin: 34px 0 0; }
+    .cmp { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 24px;
+      background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-size: 15px; }
+    .cmp th, .cmp td { text-align: left; padding: 15px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .cmp thead th { font-family: var(--disp); font-size: 14px; background: var(--green-soft); color: var(--green-deep); }
+    .cmp tbody tr:last-child td { border-bottom: 0; }
+    .cmp td:first-child { font-weight: 600; color: var(--ink); }
+    .cmp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    @media (max-width: 600px) { .article { padding-top: 36px; } }
 """
 
 
@@ -669,6 +718,7 @@ def render(code, native, direction, d):
         "__FAQ_ITEMS__": build_faq_items(d["faq"]["items"]),
         "__FINAL_KICKER__": et(d["final"]["kicker"]),
         "__FINAL_H2__": et(d["final"]["h2"]),
+        "__GUIDE_LINKS__": build_guide_links(code),
         "__FOOTER_TEXT__": et(d["footer"]["text"]),
         "__FOOTER_GH__": et(d["footer"]["github"]),
         "__FOOTER_AUTHOR__": et(d["footer"]["author"]),
@@ -794,16 +844,14 @@ __REDIRECT__
         </div>
         <div class="demo-wrap reveal">
           <div class="demo-frame">
-            <video
-              src="__ASSET__demo.mp4"
-              poster="__ASSET__demo-poster.png"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="metadata"
-              aria-label="__DEMO_H2__"
-            ></video>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/5tejN22QhXw?rel=0"
+              title="__DEMO_H2__"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
           </div>
         </div>
       </div>
@@ -860,6 +908,7 @@ __REDIRECT__
     <footer>
       <div class="wrap">
         <span>__FOOTER_TEXT__</span>
+__GUIDE_LINKS__
         <span>
           <a href="__GITHUB_URL__">__FOOTER_GH__</a>
           &nbsp;·&nbsp;
@@ -874,6 +923,261 @@ __SWITCHER_SCRIPT__
 """
 
 
+SEO_TEMPLATE = """<!doctype html>
+<html lang="__LANG__" dir="__DIR__">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>__TITLE__</title>
+    <meta name="description" content="__DESC__" />
+    <meta name="keywords" content="__KEYWORDS__" />
+    <link rel="canonical" href="__CANONICAL__" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#eaf3ec" />
+    <link rel="icon" type="image/png" href="__ASSET__icon-128.png" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="__OG_TITLE__" />
+    <meta property="og:description" content="__DESC__" />
+    <meta property="og:url" content="__CANONICAL__" />
+    <meta property="og:image" content="__OG_IMAGE__" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="__OG_TITLE__" />
+    <meta name="twitter:description" content="__DESC__" />
+    <meta name="twitter:image" content="__OG_IMAGE__" />
+
+__HREFLANG__
+
+    <script type="application/ld+json">
+__ARTICLE_SCHEMA__
+    </script>
+    <script type="application/ld+json">
+__BREADCRUMB_SCHEMA__
+    </script>
+    <script type="application/ld+json">
+__FAQ_SCHEMA__
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>__CSS__</style>
+
+    <script
+      defer
+      src="https://u.rogulia.fi/script.js"
+      data-website-id="c847002d-fbd1-467f-a1e3-1a7f7a1476e3"
+    ></script>
+  </head>
+
+  <body>
+    <nav>
+      <div class="wrap">
+        <div class="bar">
+          <a class="brand" href="__HOME_URL__">
+            <img src="__ASSET__icon-128.png" alt="__BRAND__ icon" />__BRAND__
+          </a>
+          <div class="nav-r">
+            <a class="btn" href="__STORE_URL__" data-umami-event="add-to-chrome" data-umami-event-placement="nav">__NAV_CTA__</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div class="wrap">
+        <article class="article">
+          <p class="crumb"><a href="__HOME_URL__">__BRAND__</a> &nbsp;/&nbsp; __CRUMB__</p>
+          <h1>__H1__</h1>
+          <p class="standfirst">__STANDFIRST__</p>
+__BODY__
+        </article>
+      </div>
+    </main>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="head">
+          <span class="kicker">__FAQ_KICKER__</span>
+          <h2 class="h2">__FAQ_H2__</h2>
+        </div>
+        <div class="faq">
+          __FAQ_ITEMS__
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="final">
+          <div class="in-c">
+            <span class="kicker">__FINAL_KICKER__</span>
+            <h2>__FINAL_H2__</h2>
+            <a class="btn big" href="__STORE_URL__" data-umami-event="add-to-chrome" data-umami-event-placement="seo-final">__CTA_PRIMARY__</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <span>__FOOTER_TEXT__</span>
+__GUIDE_LINKS__
+        <span>
+          <a href="__GITHUB_URL__">__FOOTER_GH__</a>
+          &nbsp;·&nbsp;
+          <a href="__AUTHOR_URL__">__FOOTER_AUTHOR__</a>
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>
+"""
+
+
+def _seo_links(code):
+    return {
+        "{{HOME}}": page_url(code),
+        "{{STORE}}": STORE_URL,
+        "{{GUIDE_HOWTO}}": seo_url(code, "how-to-block-youtube-homepage"),
+        "{{GUIDE_UNHOOK}}": seo_url(code, "unhook-alternative"),
+    }
+
+
+def _render_blocks(blocks, cta_label):
+    out = []
+    for b in blocks:
+        t = b["t"]
+        if t == "h2":
+            out.append(f"          <h2>{et(b['text'])}</h2>")
+        elif t == "h3":
+            out.append(f"          <h3>{et(b['text'])}</h3>")
+        elif t == "p":
+            out.append(f"          <p>{b['html']}</p>")
+        elif t == "ul":
+            items = "".join(f"<li>{x}</li>" for x in b["items"])
+            out.append(f"          <ul>{items}</ul>")
+        elif t == "cta":
+            out.append(
+                '          <div class="cta-inline">'
+                '<a class="btn big" href="{{STORE}}" '
+                'data-umami-event="add-to-chrome" data-umami-event-placement="seo-inline">'
+                f"{et(cta_label)}</a></div>"
+            )
+        elif t == "table":
+            head = "".join(f"<th>{h}</th>" for h in b["head"])
+            rows = ""
+            for row in b["rows"]:
+                rows += "<tr>" + "".join(f"<td>{c}</td>" for c in row) + "</tr>"
+            out.append(
+                '          <div class="cmp-scroll"><table class="cmp">'
+                f"<thead><tr>{head}</tr></thead><tbody>{rows}</tbody>"
+                "</table></div>"
+            )
+    return "\n".join(out)
+
+
+def build_article_schema(page, code):
+    obj = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": page["h1"],
+        "description": page["desc"],
+        "image": SITE + "assets/og.png",
+        "inLanguage": hreflang(code),
+        "mainEntityOfPage": {"@type": "WebPage", "@id": seo_url(code, page["slug"])},
+        "author": {"@type": "Person", "name": "Iurii Rogulia", "url": AUTHOR_URL},
+        "publisher": {"@type": "Person", "name": "Iurii Rogulia", "url": AUTHOR_URL},
+        "datePublished": "2026-07-03",
+        "dateModified": "2026-07-03",
+    }
+    return json.dumps(obj, ensure_ascii=False, indent=2)
+
+
+def build_breadcrumb_schema(page, code):
+    obj = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "YouTube Home Blocker", "item": page_url(code)},
+            {"@type": "ListItem", "position": 2, "name": page["crumb"], "item": seo_url(code, page["slug"])},
+        ],
+    }
+    return json.dumps(obj, ensure_ascii=False, indent=2)
+
+
+def build_seo_hreflang(page_slug):
+    tags = []
+    for code, _, _ in LOCALES:
+        pages = SEO_DATA.get(code)
+        if pages and any(pg["slug"] == page_slug for pg in pages):
+            tags.append(
+                f'    <link rel="alternate" hreflang="{hreflang(code)}" href="{seo_url(code, page_slug)}" />'
+            )
+    tags.append(f'    <link rel="alternate" hreflang="x-default" href="{seo_url("en", page_slug)}" />')
+    return "\n".join(tags)
+
+
+def render_seo(code, direction, page, landing):
+    cta_primary = landing["hero"]["ctaPrimary"]
+    tokens = {
+        "__LANG__": lang_attr(code),
+        "__DIR__": direction,
+        "__TITLE__": ea(page["title"]),
+        "__DESC__": ea(page["desc"]),
+        "__KEYWORDS__": ea(page["keywords"]),
+        "__CANONICAL__": seo_url(code, page["slug"]),
+        "__OG_TITLE__": ea(page["title"]),
+        "__OG_IMAGE__": SITE + "assets/og.png",
+        "__HREFLANG__": build_seo_hreflang(page["slug"]),
+        "__ARTICLE_SCHEMA__": build_article_schema(page, code),
+        "__BREADCRUMB_SCHEMA__": build_breadcrumb_schema(page, code),
+        "__FAQ_SCHEMA__": build_faq_schema(page["faq"]),
+        "__ASSET__": BASE + "assets/",
+        "__BRAND__": et(BRAND),
+        "__HOME_URL__": page_url(code),
+        "__STORE_URL__": STORE_URL,
+        "__GITHUB_URL__": GITHUB_URL,
+        "__AUTHOR_URL__": AUTHOR_URL,
+        "__NAV_CTA__": et(landing["nav"]["cta"]),
+        "__GUIDE_LINKS__": build_guide_links(code),
+        "__CRUMB__": et(page["crumb"]),
+        "__H1__": et(page["h1"]),
+        "__STANDFIRST__": et(page["standfirst"]),
+        "__BODY__": _render_blocks(page["body"], cta_primary),
+        "__FAQ_KICKER__": et(landing["faq"]["kicker"]),
+        "__FAQ_H2__": et(page["faqH2"]),
+        "__FAQ_ITEMS__": build_faq_items(page["faq"]),
+        "__FINAL_KICKER__": et(page["finalKicker"]),
+        "__FINAL_H2__": et(page["finalH2"]),
+        "__CTA_PRIMARY__": et(cta_primary),
+        "__FOOTER_TEXT__": et(landing["footer"]["text"]),
+        "__FOOTER_GH__": et(landing["footer"]["github"]),
+        "__FOOTER_AUTHOR__": et(landing["footer"]["author"]),
+    }
+    out = SEO_TEMPLATE
+    for k, v in tokens.items():
+        out = out.replace(k, v)
+    for k, v in _seo_links(code).items():
+        out = out.replace(k, v)
+    return out.replace("__CSS__", CSS)
+
+
+def load_seo():
+    data = {}
+    for code, _, _ in LOCALES:
+        p = os.path.join(SEO_DIR, f"{code}.json")
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as fh:
+                data[code] = json.load(fh)["pages"]
+    return data
+
+
 def build_sitemap():
     urls = []
     for code, _, _ in LOCALES:
@@ -885,6 +1189,16 @@ def build_sitemap():
             f"    <priority>{'1.0' if code == 'en' else '0.8'}</priority>\n"
             "  </url>"
         )
+    for code, _, _ in LOCALES:
+        for page in SEO_DATA.get(code, []):
+            urls.append(
+                "  <url>\n"
+                f"    <loc>{seo_url(code, page['slug'])}</loc>\n"
+                "    <lastmod>2026-07-03</lastmod>\n"
+                "    <changefreq>monthly</changefreq>\n"
+                f"    <priority>{'0.7' if code == 'en' else '0.6'}</priority>\n"
+                "  </url>"
+            )
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -894,7 +1208,11 @@ def build_sitemap():
 
 
 def main():
+    global SEO_DATA
+    SEO_DATA = load_seo()
+
     built = 0
+    seo = 0
     missing = []
     for code, native, direction in LOCALES:
         path = os.path.join(I18N, f"{code}.json")
@@ -914,10 +1232,20 @@ def main():
             fh.write(page)
         built += 1
 
+        for spage in SEO_DATA.get(code, []):
+            if code == "en":
+                sdir = os.path.join(DOCS, spage["slug"])
+            else:
+                sdir = os.path.join(DOCS, slug(code), spage["slug"])
+            os.makedirs(sdir, exist_ok=True)
+            with open(os.path.join(sdir, "index.html"), "w", encoding="utf-8") as fh:
+                fh.write(render_seo(code, direction, spage, d))
+            seo += 1
+
     with open(os.path.join(DOCS, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write(build_sitemap())
 
-    print(f"Built {built} page(s).")
+    print(f"Built {built} localized page(s) + {seo} SEO page(s).")
     if missing:
         print(f"Missing translations ({len(missing)}): {', '.join(missing)}")
 

@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Como bloquear a página inicial do YouTube",
+      "title": "Como Bloquear o Feed da Página Inicial do YouTube (Grátis, Guia 2026)",
+      "desc": "Uma forma gratuita de bloquear o feed da página inicial do YouTube em 20 segundos: redirecione-o para qualquer página que escolher, para que o feed nunca carregue — enquanto a pesquisa, os vídeos e as subscrições continuam a funcionar.",
+      "keywords": "como bloquear página inicial do youtube, bloquear feed do youtube, remover página inicial do youtube, desativar feed do youtube, ocultar recomendações do youtube, redirecionar página inicial do youtube",
+      "h1": "Como bloquear o feed da página inicial do YouTube",
+      "standfirst": "O feed da página inicial é o maior desperdício de tempo do YouTube. Aqui fica a forma mais rápida de o remover de vez — sem estragar a pesquisa, os vídeos ou as subscrições.",
+      "body": [
+        { "t": "p", "html": "Abre o YouTube para fazer uma coisa, e o feed da página inicial entrega-lhe uma parede de recomendações em vez disso. Vinte minutos depois, já se esqueceu do motivo por que entrou. A boa notícia: não tem de vencer o feed à força de vontade — pode impedi-lo de sequer carregar." },
+        { "t": "h2", "text": "O método mais rápido: redirecionar a página inicial" },
+        { "t": "p", "html": "A maioria das extensões de foco <em>oculta</em> o feed depois de a página carregar, por isso ele ainda é apresentado durante uma fração de segundo e continua a poder tentá-lo. Uma abordagem mais limpa é redirecionar a página inicial por completo, para que o <code>youtube.com</code> o leve a uma página que realmente quer. É exatamente isto que o <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> faz — uma extensão gratuita e de código aberto para Chrome que redireciona a página inicial no instante em que abre, antes de o feed ser apresentado." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Passo a passo" },
+        { "t": "ul", "items": [
+          "<strong>Instale a extensão.</strong> Adicione o <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> a partir da Chrome Web Store. O ícone aparece na sua barra de ferramentas.",
+          "<strong>Escolha um destino.</strong> Clique no ícone e escreva o URL que prefere ver — a sua lista de tarefas, calendário, um painel ou um separador em branco. Por predefinição, a sua vista Hoje do Todoist.",
+          "<strong>Abra o YouTube.</strong> Vá a <code>youtube.com</code> e cai na sua página em vez do feed. É tudo."
+        ] },
+        { "t": "h2", "text": "Porque redirecionar é melhor do que ocultar o feed" },
+        { "t": "ul", "items": [
+          "<strong>Sem lampejos de recomendações.</strong> O redirecionamento corre em <code>document_start</code>, antes de o feed ser desenhado — não há nada para lhe chamar a atenção.",
+          "<strong>Nada mais se estraga.</strong> Só a página inicial exata é redirecionada. A pesquisa, as páginas de vídeo, as subscrições e o histórico ficam intactos.",
+          "<strong>Sem exigir força de vontade.</strong> Não está a resistir a um feed que está mesmo ali — ele simplesmente não está lá."
+        ] },
+        { "t": "h2", "text": "O que continua a funcionar" },
+        { "t": "p", "html": "Isto é um bisturi, não uma marreta. Depois de o instalar, tudo isto continua a funcionar exatamente como antes:" },
+        { "t": "ul", "items": [
+          "A pesquisa e cada resultado",
+          "Páginas individuais de vídeo e de reprodução (incluindo os links diretos que as pessoas lhe enviam)",
+          "Subscrições, listas de reprodução, histórico e canais"
+        ] },
+        { "t": "h2", "text": "Outras formas de o bloquear" },
+        { "t": "p", "html": "Também pode usar uma extensão que oculta o feed, removendo elementos da página inicial depois de esta carregar. Essas dão-lhe um controlo detalhado por todo o YouTube, mas deixam o feed ser apresentado primeiro. Se já usou uma dessas, veja como a abordagem por redirecionamento se compara no <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">guia de alternativa ao Unhook</a>." }
+      ],
+      "faqH2": "Bloquear a página inicial do YouTube",
+      "faq": [
+        { "q": "Como bloqueio apenas a página inicial do YouTube e nada mais?", "a": "Instale o YouTube Home Blocker. Ele redireciona apenas a página inicial exata (youtube.com) para uma página à sua escolha, e deixa a pesquisa, as páginas de vídeo, as subscrições e o histórico a funcionar normalmente." },
+        { "q": "Existe uma forma gratuita de bloquear o feed do YouTube?", "a": "Sim. O YouTube Home Blocker é totalmente gratuito e de código aberto. Não há contas, planos pagos nem monitorização — o seu URL de redirecionamento fica guardado apenas no armazenamento de sincronização do Chrome." },
+        { "q": "Bloquear a página inicial também trava os Shorts e as recomendações?", "a": "Remove o feed inicial, que é a principal origem do scroll infinito e das recomendações personalizadas. Só vê o YouTube quando pesquisa ou abre um vídeo de propósito, por isso não sobra nada para andar a fazer scroll sem parar na página inicial." },
+        { "q": "Funciona no Edge, Brave e noutros navegadores Chromium?", "a": "Sim. É uma extensão Manifest V3 criada para o Chrome e corre em qualquer navegador Chromium, incluindo Microsoft Edge, Brave, Arc e Opera." }
+      ],
+      "finalKicker": "Recupere o separador",
+      "finalH2": "Bloqueie o feed da página inicial em 20 segundos."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternativa ao Unhook",
+      "title": "Alternativa ao Unhook Que Redireciona a Página Inicial do YouTube (Grátis)",
+      "desc": "À procura de uma alternativa ao Unhook? Esta extensão gratuita e de código aberto redireciona a página inicial do YouTube por completo em vez de ocultar elementos do feed — a pesquisa e os vídeos continuam a funcionar.",
+      "keywords": "alternativa ao unhook, alternativa unhook youtube, substituto do unhook, ocultar recomendações do youtube, extensão para bloquear feed do youtube, youtube sem distrações",
+      "h1": "Uma alternativa ao Unhook que redireciona a página inicial em vez de a ocultar",
+      "standfirst": "O Unhook oculta partes do YouTube depois de a página carregar. O YouTube Home Blocker tira a página inicial de cena por completo — o feed nunca é apresentado. Veja em que diferem e quando escolher cada um.",
+      "body": [
+        { "t": "p", "html": "O Unhook é uma extensão popular para arrumar o YouTube: permite ocultar o feed inicial, a barra lateral, as recomendações, os Shorts, os comentários e mais. Se quer esse tipo de controlo detalhado, elemento a elemento, é excelente. Mas algumas pessoas querem algo mais simples — a página inicial fora do caminho, tudo o resto intocado, zero configuração." },
+        { "t": "h2", "text": "O que o Unhook faz" },
+        { "t": "p", "html": "O Unhook funciona ocultando elementos com CSS e scripts depois de uma página do YouTube carregar. Recebe uma longa lista de botões para ligar ou desligar cada peça da interface em todo o site." },
+        { "t": "h2", "text": "O que o YouTube Home Blocker faz de diferente" },
+        { "t": "p", "html": "O <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> não oculta nada. Redireciona a página inicial exata para uma página à sua escolha — a sua lista de tarefas, calendário ou um separador em branco — no instante em que o <code>youtube.com</code> abre, em <code>document_start</code>, antes de o feed ser apresentado. O feed da página inicial nunca chega a carregar, e todas as outras partes do YouTube ficam completamente intocadas." },
+        { "t": "h2", "text": "Lado a lado" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Abordagem", "Oculta elementos após o carregamento", "Redireciona a página inicial antes do carregamento"],
+            ["Feed inicial", "Oculto (ainda carrega)", "Nunca carrega"],
+            ["Onde aterra", "Página inicial do YouTube quase vazia", "Qualquer página que escolher"],
+            ["Pesquisa &amp; vídeos", "Intocados", "Intocados"],
+            ["Ocultação detalhada (barra lateral, comentários, Shorts)", "Sim — muitos botões", "Não — só a página inicial, por design"],
+            ["Configuração", "Muitas opções", "Um campo: o seu URL de redirecionamento"],
+            ["Monitorização", "Nenhuma", "Nenhuma"],
+            ["Preço", "Grátis", "Grátis"],
+            ["Código aberto", "Sim", "Sim (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Quando escolher cada um" },
+        { "t": "p", "html": "Escolha o <strong>Unhook</strong> se quer um controlo minucioso sobre várias partes do YouTube — ocultar a barra lateral, os comentários, a prateleira de Shorts, os cartões finais e por aí fora, enquanto ainda navega pela página inicial." },
+        { "t": "p", "html": "Escolha o <strong>YouTube Home Blocker</strong> se o seu problema é especificamente o feed da página inicial e prefere aterrar num sítio útil a olhar para um YouTube reduzido. É uma única definição, o feed nunca é apresentado, e nada mais muda." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Configure em 20 segundos" },
+        { "t": "ul", "items": [
+          "Instale a partir da <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Clique no ícone e indique para onde a página inicial o deve enviar.",
+          "Abra o <code>youtube.com</code> — aterra na sua página, não no feed. É a primeira vez? Veja o <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">guia passo a passo</a>."
+        ] }
+      ],
+      "faqH2": "Mudar do Unhook",
+      "faq": [
+        { "q": "O YouTube Home Blocker é uma alternativa gratuita ao Unhook?", "a": "Sim. É gratuito e de código aberto (MIT), sem contas e sem monitorização. Usa uma abordagem diferente do Unhook: em vez de ocultar o feed depois de carregar, redireciona a página inicial para que o feed nunca seja apresentado." },
+        { "q": "Consegue ocultar a barra lateral, os comentários e os Shorts como o Unhook?", "a": "Não — e isso é intencional. O YouTube Home Blocker só redireciona o feed da página inicial. Se precisa de ocultação detalhada por todo o YouTube, o Unhook encaixa melhor; se só quer a página inicial fora do caminho, sem configuração, este é mais simples." },
+        { "q": "Posso usar os dois ao mesmo tempo?", "a": "Sim. Fazem coisas diferentes e não entram em conflito: o redirecionamento dispara na página inicial, e o Unhook pode continuar a arrumar as páginas que de facto visita." },
+        { "q": "Torna o YouTube mais lento?", "a": "Não. São uns poucos kilobytes de JavaScript simples, sem processo em segundo plano, e o redirecionamento corre antes de a página ser apresentada." }
+      ],
+      "finalKicker": "Uma abordagem mais simples",
+      "finalH2": "Ignore o feed. Aterre nas suas tarefas."
+    }
+  ]
+}

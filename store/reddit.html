@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#eaf3ec; --paper:#fff; --ink:#213029; --line:#dbeadf;
+    --green:#54a468; --green-deep:#3a8250; --green-soft:#e2f1e6; --sun:#f0bd58;
+    --disp:"Bricolage Grotesque","Hanken Grotesk",system-ui,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:630px;overflow:hidden;color:var(--ink);background:var(--bg);
+    font-family:var(--disp);-webkit-font-smoothing:antialiased}
+  .glow{position:absolute;inset:0;
+    background:
+      radial-gradient(620px 460px at 90% 10%,rgba(84,164,104,.2),transparent 70%),
+      radial-gradient(560px 380px at 6% 98%,rgba(240,189,88,.16),transparent 70%)}
+  .wrap{position:relative;height:100%;padding:56px 64px 52px;display:grid;
+    grid-template-columns:minmax(0,1fr) 380px;column-gap:24px;align-items:center}
+  .copy{display:flex;flex-direction:column;justify-content:space-between;height:100%}
+  h1{font-weight:700;letter-spacing:-.03em;line-height:1.02;font-size:96px;margin-top:48px}
+  h1 span{color:var(--green-deep);display:block}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand img{width:52px;height:52px;border-radius:12px;display:block}
+  .brand b{font-weight:700;font-size:40px;letter-spacing:-.01em}
+
+  .stage{position:relative;height:100%}
+  .card{position:absolute;left:0;right:0;top:64px;background:var(--paper);border:1px solid var(--line);
+    border-radius:28px;padding:30px 28px 22px;transform:rotate(4deg);
+    box-shadow:0 40px 70px -30px rgba(33,48,41,.5)}
+  .card .sun{position:absolute;top:-30px;right:-18px;width:84px;height:84px;border-radius:50%;
+    background:radial-gradient(circle at 40% 35%,#f7d789,var(--sun));box-shadow:0 0 50px 10px rgba(240,189,88,.4)}
+  .card h4{font-size:46px;font-weight:700;margin-bottom:10px}
+  .task{display:flex;align-items:center;gap:18px;padding:18px 0;font-size:30px;font-weight:500;border-top:1px solid var(--line)}
+  .check{width:40px;height:40px;border-radius:12px;background:var(--green);display:grid;place-items:center;flex:none}
+  .check::after{content:"";width:16px;height:8px;border-left:4px solid #fff;border-bottom:4px solid #fff;transform:rotate(-45deg);margin-top:-3px}
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="copy">
+      <div class="brand"><img src="../docs/assets/icon-128.png" alt=""><b>YouTube Home Blocker</b></div>
+      <h1>No YouTube feed.<span>Just tasks.</span></h1>
+      <div></div>
+    </div>
+    <div class="stage">
+      <div class="card">
+        <div class="sun"></div>
+        <h4>Today</h4>
+        <div class="task"><span class="check"></span>Write report</div>
+        <div class="task"><span class="check"></span>Review PR</div>
+        <div class="task"><span class="check"></span>Call dentist</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

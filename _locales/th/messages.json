@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — โฟกัสกับงานของคุณ"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "บล็อกฟีดหน้าแรกของ YouTube และเปลี่ยนเส้นทางไปยัง URL ใดก็ได้ หยุดการเลื่อนดูไม่รู้จบ — การค้นหาและวิดีโอยังใช้งานได้ตามปกติ"
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "นักพัฒนา:"
+  },
+  "ratePrompt": {
+    "message": "ช่วยให้คุณโฟกัสได้ไหม?"
+  },
+  "rateCta": {
+    "message": "ให้คะแนน ★"
   }
 }

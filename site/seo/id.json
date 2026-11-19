@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Cara memblokir beranda YouTube",
+      "title": "Cara Memblokir Feed Beranda YouTube (Gratis, Panduan 2026)",
+      "desc": "Cara gratis dalam 20 detik untuk memblokir feed beranda YouTube: alihkan ke halaman pilihan Anda agar feed tidak pernah dimuat — sementara pencarian, video, dan langganan tetap berfungsi.",
+      "keywords": "cara memblokir beranda youtube, blokir feed beranda youtube, hapus beranda youtube, hentikan beranda youtube, nonaktifkan feed youtube, sembunyikan rekomendasi youtube",
+      "h1": "Cara memblokir feed beranda YouTube",
+      "standfirst": "Feed beranda adalah penyita waktu terbesar di YouTube. Inilah cara tercepat menghapusnya untuk selamanya — tanpa merusak pencarian, video, atau langganan.",
+      "body": [
+        { "t": "p", "html": "Anda membuka YouTube untuk melakukan satu hal, tetapi feed beranda malah menyodorkan setumpuk rekomendasi. Dua puluh menit kemudian Anda lupa untuk apa tadi datang. Kabar baiknya: Anda tidak perlu melawan feed dengan tekad — Anda bisa mencegahnya dimuat sama sekali." },
+        { "t": "h2", "text": "Metode tercepat: alihkan beranda" },
+        { "t": "p", "html": "Sebagian besar ekstensi fokus <em>menyembunyikan</em> feed setelah halaman dimuat, jadi feed sempat tampil sekejap dan masih bisa menggoda. Pendekatan yang lebih bersih adalah mengalihkan beranda sepenuhnya, sehingga <code>youtube.com</code> mendaratkan Anda di halaman yang benar-benar Anda inginkan. Itulah persis yang dilakukan <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — ekstensi Chrome gratis dan open-source yang mengalihkan beranda begitu terbuka, sebelum feed sempat ditampilkan." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Langkah demi langkah" },
+        { "t": "ul", "items": [
+          "<strong>Pasang ekstensinya.</strong> Tambahkan <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> dari Chrome Web Store. Ikonnya muncul di toolbar Anda.",
+          "<strong>Pilih tujuan.</strong> Klik ikonnya dan ketik URL yang lebih ingin Anda lihat — daftar tugas, kalender, dasbor, atau tab kosong. Bawaannya adalah tampilan Todoist Today Anda.",
+          "<strong>Buka YouTube.</strong> Kunjungi <code>youtube.com</code> dan Anda tiba di halaman Anda alih-alih feed. Hanya itu saja."
+        ] },
+        { "t": "h2", "text": "Mengapa mengalihkan lebih baik daripada menyembunyikan feed" },
+        { "t": "ul", "items": [
+          "<strong>Tanpa kilasan rekomendasi.</strong> Pengalihan berjalan pada <code>document_start</code>, sebelum feed digambar — tidak ada yang sempat menarik perhatian Anda.",
+          "<strong>Yang lain tidak rusak.</strong> Hanya beranda persis yang dialihkan. Pencarian, halaman video, langganan, dan riwayat sama sekali tidak tersentuh.",
+          "<strong>Tanpa perlu tekad.</strong> Anda tidak sedang menahan diri dari feed yang ada di depan mata — feed itu memang tidak ada."
+        ] },
+        { "t": "h2", "text": "Apa yang tetap berfungsi" },
+        { "t": "p", "html": "Ini pisau bedah, bukan palu godam. Setelah Anda memasangnya, semua ini tetap berfungsi persis seperti sebelumnya:" },
+        { "t": "ul", "items": [
+          "Pencarian dan setiap hasilnya",
+          "Halaman video dan tontonan individual (termasuk tautan langsung yang dikirim orang kepada Anda)",
+          "Langganan, playlist, riwayat, dan channel"
+        ] },
+        { "t": "h2", "text": "Cara lain untuk memblokirnya" },
+        { "t": "p", "html": "Anda juga bisa memakai ekstensi penyembunyi feed yang menghapus elemen beranda setelah halaman dimuat. Ekstensi seperti itu memberi kontrol rinci di seluruh YouTube, tetapi membiarkan feed tampil dulu. Jika Anda pernah memakainya, inilah perbandingan pendekatan pengalihan dalam <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">panduan alternatif Unhook</a>." }
+      ],
+      "faqH2": "Memblokir beranda YouTube",
+      "faq": [
+        { "q": "Bagaimana cara memblokir hanya beranda YouTube dan tidak yang lain?", "a": "Pasang YouTube Home Blocker. Ia hanya mengalihkan beranda persis (youtube.com) ke halaman pilihan Anda, dan membiarkan pencarian, halaman video, langganan, dan riwayat berfungsi seperti biasa." },
+        { "q": "Apakah ada cara gratis untuk memblokir feed YouTube?", "a": "Ya. YouTube Home Blocker sepenuhnya gratis dan open source. Tanpa akun, tanpa tingkatan berbayar, dan tanpa pelacakan — URL pengalihan Anda hanya disimpan di penyimpanan sync Chrome." },
+        { "q": "Apakah memblokir beranda juga menghentikan Shorts dan rekomendasi?", "a": "Ia menghapus feed beranda, sumber utama scroll tanpa henti dan rekomendasi personal. Anda hanya melihat YouTube saat sengaja mencari atau membuka video, jadi tidak ada lagi yang bisa di-doom-scroll di beranda." },
+        { "q": "Apakah ini berfungsi di Edge, Brave, dan browser Chromium lain?", "a": "Ya. Ini ekstensi Manifest V3 yang dibuat untuk Chrome dan berjalan di browser Chromium mana pun, termasuk Microsoft Edge, Brave, Arc, dan Opera." }
+      ],
+      "finalKicker": "Rebut kembali tab",
+      "finalH2": "Blokir feed beranda dalam 20 detik."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternatif Unhook",
+      "title": "Alternatif Unhook yang Mengalihkan Beranda YouTube (Gratis)",
+      "desc": "Mencari alternatif Unhook? Ekstensi gratis dan open-source ini mengalihkan beranda YouTube sepenuhnya alih-alih menyembunyikan elemen feed — pencarian dan video tetap berfungsi.",
+      "keywords": "alternatif unhook, alternatif unhook youtube, pengganti unhook, sembunyikan rekomendasi youtube, ekstensi blokir feed youtube, youtube bebas gangguan",
+      "h1": "Alternatif Unhook yang mengalihkan beranda alih-alih menyembunyikannya",
+      "standfirst": "Unhook menyembunyikan bagian-bagian YouTube setelah halaman dimuat. YouTube Home Blocker menyingkirkan beranda sepenuhnya — feed tidak pernah ditampilkan. Inilah perbedaannya dan kapan memilih yang mana.",
+      "body": [
+        { "t": "p", "html": "Unhook adalah ekstensi populer untuk merapikan YouTube: ia memungkinkan Anda menyembunyikan feed beranda, sidebar, rekomendasi, Shorts, komentar, dan lainnya. Jika Anda menginginkan kontrol rinci elemen demi elemen seperti itu, ia sangat bagus. Tetapi sebagian orang menginginkan sesuatu yang lebih sederhana — beranda hilang, sisanya dibiarkan, tanpa konfigurasi apa pun." },
+        { "t": "h2", "text": "Apa yang dilakukan Unhook" },
+        { "t": "p", "html": "Unhook bekerja dengan menyembunyikan elemen menggunakan CSS dan skrip setelah halaman YouTube dimuat. Anda mendapatkan daftar panjang sakelar untuk menyalakan atau mematikan masing-masing bagian antarmuka di seluruh situs." },
+        { "t": "h2", "text": "Apa yang dilakukan YouTube Home Blocker secara berbeda" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> tidak menyembunyikan apa pun. Ia mengalihkan beranda persis ke halaman pilihan Anda — daftar tugas, kalender, atau tab kosong — saat itu juga ketika <code>youtube.com</code> terbuka, pada <code>document_start</code>, sebelum feed ditampilkan. Feed beranda sama sekali tidak dimuat, dan setiap bagian lain YouTube dibiarkan sepenuhnya tak tersentuh." },
+        { "t": "h2", "text": "Perbandingan berdampingan" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Pendekatan", "Menyembunyikan elemen setelah dimuat", "Mengalihkan beranda sebelum dimuat"],
+            ["Feed beranda", "Disembunyikan (tetap dimuat)", "Tidak pernah dimuat"],
+            ["Tempat Anda mendarat", "Beranda YouTube yang nyaris kosong", "Halaman apa pun pilihan Anda"],
+            ["Pencarian &amp; video", "Tidak tersentuh", "Tidak tersentuh"],
+            ["Penyembunyian rinci (sidebar, komentar, Shorts)", "Ya — banyak sakelar", "Tidak — hanya beranda, sesuai desain"],
+            ["Konfigurasi", "Banyak opsi", "Satu kolom: URL pengalihan Anda"],
+            ["Pelacakan", "Tidak ada", "Tidak ada"],
+            ["Harga", "Gratis", "Gratis"],
+            ["Open source", "Ya", "Ya (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kapan memilih yang mana" },
+        { "t": "p", "html": "Pilih <strong>Unhook</strong> jika Anda ingin kontrol mendetail atas banyak bagian YouTube — menyembunyikan sidebar, komentar, rak Shorts, kartu akhir, dan sebagainya, sambil tetap menjelajahi beranda." },
+        { "t": "p", "html": "Pilih <strong>YouTube Home Blocker</strong> jika masalah Anda khusus feed beranda dan Anda lebih suka mendarat di tempat yang berguna daripada menatap YouTube yang dikupas habis. Ini satu pengaturan saja, feed tidak pernah ditampilkan, dan tidak ada yang lain berubah." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Siapkan dalam 20 detik" },
+        { "t": "ul", "items": [
+          "Pasang dari <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Klik ikonnya dan masukkan ke mana beranda seharusnya mengarahkan Anda.",
+          "Buka <code>youtube.com</code> — Anda mendarat di halaman Anda, bukan feed. Baru pertama kali? Lihat <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">panduan langkah demi langkah</a>."
+        ] }
+      ],
+      "faqH2": "Beralih dari Unhook",
+      "faq": [
+        { "q": "Apakah YouTube Home Blocker alternatif Unhook yang gratis?", "a": "Ya. Ia gratis dan open source (MIT), tanpa akun dan tanpa pelacakan. Pendekatannya berbeda dari Unhook: alih-alih menyembunyikan feed setelah dimuat, ia mengalihkan beranda sepenuhnya sehingga feed tidak pernah ditampilkan." },
+        { "q": "Bisakah ia menyembunyikan sidebar, komentar, dan Shorts seperti Unhook?", "a": "Tidak — dan itu memang disengaja. YouTube Home Blocker hanya mengalihkan feed beranda. Jika Anda butuh penyembunyian rinci di seluruh YouTube, Unhook lebih cocok; jika Anda hanya ingin beranda hilang tanpa konfigurasi, yang ini lebih sederhana." },
+        { "q": "Bisakah saya menjalankan keduanya sekaligus?", "a": "Ya. Keduanya melakukan hal berbeda dan tidak berbenturan: pengalihan berjalan di beranda, dan Unhook tetap bisa merapikan halaman yang Anda kunjungi." },
+        { "q": "Apakah ini memperlambat YouTube?", "a": "Tidak. Ia hanya beberapa kilobyte JavaScript murni tanpa proses latar belakang, dan pengalihan berjalan sebelum halaman ditampilkan." }
+      ],
+      "finalKicker": "Pendekatan yang lebih sederhana",
+      "finalH2": "Lewati feed. Mendarat di tugas Anda."
+    }
+  ]
+}

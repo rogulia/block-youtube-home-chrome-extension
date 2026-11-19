@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — Konzentriere dich auf deine Aufgaben"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "YouTube-Startseite blockieren und auf eine beliebige URL umleiten. Schluss mit endlosem Scrollen — Suche und Videos bleiben nutzbar."
@@ -32,5 +32,11 @@
   },
   "footerDeveloper": {
     "message": "Entwickler:"
+  },
+  "ratePrompt": {
+    "message": "Hilft es dir, fokussiert zu bleiben?"
+  },
+  "rateCta": {
+    "message": "Bewerten ★"
   }
 }

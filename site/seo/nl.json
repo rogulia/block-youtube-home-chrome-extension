@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Hoe blokkeer je de YouTube-startpagina",
+      "title": "Hoe Blokkeer Je de YouTube-Startpaginafeed (Gratis, Gids 2026)",
+      "desc": "Een gratis manier om in 20 seconden de YouTube-startpaginafeed te blokkeren: leid hem om naar een pagina naar keuze zodat de feed nooit laadt — terwijl zoeken, video's en abonnementen gewoon blijven werken.",
+      "keywords": "youtube startpagina blokkeren, youtube feed verwijderen, youtube startfeed uitschakelen, youtube startpagina omleiden, youtube aanbevelingen verbergen, hoe blokkeer je youtube startpagina, youtube startpagina uitzetten",
+      "h1": "Hoe blokkeer je de YouTube-startpaginafeed",
+      "standfirst": "De startpaginafeed is verreweg de grootste tijdverspiller op YouTube. Dit is de snelste manier om hem voorgoed weg te halen — zonder dat zoeken, video's of abonnementen stukgaan.",
+      "body": [
+        { "t": "p", "html": "Je opent YouTube om één ding te doen, en in plaats daarvan krijg je van de startpaginafeed een muur vol aanbevelingen voorgeschoteld. Twintig minuten later ben je vergeten waarom je kwam. Het goede nieuws: je hoeft de feed niet met wilskracht te bevechten — je kunt voorkomen dat hij überhaupt laadt." },
+        { "t": "h2", "text": "De snelste methode: leid de startpagina om" },
+        { "t": "p", "html": "De meeste focus-extensies <em>verbergen</em> de feed nadat de pagina is geladen, dus hij wordt nog een fractie van een seconde weergegeven en kan je nog steeds verleiden. Een schonere aanpak is om de startpagina volledig weg te leiden, zodat <code>youtube.com</code> je op een pagina laat landen die je echt wilt. Dat is precies wat <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> doet — een gratis, open-source Chrome-extensie die de startpagina omleidt op het moment dat hij opent, nog voordat de feed wordt weergegeven." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Stap voor stap" },
+        { "t": "ul", "items": [
+          "<strong>Installeer de extensie.</strong> Voeg <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> toe vanuit de Chrome Web Store. Het pictogram verschijnt in je werkbalk.",
+          "<strong>Kies een bestemming.</strong> Klik op het pictogram en typ de URL die je liever ziet — je takenlijst, agenda, een dashboard of een leeg tabblad. Standaard is dat je Todoist Today-weergave.",
+          "<strong>Open YouTube.</strong> Ga naar <code>youtube.com</code> en je landt op jouw pagina in plaats van op de feed. Dat is het hele idee."
+        ] },
+        { "t": "h2", "text": "Waarom omleiden beter is dan de feed verbergen" },
+        { "t": "ul", "items": [
+          "<strong>Geen flits van aanbevelingen.</strong> De omleiding loopt bij <code>document_start</code>, voordat de feed wordt getekend — er is niets dat je aandacht kan trekken.",
+          "<strong>Er gaat niets anders stuk.</strong> Alleen de exacte startpagina wordt omgeleid. Zoeken, kijkpagina's, abonnementen en geschiedenis blijven onaangeroerd.",
+          "<strong>Geen wilskracht nodig.</strong> Je verzet je niet tegen een feed die vlak voor je neus staat — hij is er gewoon niet."
+        ] },
+        { "t": "h2", "text": "Wat gewoon blijft werken" },
+        { "t": "p", "html": "Dit is een scalpel, geen moker. Nadat je het hebt geïnstalleerd, blijft dit alles precies zo werken als voorheen:" },
+        { "t": "ul", "items": [
+          "Zoeken en elk zoekresultaat",
+          "Losse video- en kijkpagina's (inclusief directe links die mensen je sturen)",
+          "Abonnementen, afspeellijsten, geschiedenis en kanalen"
+        ] },
+        { "t": "h2", "text": "Andere manieren om het te blokkeren" },
+        { "t": "p", "html": "Je kunt ook een feed-verbergende extensie gebruiken die elementen op de startpagina weghaalt nadat de pagina is geladen. Die geven je gedetailleerde controle over heel YouTube, maar laten de feed eerst laden. Heb je er eerder een gebruikt? Zie hoe de omleidingsaanpak zich verhoudt in de <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook-alternatiefgids</a>." }
+      ],
+      "faqH2": "De YouTube-startpagina blokkeren",
+      "faq": [
+        { "q": "Hoe blokkeer ik alleen de YouTube-startpagina en verder niets?", "a": "Installeer YouTube Home Blocker. Het leidt alleen de exacte startpagina (youtube.com) om naar een pagina naar keuze, en laat zoeken, videopagina's, abonnementen en geschiedenis gewoon werken." },
+        { "q": "Is er een gratis manier om de YouTube-feed te blokkeren?", "a": "Ja. YouTube Home Blocker is volledig gratis en open source. Geen accounts, geen betaalde versies en geen tracking — je omleidings-URL wordt alleen opgeslagen in de sync-opslag van Chrome." },
+        { "q": "Stopt het blokkeren van de startpagina ook Shorts en aanbevelingen?", "a": "Het haalt de startfeed weg, de belangrijkste bron van eindeloos scrollen en gepersonaliseerde aanbevelingen. Je ziet YouTube alleen nog wanneer je bewust zoekt of een video opent, dus er blijft niets over om je op de startpagina in te verliezen." },
+        { "q": "Werkt het op Edge, Brave en andere Chromium-browsers?", "a": "Ja. Het is een Manifest V3-extensie gebouwd voor Chrome en draait op elke Chromium-browser, waaronder Microsoft Edge, Brave, Arc en Opera." }
+      ],
+      "finalKicker": "Herover het tabblad",
+      "finalH2": "Blokkeer de startpaginafeed in 20 seconden."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook-alternatief",
+      "title": "Unhook-Alternatief Dat de YouTube-Startpagina Omleidt (Gratis)",
+      "desc": "Op zoek naar een Unhook-alternatief? Deze gratis, open-source extensie leidt de YouTube-startpagina volledig weg in plaats van feed-elementen te verbergen — zoeken en video's blijven werken.",
+      "keywords": "unhook alternatief, alternatief voor unhook, unhook youtube alternatief, youtube feed blokkeren extensie, youtube aanbevelingen verbergen, youtube zonder afleiding, youtube startpagina blokkeren",
+      "h1": "Een Unhook-alternatief dat de startpagina omleidt in plaats van verbergt",
+      "standfirst": "Unhook verbergt delen van YouTube nadat de pagina is geladen. YouTube Home Blocker haalt de startpagina helemaal van tafel — de feed wordt nooit weergegeven. Zo verschillen ze en zo kies je de juiste.",
+      "body": [
+        { "t": "p", "html": "Unhook is een populaire extensie om YouTube op te ruimen: je kunt er de startfeed, zijbalk, aanbevelingen, Shorts, reacties en meer mee verbergen. Wil je dat soort gedetailleerde, element-voor-element controle, dan is hij uitstekend. Maar sommige mensen willen iets eenvoudigers — de startpagina weg, al het andere ongemoeid, nul configuratie." },
+        { "t": "h2", "text": "Wat Unhook doet" },
+        { "t": "p", "html": "Unhook werkt door elementen te verbergen met CSS en scripts nadat een YouTube-pagina is geladen. Je krijgt een lange lijst schakelaars om afzonderlijke onderdelen van de interface op de hele site aan of uit te zetten." },
+        { "t": "h2", "text": "Wat YouTube Home Blocker anders doet" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> verbergt niets. Het leidt de exacte startpagina om naar een pagina naar keuze — je takenlijst, agenda of een leeg tabblad — op het moment dat <code>youtube.com</code> opent, bij <code>document_start</code>, voordat de feed wordt weergegeven. De startpaginafeed laadt helemaal nooit, en elk ander deel van YouTube blijft volledig onaangeroerd." },
+        { "t": "h2", "text": "Naast elkaar" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Aanpak", "Verbergt elementen na het laden", "Leidt de startpagina om vóór het laden"],
+            ["Startfeed", "Verborgen (laadt nog steeds)", "Laadt nooit"],
+            ["Waar je landt", "Vrijwel lege YouTube-startpagina", "Elke pagina naar keuze"],
+            ["Zoeken &amp; video's", "Onaangeroerd", "Onaangeroerd"],
+            ["Gedetailleerd verbergen (zijbalk, reacties, Shorts)", "Ja — veel schakelaars", "Nee — alleen de startpagina, bewust"],
+            ["Configuratie", "Veel opties", "Eén veld: je omleidings-URL"],
+            ["Tracking", "Geen", "Geen"],
+            ["Prijs", "Gratis", "Gratis"],
+            ["Open source", "Ja", "Ja (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Wanneer kies je welke" },
+        { "t": "p", "html": "Kies <strong>Unhook</strong> als je fijnmazige controle wilt over veel onderdelen van YouTube — het verbergen van de zijbalk, reacties, het Shorts-schap, eindkaarten enzovoort, terwijl je de startpagina blijft bekijken." },
+        { "t": "p", "html": "Kies <strong>YouTube Home Blocker</strong> als je probleem specifiek de startpaginafeed is en je liever ergens nuttigs landt dan naar een uitgeklede YouTube kijkt. Het is één instelling, de feed wordt nooit weergegeven, en verder verandert er niets." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Stel het in 20 seconden in" },
+        { "t": "ul", "items": [
+          "Installeer het vanuit de <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Klik op het pictogram en voer in waar de startpagina je naartoe moet sturen.",
+          "Open <code>youtube.com</code> — je landt op jouw pagina, niet op de feed. Nieuw hiermee? Zie de <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">stapsgewijze gids</a>."
+        ] }
+      ],
+      "faqH2": "Overstappen van Unhook",
+      "faq": [
+        { "q": "Is YouTube Home Blocker een gratis Unhook-alternatief?", "a": "Ja. Het is gratis en open source (MIT), zonder accounts en zonder tracking. Het kiest een andere aanpak dan Unhook: in plaats van de feed te verbergen nadat hij is geladen, leidt het de startpagina weg zodat de feed nooit wordt weergegeven." },
+        { "q": "Kan het de zijbalk, reacties en Shorts verbergen zoals Unhook?", "a": "Nee — en dat is bewust. YouTube Home Blocker leidt alleen de startpaginafeed om. Heb je gedetailleerd verbergen over heel YouTube nodig, dan past Unhook beter; wil je alleen de startpagina weg met nul configuratie, dan is dit eenvoudiger." },
+        { "q": "Kan ik ze allebei tegelijk gebruiken?", "a": "Ja. Ze doen verschillende dingen en botsen niet: de omleiding gaat af op de startpagina, en Unhook kan nog steeds de pagina's opruimen die je wel bezoekt." },
+        { "q": "Vertraagt het YouTube?", "a": "Nee. Het is een paar kilobyte gewoon JavaScript zonder achtergrondproces, en de omleiding loopt voordat de pagina wordt weergegeven." }
+      ],
+      "finalKicker": "Een eenvoudigere aanpak",
+      "finalH2": "Sla de feed over. Land op je taken."
+    }
+  ]
+}

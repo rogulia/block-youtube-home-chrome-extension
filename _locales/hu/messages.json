@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — összpontosíts a feladataidra"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Blokkold a YouTube kezdőlap hírfolyamát, és irányítsd át bármely URL-re. Vége a végtelen görgetésnek — keresés és videók működnek."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Fejlesztő:"
+  },
+  "ratePrompt": {
+    "message": "Segít fókuszban maradni?"
+  },
+  "rateCta": {
+    "message": "Értékeld ★"
   }
 }

@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Com bloquejar la pàgina d'inici de YouTube",
+      "title": "Com bloquejar el feed de la pàgina d'inici de YouTube (gratuït, guia 2026)",
+      "desc": "Una manera gratuïta i de 20 segons de bloquejar el feed de la pàgina d'inici de YouTube: redirigeix-lo a qualsevol pàgina que triïs perquè el feed no es carregui mai — mentre la cerca, els vídeos i les subscripcions continuen funcionant.",
+      "keywords": "com bloquejar la pàgina d'inici de youtube, bloquejar el feed d'inici de youtube, treure la pàgina d'inici de youtube, aturar la pàgina d'inici de youtube, desactivar el feed de youtube, amagar les recomanacions de youtube",
+      "h1": "Com bloquejar el feed de la pàgina d'inici de YouTube",
+      "standfirst": "El feed de la pàgina d'inici és el que més temps roba a YouTube. Aquí tens la manera més ràpida d'eliminar-lo per sempre — sense trencar la cerca, els vídeos ni les subscripcions.",
+      "body": [
+        { "t": "p", "html": "Obres YouTube per fer una cosa concreta i el feed de la pàgina d'inici et planta al davant un mur de recomanacions. Vint minuts després ja has oblidat per què hi havies entrat. La bona notícia: no cal que lluitis contra el feed a força de voluntat — pots evitar que es carregui mai." },
+        { "t": "h2", "text": "El mètode més ràpid: redirigir la pàgina d'inici" },
+        { "t": "p", "html": "La majoria d'extensions de concentració <em>amaguen</em> el feed després que la pàgina es carregui, així que encara es renderitza durant una fracció de segon i encara et pot temptar. Un enfocament més net és redirigir la pàgina d'inici del tot, de manera que <code>youtube.com</code> t'aterri en una pàgina que realment vols. Això és exactament el que fa <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — una extensió gratuïta i de codi obert per a Chrome que redirigeix la pàgina d'inici en el moment en què s'obre, abans que el feed es renderitzi." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Pas a pas" },
+        { "t": "ul", "items": [
+          "<strong>Instal·la l'extensió.</strong> Afegeix <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> des de la Chrome Web Store. La icona apareix a la teva barra d'eines.",
+          "<strong>Tria una destinació.</strong> Fes clic a la icona i escriu l'URL que preferiries veure — la teva llista de tasques, el calendari, un tauler o una pestanya en blanc. Per defecte és la vista Todoist Avui.",
+          "<strong>Obre YouTube.</strong> Entra a <code>youtube.com</code> i arribes a la teva pàgina en lloc del feed. Això és tot."
+        ] },
+        { "t": "h2", "text": "Per què redirigir és millor que amagar el feed" },
+        { "t": "ul", "items": [
+          "<strong>Sense flaix de recomanacions.</strong> La redirecció s'executa en el <code>document_start</code>, abans que el feed es pinti — no hi ha res que et cridi l'atenció.",
+          "<strong>No es trenca res més.</strong> Només es redirigeix la pàgina d'inici exacta. La cerca, les pàgines de vídeo, les subscripcions i l'historial queden intactes.",
+          "<strong>Sense necessitat de força de voluntat.</strong> No estàs resistint un feed que tens al davant — simplement no hi és."
+        ] },
+        { "t": "h2", "text": "Què continua funcionant" },
+        { "t": "p", "html": "Això és un bisturí, no un cop de mall. Després d'instal·lar-la, tot això continua funcionant exactament com abans:" },
+        { "t": "ul", "items": [
+          "La cerca i tots els resultats",
+          "Les pàgines de vídeo individuals (incloent-hi els enllaços directes que t'envien)",
+          "Les subscripcions, llistes de reproducció, historial i canals"
+        ] },
+        { "t": "h2", "text": "Altres maneres de bloquejar-lo" },
+        { "t": "p", "html": "També pots fer servir una extensió que amaga el feed traient elements de la pàgina d'inici després que la pàgina es carregui. Aquestes et donen un control granular a tot YouTube, però deixen que el feed es renderitzi primer. Si n'has fet servir alguna, aquí tens com es compara l'enfocament de redirecció a la <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">guia d'alternativa a Unhook</a>." }
+      ],
+      "faqH2": "Bloquejar la pàgina d'inici de YouTube",
+      "faq": [
+        { "q": "Com bloquejo només la pàgina d'inici de YouTube i res més?", "a": "Instal·la YouTube Home Blocker. Redirigeix només la pàgina d'inici exacta (youtube.com) a una pàgina que tries, i deixa la cerca, les pàgines de vídeo, les subscripcions i l'historial funcionant amb normalitat." },
+        { "q": "Hi ha una manera gratuïta de bloquejar el feed de YouTube?", "a": "Sí. YouTube Home Blocker és completament gratuït i de codi obert. No hi ha comptes, ni versions de pagament, ni seguiment — l'URL de redirecció es desa només a l'emmagatzematge sync de Chrome." },
+        { "q": "Bloquejar la pàgina d'inici també atura els Shorts i les recomanacions?", "a": "Elimina el feed d'inici, que és la font principal del desplaçament infinit i les recomanacions personalitzades. Només veus YouTube quan cerques o obres un vídeo deliberadament, així que no queda res per fer scroll compulsiu a la pàgina d'inici." },
+        { "q": "Funcionarà a Edge, Brave i altres navegadors Chromium?", "a": "Sí. És una extensió Manifest V3 creada per a Chrome i funciona en qualsevol navegador Chromium, inclosos Microsoft Edge, Brave, Arc i Opera." }
+      ],
+      "finalKicker": "Recupera la pestanya",
+      "finalH2": "Bloqueja el feed de la pàgina d'inici en 20 segons."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternativa a Unhook",
+      "title": "Alternativa a Unhook que redirigeix la pàgina d'inici de YouTube (gratuït)",
+      "desc": "Busques una alternativa a Unhook? Aquesta extensió gratuïta i de codi obert redirigeix la pàgina d'inici de YouTube del tot en lloc d'amagar elements del feed — la cerca i els vídeos continuen funcionant.",
+      "keywords": "alternativa a unhook, alternativa a unhook youtube, extensió com unhook, amagar les recomanacions de youtube, extensió per bloquejar el feed de youtube, youtube sense distraccions",
+      "h1": "Una alternativa a Unhook que redirigeix la pàgina d'inici en lloc d'amagar-la",
+      "standfirst": "Unhook amaga parts de YouTube després que la pàgina es carregui. YouTube Home Blocker treu la pàgina d'inici del mapa completament — el feed no es renderitza mai. Aquí tens en què es diferencien i quan triar cadascuna.",
+      "body": [
+        { "t": "p", "html": "Unhook és una extensió popular per netejar YouTube: et permet amagar el feed d'inici, la barra lateral, les recomanacions, els Shorts, els comentaris i molt més. Si vols aquest tipus de control granular, element per element, és excel·lent. Però algunes persones volen una cosa més simple — la pàgina d'inici fora, tota la resta intacta, zero configuració." },
+        { "t": "h2", "text": "Què fa Unhook" },
+        { "t": "p", "html": "Unhook funciona amagant elements amb CSS i scripts després que una pàgina de YouTube s'hagi carregat. Obtens una llarga llista d'interruptors per activar o desactivar peces individuals de la interfície a tot el lloc." },
+        { "t": "h2", "text": "Què fa YouTube Home Blocker de manera diferent" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> no amaga res. Redirigeix la pàgina d'inici exacta a una pàgina que tries — la teva llista de tasques, el calendari o una pestanya en blanc — a l'instant que s'obre <code>youtube.com</code>, en el <code>document_start</code>, abans que el feed es renderitzi. El feed de la pàgina d'inici no es carrega mai, i la resta de YouTube queda completament intacta." },
+        { "t": "h2", "text": "Cara a cara" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Enfocament", "Amaga elements després de carregar", "Redirigeix la pàgina d'inici abans de carregar"],
+            ["Feed d'inici", "Amagat (encara es carrega)", "No es carrega mai"],
+            ["On aterres", "Pàgina d'inici de YouTube gairebé buida", "Qualsevol pàgina que triïs"],
+            ["Cerca &amp; vídeos", "Intactes", "Intactes"],
+            ["Amagat granular (barra lateral, comentaris, Shorts)", "Sí — molts interruptors", "No — només la pàgina d'inici, per disseny"],
+            ["Configuració", "Moltes opcions", "Un sol camp: el teu URL de redirecció"],
+            ["Seguiment", "Cap", "Cap"],
+            ["Preu", "Gratuït", "Gratuït"],
+            ["Codi obert", "Sí", "Sí (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Quan triar cadascuna" },
+        { "t": "p", "html": "Tria <strong>Unhook</strong> si vols un control detallat sobre moltes parts de YouTube — amagar la barra lateral, els comentaris, la lleixa de Shorts, les targetes finals, etc., mentre continues navegant per la pàgina d'inici." },
+        { "t": "p", "html": "Tria <strong>YouTube Home Blocker</strong> si el teu problema és específicament el feed de la pàgina d'inici i prefereixes aterrar en algun lloc útil que mirar un YouTube retallat. És una sola configuració, el feed no es renderitza mai i no canvia res més." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Configura-la en 20 segons" },
+        { "t": "ul", "items": [
+          "Instal·la-la des de la <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Fes clic a la icona i escriu on ha d'enviar-te la pàgina d'inici.",
+          "Obre <code>youtube.com</code> — aterres a la teva pàgina, no al feed. Nou en això? Consulta la <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">guia pas a pas</a>."
+        ] }
+      ],
+      "faqH2": "Canviar d'Unhook",
+      "faq": [
+        { "q": "YouTube Home Blocker és una alternativa gratuïta a Unhook?", "a": "Sí. És gratuïta i de codi obert (MIT), sense comptes ni seguiment. Té un enfocament diferent d'Unhook: en lloc d'amagar el feed després que es carregui, redirigeix la pàgina d'inici del tot perquè el feed no es renderitzi mai." },
+        { "q": "Pot amagar la barra lateral, els comentaris i els Shorts com Unhook?", "a": "No — i és deliberat. YouTube Home Blocker només redirigeix el feed de la pàgina d'inici. Si necessites amagat granular a tot YouTube, Unhook és la millor opció; si només vols la pàgina d'inici fora amb zero configuració, això és més simple." },
+        { "q": "Puc fer servir totes dues alhora?", "a": "Sí. Fan coses diferents i no entren en conflicte: la redirecció es dispara a la pàgina d'inici, i Unhook encara pot endreçar les pàgines que sí que visites." },
+        { "q": "Alenteix YouTube?", "a": "No. Són uns pocs kilobytes de JavaScript senzill sense cap procés en segon pla, i la redirecció s'executa abans que la pàgina es renderitzi." }
+      ],
+      "finalKicker": "Un enfocament més simple",
+      "finalH2": "Salta't el feed. Aterra a les teves tasques."
+    }
+  ]
+}

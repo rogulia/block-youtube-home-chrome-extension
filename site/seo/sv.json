@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Så blockerar du YouTubes startsida",
+      "title": "Så blockerar du YouTubes startsideflöde (gratis, guide 2026)",
+      "desc": "Ett gratis sätt att blockera YouTubes startsideflöde på 20 sekunder: omdirigera det till valfri sida så att flödet aldrig laddas — medan sök, videor och prenumerationer fortsätter att fungera.",
+      "keywords": "blockera youtube startsida, blockera youtube startflöde, ta bort youtube startsida, stoppa youtube startsida, stäng av youtube-flöde, dölj youtube-rekommendationer",
+      "h1": "Så blockerar du YouTubes startsideflöde",
+      "standfirst": "Startsideflödet är den enskilt största tidstjuven på YouTube. Här är det snabbaste sättet att bli av med det för gott — utan att förstöra sök, videor eller prenumerationer.",
+      "body": [
+        { "t": "p", "html": "Du öppnar YouTube för att göra en enda sak, och startsideflödet ger dig i stället en vägg av rekommendationer. Tjugo minuter senare har du glömt varför du kom. Den goda nyheten: du behöver inte bekämpa flödet med viljestyrka — du kan hindra det från att ens laddas." },
+        { "t": "h2", "text": "Den snabbaste metoden: omdirigera startsidan" },
+        { "t": "p", "html": "De flesta fokustillägg <em>döljer</em> flödet efter att sidan laddats, så det syns en bråkdel av en sekund och kan fortfarande fresta dig. Ett renare grepp är att omdirigera startsidan bort helt, så att <code>youtube.com</code> landar dig på en sida du faktiskt vill se. Det är precis vad <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> gör — ett gratis Chrome-tillägg med öppen källkod som omdirigerar startsidan i samma stund den öppnas, innan flödet renderas." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Steg för steg" },
+        { "t": "ul", "items": [
+          "<strong>Installera tillägget.</strong> Lägg till <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> från Chrome Web Store. Ikonen visas i verktygsfältet.",
+          "<strong>Välj en destination.</strong> Klicka på ikonen och skriv in URL:en du hellre vill se — din uppgiftslista, kalender, en dashboard eller en tom flik. Standard är din Idag-vy i Todoist.",
+          "<strong>Öppna YouTube.</strong> Gå till <code>youtube.com</code> så hamnar du på din sida i stället för flödet. Det är hela grejen."
+        ] },
+        { "t": "h2", "text": "Varför omdirigering slår att dölja flödet" },
+        { "t": "ul", "items": [
+          "<strong>Ingen blixt av rekommendationer.</strong> Omdirigeringen körs vid <code>document_start</code>, innan flödet ritas upp — det finns inget som fångar ögat.",
+          "<strong>Inget annat går sönder.</strong> Endast själva startsidan omdirigeras. Sök, videosidor, prenumerationer och historik lämnas orörda.",
+          "<strong>Ingen viljestyrka krävs.</strong> Du kämpar inte mot ett flöde som ligger där framför dig — det finns helt enkelt inte där."
+        ] },
+        { "t": "h2", "text": "Vad som fortfarande fungerar" },
+        { "t": "p", "html": "Det här är en skalpell, inte en slägga. När du installerat det fortsätter allt detta att fungera precis som förut:" },
+        { "t": "ul", "items": [
+          "Sök och varje resultat",
+          "Enskilda video- och visningssidor (inklusive direktlänkar som folk skickar dig)",
+          "Prenumerationer, spellistor, historik och kanaler"
+        ] },
+        { "t": "h2", "text": "Andra sätt att blockera det" },
+        { "t": "p", "html": "Du kan också använda ett flödesdöljande tillägg som tar bort element på startsidan efter att sidan laddats. De ger dig detaljerad kontroll över hela YouTube men låter flödet renderas först. Har du använt ett sådant tidigare kan du se hur omdirigeringsgreppet står sig i <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">guiden om Unhook-alternativet</a>." }
+      ],
+      "faqH2": "Att blockera YouTubes startsida",
+      "faq": [
+        { "q": "Hur blockerar jag bara YouTubes startsida och inget annat?", "a": "Installera YouTube Home Blocker. Det omdirigerar bara den exakta startsidan (youtube.com) till en sida du väljer, och låter sök, videosidor, prenumerationer och historik fungera som vanligt." },
+        { "q": "Finns det ett gratis sätt att blockera YouTube-flödet?", "a": "Ja. YouTube Home Blocker är helt gratis och har öppen källkod. Det finns inga konton, inga betalnivåer och ingen spårning — din omdirigerings-URL lagras bara i Chromes synk-lagring." },
+        { "q": "Stoppar blockeringen av startsidan även Shorts och rekommendationer?", "a": "Den tar bort startflödet, som är den huvudsakliga källan till oändligt skrollande och personliga rekommendationer. Du ser bara YouTube när du medvetet söker eller öppnar en video, så det finns inget kvar att fastna i på startsidan." },
+        { "q": "Fungerar det på Edge, Brave och andra Chromium-webbläsare?", "a": "Ja. Det är ett Manifest V3-tillägg byggt för Chrome och körs på alla Chromium-webbläsare, inklusive Microsoft Edge, Brave, Arc och Opera." }
+      ],
+      "finalKicker": "Ta tillbaka fliken",
+      "finalH2": "Blockera startsideflödet på 20 sekunder."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook-alternativ",
+      "title": "Unhook-alternativ som omdirigerar YouTubes startsida (gratis)",
+      "desc": "Letar du efter ett Unhook-alternativ? Det här gratis tillägget med öppen källkod omdirigerar YouTubes startsida bort helt i stället för att dölja flödeselement — sök och videor fortsätter att fungera.",
+      "keywords": "unhook-alternativ, unhook youtube alternativ, alternativ till unhook, dölj youtube-rekommendationer, tillägg för att blockera youtube-flöde, distraktionsfritt youtube",
+      "h1": "Ett Unhook-alternativ som omdirigerar startsidan i stället för att dölja den",
+      "standfirst": "Unhook döljer delar av YouTube efter att sidan laddats. YouTube Home Blocker tar bort startsidan helt från bordet — flödet renderas aldrig. Så här skiljer de sig och när du bör välja vilket.",
+      "body": [
+        { "t": "p", "html": "Unhook är ett populärt tillägg för att städa upp YouTube: det låter dig dölja startflödet, sidofältet, rekommendationer, Shorts, kommentarer och mer. Vill du ha den sortens detaljerade kontroll, element för element, är det utmärkt. Men vissa vill ha något enklare — startsidan borta, allt annat orört, noll konfiguration." },
+        { "t": "h2", "text": "Vad Unhook gör" },
+        { "t": "p", "html": "Unhook fungerar genom att dölja element med CSS och skript efter att en YouTube-sida laddats. Du får en lång lista med reglage för att slå på eller av enskilda delar av gränssnittet på hela sajten." },
+        { "t": "h2", "text": "Vad YouTube Home Blocker gör annorlunda" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> döljer ingenting. Det omdirigerar den exakta startsidan till en sida du väljer — din uppgiftslista, kalender eller en tom flik — i samma stund <code>youtube.com</code> öppnas, vid <code>document_start</code>, innan flödet renderas. Startsideflödet laddas aldrig alls, och varje annan del av YouTube lämnas helt orörd." },
+        { "t": "h2", "text": "Sida vid sida" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Metod", "Döljer element efter laddning", "Omdirigerar startsidan före laddning"],
+            ["Startflöde", "Dolt (laddas ändå)", "Laddas aldrig"],
+            ["Var du hamnar", "Nästan tom YouTube-startsida", "Vilken sida du än väljer"],
+            ["Sök &amp; videor", "Orört", "Orört"],
+            ["Detaljerad döljning (sidofält, kommentarer, Shorts)", "Ja — många reglage", "Nej — bara startsidan, avsiktligt"],
+            ["Konfiguration", "Massor av val", "Ett fält: din omdirigerings-URL"],
+            ["Spårning", "Ingen", "Ingen"],
+            ["Pris", "Gratis", "Gratis"],
+            ["Öppen källkod", "Ja", "Ja (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "När du bör välja vilket" },
+        { "t": "p", "html": "Välj <strong>Unhook</strong> om du vill ha finkornig kontroll över många delar av YouTube — dölja sidofältet, kommentarer, Shorts-hyllan, slutkort och så vidare, samtidigt som du fortfarande bläddrar på startsidan." },
+        { "t": "p", "html": "Välj <strong>YouTube Home Blocker</strong> om ditt problem specifikt är startsideflödet och du hellre landar någonstans användbart än tittar på ett avskalat YouTube. Det är en enda inställning, flödet renderas aldrig, och inget annat ändras." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Ställ in det på 20 sekunder" },
+        { "t": "ul", "items": [
+          "Installera det från <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Klicka på ikonen och ange vart startsidan ska skicka dig.",
+          "Öppna <code>youtube.com</code> — du hamnar på din sida, inte flödet. Ny på det här? Se <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">guiden steg för steg</a>."
+        ] }
+      ],
+      "faqH2": "Byta från Unhook",
+      "faq": [
+        { "q": "Är YouTube Home Blocker ett gratis Unhook-alternativ?", "a": "Ja. Det är gratis och har öppen källkod (MIT), utan konton och utan spårning. Det använder ett annat grepp än Unhook: i stället för att dölja flödet efter att det laddats omdirigerar det startsidan bort så att flödet aldrig renderas." },
+        { "q": "Kan det dölja sidofältet, kommentarer och Shorts som Unhook?", "a": "Nej — och det är avsiktligt. YouTube Home Blocker omdirigerar bara startsideflödet. Behöver du detaljerad döljning över hela YouTube passar Unhook bättre; vill du bara ha startsidan borta med noll konfiguration är det här enklare." },
+        { "q": "Kan jag köra båda samtidigt?", "a": "Ja. De gör olika saker och krockar inte: omdirigeringen utlöses på startsidan, och Unhook kan fortfarande snygga till de sidor du faktiskt besöker." },
+        { "q": "Gör det YouTube långsammare?", "a": "Nej. Det är några kilobyte ren JavaScript utan bakgrundsprocess, och omdirigeringen körs innan sidan renderas." }
+      ],
+      "finalKicker": "Ett enklare grepp",
+      "finalH2": "Hoppa över flödet. Landa på dina uppgifter."
+    }
+  ]
+}

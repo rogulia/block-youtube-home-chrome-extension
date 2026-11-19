@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Kā bloķēt YouTube sākumlapu",
+      "title": "Kā bloķēt YouTube sākumlapas plūsmu (bez maksas, 2026. gada ceļvedis)",
+      "desc": "Bezmaksas veids, kā 20 sekundēs bloķēt YouTube sākumlapas plūsmu: novirzi to uz jebkuru tavu izvēlētu lapu, lai plūsma vairs neielādētos — meklēšana, video un abonementi turpina darboties.",
+      "keywords": "kā bloķēt youtube sākumlapu, bloķēt youtube plūsmu, noņemt youtube sākumlapu, apturēt youtube sākumlapu, atspējot youtube plūsmu, slēpt youtube ieteikumus",
+      "h1": "Kā bloķēt YouTube sākumlapas plūsmu",
+      "standfirst": "Sākumlapas plūsma ir lielākais laika izniekotājs YouTube. Šeit ir ātrākais veids, kā to noņemt uz visiem laikiem — nesabojājot meklēšanu, video un abonementus.",
+      "body": [
+        { "t": "p", "html": "Tu atver YouTube, lai izdarītu vienu lietu, bet sākumlapas plūsma tā vietā tev pasniedz veselu ieteikumu sienu. Pēc divdesmit minūtēm tu jau esi aizmirsis, kāpēc atnāci. Labā ziņa: tev nav jācīnās ar plūsmu ar gribasspēku — tu vari panākt, lai tā vispār neielādētos." },
+        { "t": "h2", "text": "Ātrākā metode: novirzi sākumlapu" },
+        { "t": "p", "html": "Vairums fokusa paplašinājumu <em>slēpj</em> plūsmu pēc lapas ielādes, tāpēc tā uz mirkli tomēr tiek attēlota un joprojām var tevi kārdināt. Tīrāka pieeja ir novirzīt no sākumlapas pilnībā, lai <code>youtube.com</code> tevi nogādā lapā, ko tu patiešām gribi redzēt. Tieši to arī dara <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — bezmaksas atvērtā koda Chrome paplašinājums, kas novirza no sākumlapas brīdī, kad tā atveras, pirms plūsma tiek attēlota." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Soli pa solim" },
+        { "t": "ul", "items": [
+          "<strong>Instalē paplašinājumu.</strong> Pievieno <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> no Chrome Web Store. Ikona parādās tavā rīkjoslā.",
+          "<strong>Izvēlies galamērķi.</strong> Noklikšķini uz ikonas un ievadi URL, ko labprātāk redzētu — savu uzdevumu sarakstu, kalendāru, informācijas paneli vai tukšu cilni. Pēc noklusējuma tas ir tavs Todoist Today skats.",
+          "<strong>Atver YouTube.</strong> Ieej <code>youtube.com</code> un nokļūsti savā lapā, nevis plūsmā. Tas arī viss."
+        ] },
+        { "t": "h2", "text": "Kāpēc novirzīšana ir labāka par plūsmas slēpšanu" },
+        { "t": "ul", "items": [
+          "<strong>Nekāda ieteikumu uzplaiksnījuma.</strong> Novirzīšana notiek <code>document_start</code> brīdī, pirms plūsma tiek uzzīmēta — nav nekā, kas pievērstu tavu skatienu.",
+          "<strong>Nekas cits netiek sabojāts.</strong> Tiek novirzīta tikai pati sākumlapa. Meklēšana, video lapas, abonementi un vēsture paliek neskarti.",
+          "<strong>Nav vajadzīgs gribasspēks.</strong> Tu nepretojies plūsmai, kas ir turpat blakus — tās vienkārši nav."
+        ] },
+        { "t": "h2", "text": "Kas joprojām strādā" },
+        { "t": "p", "html": "Tas ir skalpelis, nevis āmurs. Pēc instalēšanas viss turpmāk minētais turpina darboties tieši tāpat kā iepriekš:" },
+        { "t": "ul", "items": [
+          "Meklēšana un katrs rezultāts",
+          "Atsevišķas video un skatīšanās lapas (arī tiešās saites, ko tev sūta citi)",
+          "Abonementi, atskaņošanas saraksti, vēsture un kanāli"
+        ] },
+        { "t": "h2", "text": "Citi veidi, kā to bloķēt" },
+        { "t": "p", "html": "Vari izmantot arī plūsmu slēpjošu paplašinājumu, kas noņem sākumlapas elementus pēc lapas ielādes. Tie sniedz precīzu kontroli visā YouTube, bet ļauj plūsmai vispirms attēloties. Ja esi kādu no tiem lietojis agrāk, šeit ir salīdzinājums ar novirzīšanas pieeju: <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook alternatīvas ceļvedis</a>." }
+      ],
+      "faqH2": "YouTube sākumlapas bloķēšana",
+      "faq": [
+        { "q": "Kā es varu bloķēt tikai YouTube sākumlapu un neko citu?", "a": "Instalē YouTube Home Blocker. Tas novirza tikai pašu sākumlapu (youtube.com) uz tavu izvēlētu lapu, bet meklēšana, video lapas, abonementi un vēsture turpina darboties kā parasts." },
+        { "q": "Vai ir bezmaksas veids, kā bloķēt YouTube plūsmu?", "a": "Jā. YouTube Home Blocker ir pilnībā bezmaksas un ar atvērtu kodu. Nav nekādu kontu, nekādu maksas versiju un nekādas izsekošanas — tavs novirzīšanas URL tiek glabāts tikai Chrome sinhronizācijas krātuvē." },
+        { "q": "Vai sākumlapas bloķēšana aptur arī Shorts un ieteikumus?", "a": "Tā noņem sākumlapas plūsmu, kas ir galvenais bezgalīgās ritināšanas un personalizēto ieteikumu avots. Tu redzi YouTube tikai tad, kad apzināti meklē vai atver video, tāpēc sākumlapā vairs nav nekā, ko bezgalīgi ritināt." },
+        { "q": "Vai tas darbosies ar Edge, Brave un citiem Chromium pārlūkiem?", "a": "Jā. Tas ir Manifest V3 paplašinājums, veidots Chrome, un tas darbojas jebkurā Chromium pārlūkā, tostarp Microsoft Edge, Brave, Arc un Opera." }
+      ],
+      "finalKicker": "Atgūsti savu cilni",
+      "finalH2": "Bloķē sākumlapas plūsmu 20 sekundēs."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook alternatīva",
+      "title": "Unhook alternatīva, kas novirza YouTube sākumlapu (bez maksas)",
+      "desc": "Meklē Unhook alternatīvu? Šis bezmaksas atvērtā koda paplašinājums novirza no YouTube sākumlapas pilnībā, nevis slēpj plūsmas elementus — meklēšana un video turpina darboties.",
+      "keywords": "unhook alternatīva, unhook youtube alternatīva, alternatīva unhook, slēpt youtube ieteikumus, youtube plūsmas bloķētājs, youtube bez uzmanības novēršanas",
+      "h1": "Unhook alternatīva, kas novirza sākumlapu, nevis to slēpj",
+      "standfirst": "Unhook slēpj YouTube daļas pēc lapas ielādes. YouTube Home Blocker noņem sākumlapu pilnībā — plūsma vispār netiek attēlota. Šeit ir, ar ko tie atšķiras un kad izvēlēties kuru.",
+      "body": [
+        { "t": "p", "html": "Unhook ir populārs paplašinājums YouTube sakārtošanai: tas ļauj slēpt sākumlapas plūsmu, sānjoslu, ieteikumus, Shorts, komentārus un vēl vairāk. Ja tev vajag tieši tādu precīzu, elementu pa elementam kontroli, tas ir lielisks. Bet daži cilvēki vēlas kaut ko vienkāršāku — lai sākumlapas nav, viss pārējais paliek neskarts, nulle konfigurācijas." },
+        { "t": "h2", "text": "Ko dara Unhook" },
+        { "t": "p", "html": "Unhook darbojas, slēpjot elementus ar CSS un skriptiem pēc tam, kad YouTube lapa ir ielādēta. Tu iegūsti garu slēdžu sarakstu, ar ko ieslēgt vai izslēgt atsevišķas saskarnes daļas visā vietnē." },
+        { "t": "h2", "text": "Ko YouTube Home Blocker dara citādi" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> neko neslēpj. Tas novirza pašu sākumlapu uz tavu izvēlētu lapu — uzdevumu sarakstu, kalendāru vai tukšu cilni — brīdī, kad atveras <code>youtube.com</code>, <code>document_start</code> posmā, pirms plūsma tiek attēlota. Sākumlapas plūsma vispār neielādējas, un katra cita YouTube daļa paliek pilnīgi neskarta." },
+        { "t": "h2", "text": "Blakus salīdzinājumā" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Pieeja", "Slēpj elementus pēc ielādes", "Novirza sākumlapu pirms ielādes"],
+            ["Sākumlapas plūsma", "Paslēpta (tomēr ielādējas)", "Nekad neielādējas"],
+            ["Kur tu nokļūsti", "Gandrīz tukšā YouTube sākumlapā", "Jebkurā tavā izvēlētā lapā"],
+            ["Meklēšana &amp; video", "Neskarti", "Neskarti"],
+            ["Precīza slēpšana (sānjosla, komentāri, Shorts)", "Jā — daudz slēdžu", "Nē — pēc būtības tikai sākumlapa"],
+            ["Konfigurācija", "Daudz iespēju", "Viens lauks: tavs novirzīšanas URL"],
+            ["Izsekošana", "Nekādas", "Nekādas"],
+            ["Cena", "Bezmaksas", "Bezmaksas"],
+            ["Atvērtais kods", "Jā", "Jā (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kad kuru izvēlēties" },
+        { "t": "p", "html": "Izvēlies <strong>Unhook</strong>, ja gribi precīzu kontroli pār daudzām YouTube daļām — slēpt sānjoslu, komentārus, Shorts plauktu, beigu kartītes un tā tālāk, joprojām pārlūkojot sākumlapu." },
+        { "t": "p", "html": "Izvēlies <strong>YouTube Home Blocker</strong>, ja tava problēma ir tieši sākumlapas plūsma un tu labprātāk nokļūtu kaut kur noderīgā, nevis skatītos uz noplukušu YouTube. Tas ir viens iestatījums, plūsma nekad netiek attēlota, un nekas cits nemainās." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Iestati to 20 sekundēs" },
+        { "t": "ul", "items": [
+          "Instalē to no <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Noklikšķini uz ikonas un ievadi, kurp sākumlapai tevi nosūtīt.",
+          "Atver <code>youtube.com</code> — tu nokļūsti savā lapā, nevis plūsmā. Esi šeit pirmoreiz? Skati <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">soli pa solim ceļvedi</a>."
+        ] }
+      ],
+      "faqH2": "Pāreja no Unhook",
+      "faq": [
+        { "q": "Vai YouTube Home Blocker ir bezmaksas Unhook alternatīva?", "a": "Jā. Tas ir bezmaksas un ar atvērtu kodu (MIT), bez kontiem un bez izsekošanas. Tam ir cita pieeja nekā Unhook: tā vietā, lai slēptu plūsmu pēc ielādes, tas novirza no sākumlapas, lai plūsma vispār netiktu attēlota." },
+        { "q": "Vai tas var slēpt sānjoslu, komentārus un Shorts kā Unhook?", "a": "Nē — un tas ir apzināti. YouTube Home Blocker novirza tikai sākumlapas plūsmu. Ja tev vajag precīzu slēpšanu visā YouTube, Unhook būs labāka izvēle; ja vienkārši gribi, lai sākumlapas nav bez nekādas konfigurācijas, šis ir vienkāršāks." },
+        { "q": "Vai es varu darbināt abus vienlaikus?", "a": "Jā. Tie dara dažādas lietas un nekonfliktē: novirzīšana nostrādā sākumlapā, un Unhook joprojām var sakārtot tās lapas, ko tu apmeklē." },
+        { "q": "Vai tas palēnina YouTube?", "a": "Nē. Tie ir daži kilobaiti tīra JavaScript bez fona procesa, un novirzīšana notiek pirms lapas uzzīmēšanas." }
+      ],
+      "finalKicker": "Vienkāršāka pieeja",
+      "finalH2": "Izlaid plūsmu. Nokļūsti pie saviem uzdevumiem."
+    }
+  ]
+}

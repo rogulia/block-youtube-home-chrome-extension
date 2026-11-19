@@ -416,7 +416,7 @@
       filter: blur(10px);
     }
     .demo-frame { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 44px 84px -44px rgba(33, 48, 41, 0.5); }
-    .demo-frame video { width: 100%; height: auto; display: block; }
+    .demo-frame iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; display: block; border: 0; }
 
     /* ---- features ---- */
     .feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
@@ -507,6 +507,33 @@
       * { animation: none !important; transition: none !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+    /* ---- SEO article pages ---- */
+    .article { max-width: 760px; margin: 0 auto; padding: 56px 0 8px; }
+    .crumb { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    .crumb a { color: var(--green-deep); font-weight: 600; }
+    .article h1 { font-size: clamp(32px, 5vw, 50px); font-weight: 700; margin: 10px 0 0; }
+    .article .standfirst { font-size: 19px; color: var(--muted); margin-top: 18px; max-width: 62ch; }
+    .article h2 { font-size: clamp(24px, 3.4vw, 32px); font-weight: 700; margin: 46px 0 0; }
+    .article h3 { font-family: var(--disp); font-size: 20px; font-weight: 700; margin: 30px 0 0; }
+    .article p { margin-top: 16px; max-width: 68ch; }
+    .article ul { margin: 16px 0 0; padding-left: 4px; list-style: none; max-width: 68ch; }
+    .article li { position: relative; padding-left: 30px; margin-top: 12px; }
+    .article li::before {
+      content: ""; position: absolute; left: 4px; top: 9px;
+      width: 8px; height: 8px; border-radius: 50%; background: var(--green);
+      box-shadow: 0 0 0 4px var(--green-soft);
+    }
+    .article a.inline { color: var(--green-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .cta-inline { margin: 34px 0 0; }
+    .cmp { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 24px;
+      background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-size: 15px; }
+    .cmp th, .cmp td { text-align: left; padding: 15px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .cmp thead th { font-family: var(--disp); font-size: 14px; background: var(--green-soft); color: var(--green-deep); }
+    .cmp tbody tr:last-child td { border-bottom: 0; }
+    .cmp td:first-child { font-weight: 600; color: var(--ink); }
+    .cmp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    @media (max-width: 600px) { .article { padding-top: 36px; } }
 </style>
 
 
@@ -585,16 +612,14 @@
         </div>
         <div class="demo-wrap reveal">
           <div class="demo-frame">
-            <video
-              src="/block-youtube-home-chrome-extension/assets/demo.mp4"
-              poster="/block-youtube-home-chrome-extension/assets/demo-poster.png"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="metadata"
-              aria-label="Откройте YouTube — попадёте на Todoist или любую другую выбранную страницу."
-            ></video>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/5tejN22QhXw?rel=0"
+              title="Откройте YouTube — попадёте на Todoist или любую другую выбранную страницу."
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
           </div>
         </div>
       </div>
@@ -666,6 +691,7 @@
     <footer>
       <div class="wrap">
         <span>YouTube Home Blocker — Redirect &amp; Focus · Лицензия MIT</span>
+        <span class="guides"><a href="https://rogulia.github.io/block-youtube-home-chrome-extension/ru/how-to-block-youtube-homepage/">Как заблокировать главную страницу YouTube</a>&nbsp;·&nbsp;<a href="https://rogulia.github.io/block-youtube-home-chrome-extension/ru/unhook-alternative/">Альтернатива Unhook</a></span>
         <span>
           <a href="https://github.com/rogulia/block-youtube-home-chrome-extension">GitHub</a>
           &nbsp;·&nbsp;

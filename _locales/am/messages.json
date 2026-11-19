@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — በተግባሮችዎ ላይ ያተኩሩ"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "የYouTube መነሻ ገጽ ዥረት አግድ እና ወደ ማንኛውም URL አዙር። ማለቂያ የሌለው ማሸብለል አቁም — ፍለጋና ቪዲዮዎች እንደተለመደው ይሰራሉ።"
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "ገንቢ:"
+  },
+  "ratePrompt": {
+    "message": "ማተኮር እየረዳዎት ነው?"
+  },
+  "rateCta": {
+    "message": "ደረጃ ይስጡ ★"
   }
 }

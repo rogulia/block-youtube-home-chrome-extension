@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Hogyan blokkold a YouTube kezdőlapját",
+      "title": "Hogyan blokkold a YouTube kezdőlap feedjét (ingyenes, 2026-os útmutató)",
+      "desc": "Egy ingyenes, 20 másodperces módszer a YouTube kezdőlap feedjének blokkolására: irányítsd át egy általad választott oldalra, hogy a feed soha ne töltődjön be — miközben a keresés, a videók és a feliratkozások továbbra is működnek.",
+      "keywords": "youtube kezdőlap blokkolása, youtube kezdőlap feed blokkolása, youtube kezdőlap eltávolítása, youtube feed leállítása, youtube feed kikapcsolása, youtube ajánlások elrejtése",
+      "h1": "Hogyan blokkold a YouTube kezdőlap feedjét",
+      "standfirst": "A kezdőlap feedje a YouTube legnagyobb időrablója. Íme a leggyorsabb módja, hogy végleg megszabadulj tőle — a keresés, a videók és a feliratkozások megtörése nélkül.",
+      "body": [
+        { "t": "p", "html": "Megnyitod a YouTube-ot egyetlen dolog miatt, a kezdőlap feedje pedig egy fal ajánlást tol eléd helyette. Húsz perccel később már elfelejtetted, miért is jöttél. A jó hír: nem kell akaraterővel harcolnod a feed ellen — megakadályozhatod, hogy egyáltalán betöltődjön." },
+        { "t": "h2", "text": "A leggyorsabb módszer: irányítsd át a kezdőlapot" },
+        { "t": "p", "html": "A legtöbb fókuszbővítmény az oldal betöltése után <em>rejti el</em> a feedet, így az egy pillanatra mégis megjelenik, és továbbra is csábíthat. Tisztább megközelítés, ha a kezdőlapot teljesen elirányítod, hogy a <code>youtube.com</code> egy olyan oldalon tegyen le, amit valóban látni akarsz. Pontosan ezt teszi a <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — egy ingyenes, nyílt forráskódú Chrome-bővítmény, amely abban a pillanatban átirányítja a kezdőlapot, amikor megnyílik, még mielőtt a feed megjelenne." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Lépésről lépésre" },
+        { "t": "ul", "items": [
+          "<strong>Telepítsd a bővítményt.</strong> Add hozzá a <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a>-t a Chrome Web Store-ból. Az ikon megjelenik az eszköztáradon.",
+          "<strong>Válassz célt.</strong> Kattints az ikonra, és írd be a URL-t, amit inkább látnál — a feladatlistádat, a naptáradat, egy irányítópultot vagy egy üres lapot. Alapértelmezés szerint a Todoist Today nézeted.",
+          "<strong>Nyisd meg a YouTube-ot.</strong> Menj a <code>youtube.com</code>-ra, és a feed helyett a saját oldaladon landolsz. Ennyi az egész."
+        ] },
+        { "t": "h2", "text": "Miért jobb az átirányítás a feed elrejtésénél" },
+        { "t": "ul", "items": [
+          "<strong>Nincs felvillanó ajánlás.</strong> Az átirányítás a <code>document_start</code> pillanatában fut le, mielőtt a feed kirajzolódna — nincs semmi, ami megakadhatna a szemeden.",
+          "<strong>Semmi más nem romlik el.</strong> Kizárólag a pontos kezdőlap kerül átirányításra. A keresés, a megtekintési oldalak, a feliratkozások és az előzmények érintetlenek maradnak.",
+          "<strong>Nincs szükség akaraterőre.</strong> Nem egy ott lévő feednek próbálsz ellenállni — az egyszerűen nincs ott."
+        ] },
+        { "t": "h2", "text": "Ami továbbra is működik" },
+        { "t": "p", "html": "Ez egy szike, nem egy pöröly. A telepítés után mindez pontosan úgy működik tovább, mint korábban:" },
+        { "t": "ul", "items": [
+          "A keresés és minden találat",
+          "Az egyes videó- és megtekintési oldalak (beleértve a közvetlen linkeket, amiket küldenek neked)",
+          "A feliratkozások, lejátszási listák, előzmények és csatornák"
+        ] },
+        { "t": "h2", "text": "Más módszerek a blokkolására" },
+        { "t": "p", "html": "Használhatsz olyan feedet elrejtő bővítményt is, amely az oldal betöltése után távolítja el a kezdőlap elemeit. Ezek részletes vezérlést adnak az egész YouTube felett, de előbb hagyják, hogy a feed kirajzolódjon. Ha korábban használtál ilyet, itt láthatod, hogyan viszonyul hozzá az átirányításos megközelítés az <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook alternatíváját bemutató útmutatóban</a>." }
+      ],
+      "faqH2": "A YouTube kezdőlap blokkolása",
+      "faq": [
+        { "q": "Hogyan blokkolhatom csak a YouTube kezdőlapját és semmi mást?", "a": "Telepítsd a YouTube Home Blockert. Kizárólag a pontos kezdőlapot (youtube.com) irányítja át egy általad választott oldalra, a keresést, a videóoldalakat, a feliratkozásokat és az előzményeket pedig hagyja normálisan működni." },
+        { "q": "Van ingyenes módja a YouTube feed blokkolásának?", "a": "Igen. A YouTube Home Blocker teljesen ingyenes és nyílt forráskódú. Nincsenek fiókok, nincsenek fizetős csomagok és nincs nyomkövetés — az átirányítási URL-ed kizárólag a Chrome szinkronizált tárhelyén tárolódik." },
+        { "q": "A kezdőlap blokkolása leállítja a Shortsot és az ajánlásokat is?", "a": "Eltávolítja a kezdőlap feedjét, amely a végtelen görgetés és a személyre szabott ajánlások fő forrása. A YouTube-ot csak akkor látod, ha szándékosan keresel vagy megnyitsz egy videót, így a kezdőlapon nem marad semmi, amit kényszeresen görgethetnél." },
+        { "q": "Működik Edge-en, Brave-en és más Chromium böngészőkön?", "a": "Igen. Ez egy Chrome-hoz készült Manifest V3 bővítmény, és bármely Chromium böngészőn fut, köztük a Microsoft Edge-en, a Brave-en, az Arcon és az Operán." }
+      ],
+      "finalKicker": "Szerezd vissza a lapot",
+      "finalH2": "Blokkold a kezdőlap feedjét 20 másodperc alatt."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook alternatíva",
+      "title": "Unhook alternatíva, amely átirányítja a YouTube kezdőlapját (ingyenes)",
+      "desc": "Unhook alternatívát keresel? Ez az ingyenes, nyílt forráskódú bővítmény teljesen átirányítja a YouTube kezdőlapját, ahelyett hogy elrejtené a feed elemeit — a keresés és a videók továbbra is működnek.",
+      "keywords": "unhook alternatíva, unhook youtube alternatíva, unhook helyett, youtube ajánlások elrejtése, youtube feed blokkoló bővítmény, zavartalan youtube",
+      "h1": "Egy Unhook alternatíva, amely átirányítja a kezdőlapot ahelyett, hogy elrejtené",
+      "standfirst": "Az Unhook az oldal betöltése után rejti el a YouTube egyes részeit. A YouTube Home Blocker teljesen leveszi a kezdőlapot a napirendről — a feed soha nem rajzolódik ki. Íme, miben különböznek, és mikor melyiket érdemes választani.",
+      "body": [
+        { "t": "p", "html": "Az Unhook népszerű bővítmény a YouTube kitakarításához: elrejtheted vele a kezdőlap feedjét, az oldalsávot, az ajánlásokat, a Shortsot, a hozzászólásokat és még sok mást. Ha ilyen részletes, elemenkénti vezérlést szeretnél, kiváló. De egyesek valami egyszerűbbet akarnak — eltűnő kezdőlapot, minden mást békén hagyva, nulla konfigurációval." },
+        { "t": "h2", "text": "Mit csinál az Unhook" },
+        { "t": "p", "html": "Az Unhook úgy működik, hogy CSS-sel és szkriptekkel rejti el az elemeket, miután egy YouTube-oldal betöltődött. Egy hosszú kapcsolólistát kapsz, amellyel a felület egyes darabjait az egész oldalon be- vagy kikapcsolhatod." },
+        { "t": "h2", "text": "Mit csinál másképp a YouTube Home Blocker" },
+        { "t": "p", "html": "A <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> semmit sem rejt el. A pontos kezdőlapot egy általad választott oldalra irányítja át — a feladatlistádra, a naptáradra vagy egy üres lapra — abban a pillanatban, amikor a <code>youtube.com</code> megnyílik, a <code>document_start</code>-nál, még mielőtt a feed kirajzolódna. A kezdőlap feedje egyáltalán nem töltődik be, a YouTube minden más része pedig teljesen érintetlen marad." },
+        { "t": "h2", "text": "Egymás mellett" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Megközelítés", "Betöltés után rejti el az elemeket", "Betöltés előtt átirányítja a kezdőlapot"],
+            ["Kezdőlap feed", "Elrejtve (mégis betöltődik)", "Soha nem töltődik be"],
+            ["Hová érkezel", "Kvázi üres YouTube kezdőlap", "Bármely oldal, amit választasz"],
+            ["Keresés &amp; videók", "Érintetlen", "Érintetlen"],
+            ["Részletes elrejtés (oldalsáv, hozzászólások, Shorts)", "Igen — sok kapcsoló", "Nem — csak a kezdőlap, szándékosan"],
+            ["Konfiguráció", "Rengeteg beállítás", "Egyetlen mező: az átirányítási URL-ed"],
+            ["Nyomkövetés", "Nincs", "Nincs"],
+            ["Ár", "Ingyenes", "Ingyenes"],
+            ["Nyílt forráskód", "Igen", "Igen (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Mikor melyiket válaszd" },
+        { "t": "p", "html": "Válaszd az <strong>Unhookot</strong>, ha finomhangolt vezérlést szeretnél a YouTube számos része felett — az oldalsáv, a hozzászólások, a Shorts polc, a záró kártyák és így tovább elrejtését, miközben továbbra is böngészed a kezdőlapot." },
+        { "t": "p", "html": "Válaszd a <strong>YouTube Home Blockert</strong>, ha a problémád kifejezetten a kezdőlap feedje, és inkább valami hasznoson landolnál, mint hogy egy lecsupaszított YouTube-ot bámulj. Ez egyetlen beállítás, a feed sosem rajzolódik ki, és semmi más nem változik." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Állítsd be 20 másodperc alatt" },
+        { "t": "ul", "items": [
+          "Telepítsd a <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store-ból</a>.",
+          "Kattints az ikonra, és add meg, hová küldjön a kezdőlap.",
+          "Nyisd meg a <code>youtube.com</code>-ot — a saját oldaladon landolsz, nem a feeden. Új vagy ebben? Nézd meg a <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">lépésről lépésre útmutatót</a>."
+        ] }
+      ],
+      "faqH2": "Váltás az Unhookról",
+      "faq": [
+        { "q": "A YouTube Home Blocker ingyenes Unhook alternatíva?", "a": "Igen. Ingyenes és nyílt forráskódú (MIT), fiókok és nyomkövetés nélkül. Az Unhooktól eltérő megközelítést alkalmaz: ahelyett, hogy a feedet a betöltése után rejtené el, elirányítja a kezdőlapot, így a feed sosem rajzolódik ki." },
+        { "q": "El tudja rejteni az oldalsávot, a hozzászólásokat és a Shortsot, mint az Unhook?", "a": "Nem — és ez szándékos. A YouTube Home Blocker csak a kezdőlap feedjét irányítja át. Ha az egész YouTube-on részletes elrejtésre van szükséged, az Unhook a jobb választás; ha csak azt akarod, hogy a kezdőlap eltűnjön mindenféle konfiguráció nélkül, ez egyszerűbb." },
+        { "q": "Futtathatom egyszerre mindkettőt?", "a": "Igen. Különböző dolgokat csinálnak, és nem ütköznek: az átirányítás a kezdőlapon lép működésbe, az Unhook pedig továbbra is rendbe teheti az oldalakat, amelyeket meglátogatsz." },
+        { "q": "Lelassítja a YouTube-ot?", "a": "Nem. Ez néhány kilobájtnyi egyszerű JavaScript háttérfolyamat nélkül, és az átirányítás az oldal kirajzolása előtt fut le." }
+      ],
+      "finalKicker": "Egyszerűbb megközelítés",
+      "finalH2": "Hagyd ki a feedet. Landolj a feladataidon."
+    }
+  ]
+}

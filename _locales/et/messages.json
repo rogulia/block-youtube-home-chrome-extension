@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — keskendu oma ülesannetele"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Blokeeri YouTube'i avalehe voog ja suuna see mis tahes URL-ile. Lõpeta lõputu kerimine — otsing ja videod töötavad edasi."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Arendaja:"
+  },
+  "ratePrompt": {
+    "message": "Kas see aitab keskenduda?"
+  },
+  "rateCta": {
+    "message": "Hinda ★"
   }
 }

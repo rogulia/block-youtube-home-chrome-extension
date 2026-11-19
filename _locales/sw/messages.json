@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — zingatia kazi zako"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Zuia mlisho wa mwanzo wa YouTube na uelekeze kwenye URL yoyote. Komesha kusogeza bila mwisho — utafutaji na video hufanya kazi."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Msanidi:"
+  },
+  "ratePrompt": {
+    "message": "Inakusaidia kubaki makini?"
+  },
+  "rateCta": {
+    "message": "Kadiria ★"
   }
 }

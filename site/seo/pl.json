@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Jak zablokować stronę główną YouTube",
+      "title": "Jak zablokować feed strony głównej YouTube (za darmo, poradnik 2026)",
+      "desc": "Darmowy sposób w 20 sekund, aby zablokować feed strony głównej YouTube: przekieruj go na dowolną wybraną stronę, tak by feed nigdy się nie wczytywał — a wyszukiwanie, filmy i subskrypcje działały dalej.",
+      "keywords": "jak zablokować stronę główną youtube, zablokować feed youtube, usunąć stronę główną youtube, wyłączyć feed youtube, ukryć rekomendacje youtube, przekierować stronę główną youtube",
+      "h1": "Jak zablokować feed strony głównej YouTube",
+      "standfirst": "Feed strony głównej to największy pożeracz czasu na YouTube. Oto najszybszy sposób, aby usunąć go na dobre — bez psucia wyszukiwania, filmów czy subskrypcji.",
+      "body": [
+        { "t": "p", "html": "Otwierasz YouTube, żeby zrobić jedną rzecz, a feed strony głównej zamiast tego serwuje Ci ścianę rekomendacji. Dwadzieścia minut później nie pamiętasz już, po co przyszedłeś. Dobra wiadomość: nie musisz walczyć z feedem siłą woli — możesz sprawić, że w ogóle się nie wczyta." },
+        { "t": "h2", "text": "Najszybsza metoda: przekieruj stronę główną" },
+        { "t": "p", "html": "Większość rozszerzeń do skupienia <em>ukrywa</em> feed po wczytaniu strony, więc na ułamek sekundy i tak się on wyświetla i wciąż potrafi kusić. Czystsze podejście to całkowite przekierowanie strony głównej, tak aby <code>youtube.com</code> wysyłał Cię na stronę, której naprawdę chcesz. Dokładnie to robi <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — darmowe, otwartoźródłowe rozszerzenie Chrome, które przekierowuje stronę główną w chwili jej otwarcia, zanim feed się wyrenderuje." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Krok po kroku" },
+        { "t": "ul", "items": [
+          "<strong>Zainstaluj rozszerzenie.</strong> Dodaj <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> z Chrome Web Store. Ikona pojawi się na pasku narzędzi.",
+          "<strong>Wybierz miejsce docelowe.</strong> Kliknij ikonę i wpisz adres URL, który wolisz widzieć — swoją listę zadań, kalendarz, pulpit albo pustą kartę. Domyślnie jest to widok Todoist Today.",
+          "<strong>Otwórz YouTube.</strong> Wejdź na <code>youtube.com</code>, a wylądujesz na swojej stronie zamiast na feedzie. To cały sekret."
+        ] },
+        { "t": "h2", "text": "Dlaczego przekierowanie jest lepsze niż ukrywanie feedu" },
+        { "t": "ul", "items": [
+          "<strong>Bez błysku rekomendacji.</strong> Przekierowanie działa na etapie <code>document_start</code>, zanim feed się wyrenderuje — nic nie zdąży przyciągnąć Twojego wzroku.",
+          "<strong>Nic innego się nie psuje.</strong> Przekierowywana jest tylko sama strona główna. Wyszukiwanie, strony filmów, subskrypcje i historia pozostają nietknięte.",
+          "<strong>Bez siły woli.</strong> Nie opierasz się feedowi, który masz przed oczami — jego po prostu nie ma."
+        ] },
+        { "t": "h2", "text": "Co nadal działa" },
+        { "t": "p", "html": "To skalpel, a nie młot. Po instalacji wszystko to działa dokładnie tak jak wcześniej:" },
+        { "t": "ul", "items": [
+          "Wyszukiwanie i każdy wynik",
+          "Pojedyncze strony filmów i odtwarzania (w tym bezpośrednie linki, które wysyłają Ci inni)",
+          "Subskrypcje, playlisty, historia i kanały"
+        ] },
+        { "t": "h2", "text": "Inne sposoby na jego zablokowanie" },
+        { "t": "p", "html": "Możesz też użyć rozszerzenia ukrywającego feed, które usuwa elementy strony głównej po jej wczytaniu. Takie rozszerzenia dają szczegółową kontrolę nad całym YouTube, ale najpierw pozwalają feedowi się wyrenderować. Jeśli używałeś już takiego, zobacz, jak wypada przy nim podejście z przekierowaniem, w <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">poradniku o alternatywie dla Unhook</a>." }
+      ],
+      "faqH2": "Blokowanie strony głównej YouTube",
+      "faq": [
+        { "q": "Jak zablokować tylko stronę główną YouTube i nic więcej?", "a": "Zainstaluj YouTube Home Blocker. Przekierowuje wyłącznie samą stronę główną (youtube.com) na wybraną przez Ciebie stronę, a wyszukiwanie, strony filmów, subskrypcje i historia działają normalnie." },
+        { "q": "Czy istnieje darmowy sposób na zablokowanie feedu YouTube?", "a": "Tak. YouTube Home Blocker jest całkowicie darmowy i otwartoźródłowy. Bez kont, bez płatnych planów i bez śledzenia — Twój adres przekierowania jest przechowywany wyłącznie w synchronizowanym magazynie Chrome." },
+        { "q": "Czy zablokowanie strony głównej zatrzymuje też Shorts i rekomendacje?", "a": "Usuwa feed główny, który jest głównym źródłem nieskończonego przewijania i spersonalizowanych rekomendacji. YouTube widzisz tylko wtedy, gdy świadomie coś wyszukasz lub otworzysz film, więc na stronie głównej nie zostaje nic, w czym można się zatracić." },
+        { "q": "Czy zadziała na Edge, Brave i innych przeglądarkach Chromium?", "a": "Tak. To rozszerzenie Manifest V3 stworzone dla Chrome, które działa w każdej przeglądarce opartej na Chromium, w tym Microsoft Edge, Brave, Arc i Opera." }
+      ],
+      "finalKicker": "Odzyskaj kartę",
+      "finalH2": "Zablokuj feed strony głównej w 20 sekund."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternatywa dla Unhook",
+      "title": "Alternatywa dla Unhook, która przekierowuje stronę główną YouTube (za darmo)",
+      "desc": "Szukasz alternatywy dla Unhook? To darmowe, otwartoźródłowe rozszerzenie całkowicie przekierowuje stronę główną YouTube, zamiast ukrywać elementy feedu — a wyszukiwanie i filmy działają dalej.",
+      "keywords": "alternatywa dla unhook, unhook youtube alternatywa, zamiennik unhook, ukryć rekomendacje youtube, rozszerzenie blokujące feed youtube, youtube bez rozpraszaczy",
+      "h1": "Alternatywa dla Unhook, która przekierowuje stronę główną, zamiast ją ukrywać",
+      "standfirst": "Unhook ukrywa fragmenty YouTube po wczytaniu strony. YouTube Home Blocker całkowicie zdejmuje stronę główną ze stołu — feed nigdy się nie renderuje. Oto czym się różnią i kiedy wybrać które.",
+      "body": [
+        { "t": "p", "html": "Unhook to popularne rozszerzenie do porządkowania YouTube: pozwala ukryć feed główny, pasek boczny, rekomendacje, Shorts, komentarze i więcej. Jeśli chcesz takiej szczegółowej, elementowej kontroli, jest świetne. Ale niektórzy chcą czegoś prostszego — żeby strony głównej nie było, reszta pozostała nietknięta, zero konfiguracji." },
+        { "t": "h2", "text": "Co robi Unhook" },
+        { "t": "p", "html": "Unhook działa, ukrywając elementy za pomocą CSS i skryptów po wczytaniu strony YouTube. Dostajesz długą listę przełączników, którymi włączasz i wyłączasz poszczególne fragmenty interfejsu w całej witrynie." },
+        { "t": "h2", "text": "Co YouTube Home Blocker robi inaczej" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> niczego nie ukrywa. Przekierowuje samą stronę główną na wybraną przez Ciebie stronę — Twoją listę zadań, kalendarz lub pustą kartę — w chwili otwarcia <code>youtube.com</code>, na etapie <code>document_start</code>, zanim feed się wyrenderuje. Feed strony głównej w ogóle się nie wczytuje, a każda inna część YouTube pozostaje całkowicie nietknięta." },
+        { "t": "h2", "text": "Porównanie" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Podejście", "Ukrywa elementy po wczytaniu", "Przekierowuje stronę główną przed wczytaniem"],
+            ["Feed główny", "Ukryty (nadal się wczytuje)", "Nigdy się nie wczytuje"],
+            ["Gdzie lądujesz", "Niemal pusta strona główna YouTube", "Dowolna wybrana strona"],
+            ["Wyszukiwanie i filmy", "Nietknięte", "Nietknięte"],
+            ["Szczegółowe ukrywanie (pasek boczny, komentarze, Shorts)", "Tak — wiele przełączników", "Nie — tylko strona główna, z założenia"],
+            ["Konfiguracja", "Mnóstwo opcji", "Jedno pole: Twój adres przekierowania"],
+            ["Śledzenie", "Brak", "Brak"],
+            ["Cena", "Za darmo", "Za darmo"],
+            ["Otwarte źródło", "Tak", "Tak (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kiedy co wybrać" },
+        { "t": "p", "html": "Wybierz <strong>Unhook</strong>, jeśli chcesz precyzyjnej kontroli nad wieloma częściami YouTube — ukrywania paska bocznego, komentarzy, półki Shorts, kart końcowych itd., wciąż przeglądając stronę główną." },
+        { "t": "p", "html": "Wybierz <strong>YouTube Home Blocker</strong>, jeśli Twoim problemem jest konkretnie feed strony głównej i wolisz wylądować w użytecznym miejscu, niż patrzeć na okrojone YouTube. To jedno ustawienie, feed nigdy się nie renderuje, a nic innego się nie zmienia." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Skonfiguruj w 20 sekund" },
+        { "t": "ul", "items": [
+          "Zainstaluj rozszerzenie z <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Kliknij ikonę i wpisz, dokąd ma Cię wysyłać strona główna.",
+          "Otwórz <code>youtube.com</code> — lądujesz na swojej stronie, a nie na feedzie. Robisz to pierwszy raz? Zobacz <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">poradnik krok po kroku</a>."
+        ] }
+      ],
+      "faqH2": "Przejście z Unhook",
+      "faq": [
+        { "q": "Czy YouTube Home Blocker to darmowa alternatywa dla Unhook?", "a": "Tak. Jest darmowy i otwartoźródłowy (MIT), bez kont i bez śledzenia. Działa inaczej niż Unhook: zamiast ukrywać feed po jego wczytaniu, przekierowuje stronę główną, tak że feed w ogóle się nie renderuje." },
+        { "q": "Czy potrafi ukryć pasek boczny, komentarze i Shorts jak Unhook?", "a": "Nie — i to celowo. YouTube Home Blocker przekierowuje wyłącznie feed strony głównej. Jeśli potrzebujesz szczegółowego ukrywania w całym YouTube, lepszy będzie Unhook; jeśli chcesz po prostu pozbyć się strony głównej bez żadnej konfiguracji, to rozwiązanie jest prostsze." },
+        { "q": "Czy mogę używać obu naraz?", "a": "Tak. Robią co innego i nie kolidują ze sobą: przekierowanie uruchamia się na stronie głównej, a Unhook może dalej porządkować strony, które odwiedzasz." },
+        { "q": "Czy spowalnia YouTube?", "a": "Nie. To kilka kilobajtów czystego JavaScriptu bez procesu w tle, a przekierowanie działa, zanim strona się wyrenderuje." }
+      ],
+      "finalKicker": "Prostsze podejście",
+      "finalH2": "Pomiń feed. Wyląduj na swoich zadaniach."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — magpokus sa iyong mga gawain"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "I-block ang home feed ng YouTube, i-redirect sa anumang URL. Wakasan ang walang-katapusang scroll — gumagana ang search at video."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Developer:"
+  },
+  "ratePrompt": {
+    "message": "Nakakatulong bang manatiling pokus?"
+  },
+  "rateCta": {
+    "message": "I-rate ito ★"
   }
 }

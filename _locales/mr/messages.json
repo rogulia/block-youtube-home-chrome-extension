@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — तुमच्या कामांवर लक्ष केंद्रित करा"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "YouTube होम फीड ब्लॉक करा आणि कोणत्याही URL वर रीडायरेक्ट करा. अनंत स्क्रोलिंग थांबवा — शोध आणि व्हिडिओ नेहमीप्रमाणे चालतात."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "डेव्हलपर:"
+  },
+  "ratePrompt": {
+    "message": "लक्ष केंद्रित ठेवण्यास मदत होते?"
+  },
+  "rateCta": {
+    "message": "रेट करा ★"
   }
 }

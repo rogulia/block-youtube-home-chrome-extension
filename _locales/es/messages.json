@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — concéntrate en tus tareas"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Bloquea el feed de inicio de YouTube y redirígelo a cualquier URL. Acaba con el scroll infinito: búsqueda y vídeos siguen activos."
@@ -32,5 +32,11 @@
   },
   "footerDeveloper": {
     "message": "Desarrollador:"
+  },
+  "ratePrompt": {
+    "message": "¿Te ayuda a mantener el enfoque?"
+  },
+  "rateCta": {
+    "message": "Valóralo ★"
   }
 }

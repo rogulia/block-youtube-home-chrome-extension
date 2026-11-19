@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Kaip blokuoti „YouTube“ pradžios puslapį",
+      "title": "Kaip Blokuoti „YouTube“ Pradžios Puslapio Srautą (Nemokama, 2026 gidas)",
+      "desc": "Nemokamas 20 sekundžių būdas užblokuoti „YouTube“ pradžios puslapio srautą: nukreipkite jį į pasirinktą puslapį, kad srautas niekada neįsikrautų — o paieška, vaizdo įrašai ir prenumeratos veiktų toliau.",
+      "keywords": "kaip blokuoti youtube pradžios puslapį, blokuoti youtube pradžios srautą, pašalinti youtube pradžios puslapį, sustabdyti youtube pradžios puslapį, išjungti youtube srautą, slėpti youtube rekomendacijas",
+      "h1": "Kaip užblokuoti „YouTube“ pradžios puslapio srautą",
+      "standfirst": "Pradžios puslapio srautas yra didžiausias laiko ėdikas „YouTube“. Štai greičiausias būdas jį pašalinti visam laikui — nesugadinant paieškos, vaizdo įrašų ar prenumeratų.",
+      "body": [
+        { "t": "p", "html": "Atveriate „YouTube“ vienam dalykui, o pradžios puslapio srautas vietoj to pakiša ištisą rekomendacijų sieną. Po dvidešimties minučių jau pamiršote, kodėl užsukote. Gera žinia: nereikia kovoti su srautu valios jėga — galite apskritai neleisti jam įsikrauti." },
+        { "t": "h2", "text": "Greičiausias būdas: nukreipti pradžios puslapį" },
+        { "t": "p", "html": "Dauguma susikaupimo plėtinių <em>paslepia</em> srautą jau įsikrovus puslapiui, todėl jis vis tiek akimirkai atsivaizduoja ir vis dar gali gundyti. Švaresnis būdas — visiškai nukreipti pradžios puslapį kitur, kad <code>youtube.com</code> nuvestų jus į puslapį, kurio iš tiesų norite. Būtent tai ir daro <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — nemokamas atvirojo kodo „Chrome“ plėtinys, nukreipiantis pradžios puslapį vos jam atsivėrus, dar prieš srautui atsivaizduojant." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Žingsnis po žingsnio" },
+        { "t": "ul", "items": [
+          "<strong>Įdiekite plėtinį.</strong> Pridėkite <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> iš „Chrome Web Store“. Piktograma atsiras jūsų įrankių juostoje.",
+          "<strong>Pasirinkite paskirties vietą.</strong> Spustelėkite piktogramą ir įveskite URL, kurį verčiau matytumėte — užduočių sąrašą, kalendorių, valdymo skydelį ar tuščią skirtuką. Numatytoji — jūsų „Todoist Today“ rodinys.",
+          "<strong>Atverkite „YouTube“.</strong> Eikite į <code>youtube.com</code> ir vietoj srauto atsidursite savo puslapyje. Tai ir viskas."
+        ] },
+        { "t": "h2", "text": "Kodėl nukreipti geriau nei slėpti srautą" },
+        { "t": "ul", "items": [
+          "<strong>Jokio rekomendacijų blykstelėjimo.</strong> Nukreipimas įvyksta ties <code>document_start</code>, dar prieš srautui atsivaizduojant — nėra kam patraukti jūsų žvilgsnio.",
+          "<strong>Niekas kita nesugenda.</strong> Nukreipiamas tik tikslus pradžios puslapis. Paieška, žiūrėjimo puslapiai, prenumeratos ir istorija lieka nepaliesti.",
+          "<strong>Nereikia valios jėgos.</strong> Nesipriešinate srautui, kuris čia pat — jo tiesiog nėra."
+        ] },
+        { "t": "h2", "text": "Kas ir toliau veikia" },
+        { "t": "p", "html": "Tai skalpelis, o ne kūjis. Įdiegus jį, visa tai ir toliau veikia lygiai taip pat kaip anksčiau:" },
+        { "t": "ul", "items": [
+          "Paieška ir kiekvienas rezultatas",
+          "Atskiri vaizdo įrašų ir žiūrėjimo puslapiai (įskaitant tiesiogines nuorodas, kurias jums siunčia žmonės)",
+          "Prenumeratos, grojaraščiai, istorija ir kanalai"
+        ] },
+        { "t": "h2", "text": "Kiti būdai jį blokuoti" },
+        { "t": "p", "html": "Taip pat galite naudoti srautą slepiantį plėtinį, kuris pašalina pradžios puslapio elementus jam įsikrovus. Tokie plėtiniai suteikia smulkią kontrolę visame „YouTube“, tačiau leidžia srautui pirma atsivaizduoti. Jei tokį jau naudojote, štai kaip lyginasi nukreipimo būdas — <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">„Unhook“ alternatyvos gide</a>." }
+      ],
+      "faqH2": "„YouTube“ pradžios puslapio blokavimas",
+      "faq": [
+        { "q": "Kaip užblokuoti vien tik „YouTube“ pradžios puslapį ir nieko daugiau?", "a": "Įdiekite YouTube Home Blocker. Jis nukreipia tik tikslų pradžios puslapį (youtube.com) į jūsų pasirinktą puslapį ir palieka paiešką, vaizdo įrašų puslapius, prenumeratas ir istoriją veikti įprastai." },
+        { "q": "Ar yra nemokamas būdas užblokuoti „YouTube“ srautą?", "a": "Taip. YouTube Home Blocker yra visiškai nemokamas ir atvirojo kodo. Jokių paskyrų, jokių mokamų planų ir jokio sekimo — jūsų nukreipimo URL saugomas tik „Chrome“ sinchronizavimo saugykloje." },
+        { "q": "Ar blokuojant pradžios puslapį sustabdomi ir „Shorts“ bei rekomendacijos?", "a": "Jis pašalina pradžios puslapio srautą, kuris yra pagrindinis begalinio slinkimo ir personalizuotų rekomendacijų šaltinis. „YouTube“ matote tik tada, kai sąmoningai ieškote arba atveriate vaizdo įrašą, tad pradžios puslapyje nebelieka ko be galo slinkti." },
+        { "q": "Ar jis veiks „Edge“, „Brave“ ir kitose „Chromium“ naršyklėse?", "a": "Taip. Tai Manifest V3 plėtinys, sukurtas „Chrome“, ir jis veikia bet kurioje „Chromium“ naršyklėje, įskaitant „Microsoft Edge“, „Brave“, „Arc“ ir „Opera“." }
+      ],
+      "finalKicker": "Atgaukite skirtuką",
+      "finalH2": "Užblokuokite pradžios srautą per 20 sekundžių."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "„Unhook“ alternatyva",
+      "title": "„Unhook“ Alternatyva, Kuri Nukreipia „YouTube“ Pradžios Puslapį (Nemokama)",
+      "desc": "Ieškote „Unhook“ alternatyvos? Šis nemokamas atvirojo kodo plėtinys visiškai nukreipia „YouTube“ pradžios puslapį kitur, o ne slepia srauto elementus — paieška ir vaizdo įrašai veikia toliau.",
+      "keywords": "unhook alternatyva, unhook youtube alternatyva, alternatyva unhook, slėpti youtube rekomendacijas, youtube srauto blokavimo plėtinys, youtube be blaškymosi",
+      "h1": "„Unhook“ alternatyva, kuri pradžios puslapį nukreipia, o ne slepia",
+      "standfirst": "„Unhook“ paslepia „YouTube“ dalis jau įsikrovus puslapiui. YouTube Home Blocker visiškai nuima pradžios puslapį nuo stalo — srautas niekada neatsivaizduoja. Štai kuo jie skiriasi ir kada rinktis kurį.",
+      "body": [
+        { "t": "p", "html": "„Unhook“ yra populiarus plėtinys „YouTube“ tvarkymui: jis leidžia paslėpti pradžios puslapio srautą, šoninę juostą, rekomendacijas, „Shorts“, komentarus ir dar daugiau. Jei norite tokios smulkios, elementas po elemento kontrolės, jis puikus. Tačiau kai kurie žmonės nori kažko paprastesnio — kad pradžios puslapio nebeliktų, visa kita liktų neliesta, jokios konfigūracijos." },
+        { "t": "h2", "text": "Ką daro „Unhook“" },
+        { "t": "p", "html": "„Unhook“ veikia slėpdamas elementus su CSS ir skriptais po to, kai „YouTube“ puslapis jau įsikrovė. Gaunate ilgą jungiklių sąrašą, leidžiantį įjungti ar išjungti atskiras sąsajos dalis visoje svetainėje." },
+        { "t": "h2", "text": "Ką YouTube Home Blocker daro kitaip" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> nieko neslepia. Jis nukreipia tikslų pradžios puslapį į jūsų pasirinktą puslapį — užduočių sąrašą, kalendorių ar tuščią skirtuką — tą pačią akimirką, kai atsiveria <code>youtube.com</code>, ties <code>document_start</code>, dar prieš srautui atsivaizduojant. Pradžios puslapio srautas apskritai neįsikrauna, o kiekviena kita „YouTube“ dalis lieka visiškai nepaliesta." },
+        { "t": "h2", "text": "Greta viena kitos" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Metodas", "Slepia elementus po įsikrovimo", "Nukreipia pradžios puslapį iki įsikrovimo"],
+            ["Pradžios srautas", "Paslėptas (vis tiek įsikrauna)", "Niekada neįsikrauna"],
+            ["Kur atsiduriate", "Beveik tuščias „YouTube“ pradžios puslapis", "Bet kuris jūsų pasirinktas puslapis"],
+            ["Paieška &amp; vaizdo įrašai", "Nepaliesti", "Nepaliesti"],
+            ["Smulkus slėpimas (šoninė juosta, komentarai, „Shorts“)", "Taip — daug jungiklių", "Ne — tik pradžios puslapis, taip sumanyta"],
+            ["Konfigūracija", "Daug parinkčių", "Vienas laukas: jūsų nukreipimo URL"],
+            ["Sekimas", "Jokio", "Jokio"],
+            ["Kaina", "Nemokama", "Nemokama"],
+            ["Atvirasis kodas", "Taip", "Taip (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kada rinktis kurį" },
+        { "t": "p", "html": "Rinkitės <strong>„Unhook“</strong>, jei norite tikslios kontrolės daugelyje „YouTube“ dalių — slėpti šoninę juostą, komentarus, „Shorts“ lentyną, pabaigos korteles ir taip toliau, bet vis tiek naršyti pradžios puslapį." },
+        { "t": "p", "html": "Rinkitės <strong>YouTube Home Blocker</strong>, jei jūsų problema yra būtent pradžios puslapio srautas ir verčiau atsidurtumėte kažkur naudingoje vietoje, nei žiūrėtumėte į nuluptą „YouTube“. Tai vienas nustatymas, srautas niekada neatsivaizduoja, ir niekas kita nesikeičia." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Nustatykite per 20 sekundžių" },
+        { "t": "ul", "items": [
+          "Įdiekite iš <a class=\"inline\" href=\"{{STORE}}\">„Chrome Web Store“</a>.",
+          "Spustelėkite piktogramą ir įveskite, kur pradžios puslapis turėtų jus nusiųsti.",
+          "Atverkite <code>youtube.com</code> — atsidursite savo puslapyje, o ne sraute. Naujokas? Žr. <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">žingsnis po žingsnio gidą</a>."
+        ] }
+      ],
+      "faqH2": "Perėjimas nuo „Unhook“",
+      "faq": [
+        { "q": "Ar YouTube Home Blocker yra nemokama „Unhook“ alternatyva?", "a": "Taip. Jis nemokamas ir atvirojo kodo (MIT), be paskyrų ir be sekimo. Jis laikosi kitokio nei „Unhook“ požiūrio: užuot slėpęs srautą jam įsikrovus, jis visiškai nukreipia pradžios puslapį, todėl srautas niekada neatsivaizduoja." },
+        { "q": "Ar jis gali paslėpti šoninę juostą, komentarus ir „Shorts“ kaip „Unhook“?", "a": "Ne — ir tai padaryta sąmoningai. YouTube Home Blocker nukreipia tik pradžios puslapio srautą. Jei jums reikia smulkaus slėpimo visame „YouTube“, „Unhook“ tinka geriau; jei tiesiog norite, kad pradžios puslapio nebeliktų be jokios konfigūracijos, šis paprastesnis." },
+        { "q": "Ar galiu naudoti abu vienu metu?", "a": "Taip. Jie daro skirtingus dalykus ir nesikerta: nukreipimas suveikia pradžios puslapyje, o „Unhook“ vis tiek gali sutvarkyti puslapius, kuriuos aplankote." },
+        { "q": "Ar jis sulėtina „YouTube“?", "a": "Ne. Tai keli kilobaitai gryno „JavaScript“ be jokio foninio proceso, o nukreipimas įvyksta dar prieš puslapiui atsivaizduojant." }
+      ],
+      "finalKicker": "Paprastesnis būdas",
+      "finalH2": "Praleiskite srautą. Atsiduri prie savo darbų."
+    }
+  ]
+}

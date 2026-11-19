@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Paano i-block ang YouTube homepage",
+      "title": "Paano I-block ang YouTube Homepage Feed (Libre, 2026 Guide)",
+      "desc": "Isang libre at 20-segundong paraan para i-block ang YouTube homepage feed: i-redirect ito sa kahit anong pahinang pipiliin mo para hindi na mag-load ang feed — habang gumagana pa rin ang search, mga video at subscription.",
+      "keywords": "paano i-block ang youtube homepage, i-block ang youtube home feed, alisin ang youtube homepage, ihinto ang youtube homepage, i-disable ang youtube feed, itago ang mga rekomendasyon sa youtube",
+      "h1": "Paano i-block ang YouTube homepage feed",
+      "standfirst": "Ang homepage feed ang pinakamalaking kumakain ng oras sa YouTube. Narito ang pinakamabilis na paraan para tuluyang alisin ito — nang hindi nasisira ang search, mga video o subscription.",
+      "body": [
+        { "t": "p", "html": "Bubuksan mo ang YouTube para gumawa ng isang bagay, at ang homepage feed naman ang magbibigay sa iyo ng pader ng mga rekomendasyon. Dalawampung minuto ang lumipas at nakalimutan mo na kung bakit ka nga ba pumunta. Ang magandang balita: hindi mo kailangang labanan ang feed gamit ang willpower — puwede mong pigilan na hindi na ito mag-load kailanman." },
+        { "t": "h2", "text": "Ang pinakamabilis na paraan: i-redirect ang homepage" },
+        { "t": "p", "html": "Karamihan sa mga focus extension ay <em>itinatago</em> ang feed pagkatapos mag-load ang pahina, kaya nagre-render pa rin ito nang saglit at puwede ka pa ring matukso. Mas malinis na paraan ang i-redirect ang homepage nang buo, para dalhin ka ng <code>youtube.com</code> sa pahinang talagang gusto mo. Iyan mismo ang ginagawa ng <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — isang libre at open-source na Chrome extension na nire-redirect ang homepage sa mismong sandaling bumukas ito, bago pa man mag-render ang feed." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Hakbang-hakbang" },
+        { "t": "ul", "items": [
+          "<strong>I-install ang extension.</strong> Idagdag ang <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> mula sa Chrome Web Store. Lalabas ang icon sa iyong toolbar.",
+          "<strong>Pumili ng destinasyon.</strong> I-click ang icon at i-type ang URL na mas gusto mong makita — ang iyong task list, kalendaryo, dashboard o blangkong tab. Naka-default sa iyong Todoist Today view.",
+          "<strong>Buksan ang YouTube.</strong> Pumunta sa <code>youtube.com</code> at mapupunta ka sa iyong pahina sa halip na sa feed. Iyon na ang lahat."
+        ] },
+        { "t": "h2", "text": "Bakit mas mainam ang pag-redirect kaysa pagtatago ng feed" },
+        { "t": "ul", "items": [
+          "<strong>Walang biglang lumabas na mga rekomendasyon.</strong> Ang redirect ay tumatakbo sa <code>document_start</code>, bago pa man mag-paint ang feed — walang makakaagaw ng iyong tingin.",
+          "<strong>Walang ibang nasisira.</strong> Ang eksaktong homepage lang ang nire-redirect. Ang search, mga watch page, subscription at history ay hindi nagagalaw.",
+          "<strong>Hindi kailangan ng willpower.</strong> Hindi ka lumalaban sa feed na nasa harap mo — wala na talaga ito roon."
+        ] },
+        { "t": "h2", "text": "Ano ang patuloy na gumagana" },
+        { "t": "p", "html": "Ito ay isang scalpel, hindi maso. Pagkatapos mong i-install, ang lahat ng ito ay patuloy na gumagana tulad ng dati:" },
+        { "t": "ul", "items": [
+          "Ang search at bawat resulta",
+          "Ang mga indibidwal na video at watch page (kasama ang mga direktang link na ipinapadala sa iyo ng iba)",
+          "Mga subscription, playlist, history at channel"
+        ] },
+        { "t": "h2", "text": "Iba pang paraan para i-block ito" },
+        { "t": "p", "html": "Puwede ka ring gumamit ng feed-hiding extension na nag-aalis ng mga elemento ng homepage pagkatapos mag-load ng pahina. Nagbibigay ang mga iyon ng detalyadong kontrol sa buong YouTube ngunit hinahayaang mag-render muna ang feed. Kung nakagamit ka na ng ganito dati, narito kung paano naghahambing ang redirect na paraan sa <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">gabay sa alternatibo ng Unhook</a>." }
+      ],
+      "faqH2": "Pag-block sa YouTube homepage",
+      "faq": [
+        { "q": "Paano ko iba-block ang YouTube homepage lang at wala nang iba?", "a": "I-install ang YouTube Home Blocker. Ang eksaktong homepage lang (youtube.com) ang nire-redirect nito sa pahinang pipiliin mo, at hinahayaan nitong gumana nang normal ang search, mga video page, subscription at history." },
+        { "q": "May libreng paraan ba para i-block ang YouTube feed?", "a": "Oo. Ang YouTube Home Blocker ay ganap na libre at open-source. Walang account, walang bayad na tier at walang tracking — ang iyong redirect URL ay naka-save lang sa Chrome sync storage." },
+        { "q": "Pinipigilan din ba ng pag-block sa homepage ang Shorts at mga rekomendasyon?", "a": "Inaalis nito ang home feed, na siyang pangunahing pinagmumulan ng walang hanggang pag-scroll at mga personalisadong rekomendasyon. Makikita mo lang ang YouTube kapag sadya kang nag-search o nagbukas ng video, kaya wala nang matitirang pag-aksayahan ng oras sa homepage." },
+        { "q": "Gagana ba ito sa Edge, Brave at iba pang Chromium browser?", "a": "Oo. Isa itong Manifest V3 extension na ginawa para sa Chrome at tumatakbo sa kahit anong Chromium browser, kasama ang Microsoft Edge, Brave, Arc at Opera." }
+      ],
+      "finalKicker": "Bawiin ang tab",
+      "finalH2": "I-block ang homepage feed sa loob ng 20 segundo."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Alternatibo sa Unhook",
+      "title": "Alternatibo sa Unhook na Nagre-redirect ng YouTube Homepage (Libre)",
+      "desc": "Naghahanap ng alternatibo sa Unhook? Nire-redirect ng libre at open-source na extension na ito ang YouTube homepage nang buo sa halip na itago ang mga elemento ng feed — gumagana pa rin ang search at mga video.",
+      "keywords": "alternatibo sa unhook, unhook youtube alternatibo, kapalit ng unhook, itago ang mga rekomendasyon sa youtube, extension na nagba-block ng youtube feed, youtube na walang distraction",
+      "h1": "Isang alternatibo sa Unhook na nagre-redirect ng homepage sa halip na itago ito",
+      "standfirst": "Itinatago ng Unhook ang ilang bahagi ng YouTube pagkatapos mag-load ang pahina. Ganap na inaalis ng YouTube Home Blocker ang homepage — hindi na talaga nagre-render ang feed. Narito kung paano sila naiiba at kailan pipiliin ang alin.",
+      "body": [
+        { "t": "p", "html": "Ang Unhook ay isang popular na extension para linisin ang YouTube: hinahayaan ka nitong itago ang home feed, sidebar, mga rekomendasyon, Shorts, mga komento at marami pa. Kung gusto mo ang ganoong detalyado at bawat-elemento na kontrol, napakagaling nito. Pero may ilang mas gustong mas simple — ang homepage mawawala, ang iba naman ay hindi na gagalawin, walang configuration." },
+        { "t": "h2", "text": "Ano ang ginagawa ng Unhook" },
+        { "t": "p", "html": "Gumagana ang Unhook sa pamamagitan ng pagtatago ng mga elemento gamit ang CSS at mga script pagkatapos mag-load ng isang YouTube page. Bibigyan ka ng mahabang listahan ng mga toggle para i-on o i-off ang mga indibidwal na bahagi ng interface sa buong site." },
+        { "t": "h2", "text": "Ano ang ibang ginagawa ng YouTube Home Blocker" },
+        { "t": "p", "html": "Ang <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ay walang itinatago. Nire-redirect nito ang eksaktong homepage sa pahinang pipiliin mo — ang iyong task list, kalendaryo o blangkong tab — sa mismong sandaling bumukas ang <code>youtube.com</code>, sa <code>document_start</code>, bago pa man mag-render ang feed. Hindi na talaga naglo-load ang homepage feed, at ganap na hindi nagagalaw ang bawat ibang bahagi ng YouTube." },
+        { "t": "h2", "text": "Magkatabi" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Paraan", "Itinatago ang mga elemento pagkatapos mag-load", "Nire-redirect ang homepage bago mag-load"],
+            ["Home feed", "Nakatago (nag-lo-load pa rin)", "Hindi nag-lo-load kailanman"],
+            ["Saan ka mapupunta", "Halos blangkong YouTube homepage", "Kahit anong pahinang pipiliin mo"],
+            ["Search &amp; mga video", "Hindi nagagalaw", "Hindi nagagalaw"],
+            ["Detalyadong pagtatago (sidebar, komento, Shorts)", "Oo — maraming toggle", "Hindi — homepage lang, sinadya"],
+            ["Configuration", "Maraming opsyon", "Isang field: ang iyong redirect URL"],
+            ["Tracking", "Wala", "Wala"],
+            ["Presyo", "Libre", "Libre"],
+            ["Open source", "Oo", "Oo (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Kailan pipiliin ang alin" },
+        { "t": "p", "html": "Piliin ang <strong>Unhook</strong> kung gusto mo ng detalyadong kontrol sa maraming bahagi ng YouTube — pagtatago ng sidebar, mga komento, Shorts shelf, end cards at iba pa, habang nagba-browse ka pa rin sa homepage." },
+        { "t": "p", "html": "Piliin ang <strong>YouTube Home Blocker</strong> kung ang problema mo ay talagang ang homepage feed at mas gusto mong mapunta sa isang bagay na kapaki-pakinabang kaysa tumingin sa isang pinutol na YouTube. Iisang setting lang ito, hindi kailanman nagre-render ang feed, at wala nang ibang nagbabago." },
+        { "t": "cta" },
+        { "t": "h2", "text": "I-set up sa loob ng 20 segundo" },
+        { "t": "ul", "items": [
+          "I-install ito mula sa <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "I-click ang icon at ilagay kung saan ka dapat dalhin ng homepage.",
+          "Buksan ang <code>youtube.com</code> — mapupunta ka sa iyong pahina, hindi sa feed. Bago ka rito? Tingnan ang <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">hakbang-hakbang na gabay</a>."
+        ] }
+      ],
+      "faqH2": "Paglipat mula sa Unhook",
+      "faq": [
+        { "q": "Libreng alternatibo ba sa Unhook ang YouTube Home Blocker?", "a": "Oo. Libre ito at open-source (MIT), walang account at walang tracking. Iba ang paraan nito kaysa Unhook: sa halip na itago ang feed pagkatapos itong mag-load, nire-redirect nito ang homepage palayo kaya hindi na talaga nagre-render ang feed." },
+        { "q": "Kaya ba nitong itago ang sidebar, mga komento at Shorts tulad ng Unhook?", "a": "Hindi — at sinadya iyon. Ang homepage feed lang ang nire-redirect ng YouTube Home Blocker. Kung kailangan mo ng detalyadong pagtatago sa buong YouTube, mas bagay ang Unhook; kung gusto mo lang mawala ang homepage nang walang configuration, mas simple ito." },
+        { "q": "Puwede ko bang patakbuhin ang dalawa nang sabay?", "a": "Oo. Magkaiba ang ginagawa nila at hindi sila nagkakabangga: sumasabog ang redirect sa homepage, at kaya pa ring linisin ng Unhook ang mga pahinang binibisita mo." },
+        { "q": "Pinapabagal ba nito ang YouTube?", "a": "Hindi. Ilang kilobyte lang ito ng plain JavaScript na walang background process, at tumatakbo ang redirect bago pa mag-render ang pahina." }
+      ],
+      "finalKicker": "Mas simpleng paraan",
+      "finalH2": "Laktawan ang feed. Mapunta sa iyong mga gawain."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube 首页拦截器 — 专注于你的任务"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "拦截 YouTube 首页推荐信息流，并重定向到任意网址。告别无尽刷视频，保持专注——搜索和视频播放照常可用。"
@@ -32,5 +32,11 @@
   },
   "footerDeveloper": {
     "message": "开发者："
+  },
+  "ratePrompt": {
+    "message": "帮你保持专注了吗？"
+  },
+  "rateCta": {
+    "message": "评价一下 ★"
   }
 }

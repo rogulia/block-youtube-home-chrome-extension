@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — susitelkite ties savo užduotimis"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Blokuokite YouTube pradžios srautą ir nukreipkite jį į bet kurį URL. Baikite begalinį slinkimą — paieška ir vaizdo įrašai veikia."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Kūrėjas:"
+  },
+  "ratePrompt": {
+    "message": "Padeda išlikti susikaupus?"
+  },
+  "rateCta": {
+    "message": "Įvertinkite ★"
   }
 }

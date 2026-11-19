@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Kuinka estää YouTuben etusivu",
+      "title": "Kuinka Estää YouTuben Etusivun Syöte (Ilmainen, 2026-opas)",
+      "desc": "Ilmainen, 20 sekunnin tapa estää YouTuben etusivun syöte: uudelleenohjaa se mille tahansa valitsemallesi sivulle, niin syöte ei lataudu koskaan — samalla kun haku, videot ja tilaukset toimivat edelleen.",
+      "keywords": "kuinka estää youtuben etusivu, estä youtuben etusivun syöte, poista youtuben etusivu, pysäytä youtuben etusivu, poista youtube-syöte käytöstä, piilota youtube-suositukset",
+      "h1": "Kuinka estää YouTuben etusivun syöte",
+      "standfirst": "Etusivun syöte on YouTuben suurin ajanhukka. Tässä on nopein tapa poistaa se lopullisesti — rikkomatta hakua, videoita tai tilauksia.",
+      "body": [
+        { "t": "p", "html": "Avaat YouTuben tehdäksesi yhden asian, ja etusivun syöte tarjoaa sinulle sen sijaan seinällisen suosituksia. Kaksikymmentä minuuttia myöhemmin olet unohtanut, miksi tulit. Hyvä uutinen: sinun ei tarvitse taistella syötettä vastaan tahdonvoimalla — voit estää sitä latautumasta lainkaan." },
+        { "t": "h2", "text": "Nopein tapa: uudelleenohjaa etusivu" },
+        { "t": "p", "html": "Useimmat keskittymislaajennukset <em>piilottavat</em> syötteen sivun latauduttua, joten se renderöityy silti sekunnin murto-osaksi ja voi yhä houkutella sinua. Siistimpi tapa on uudelleenohjata etusivu kokonaan pois, jotta <code>youtube.com</code> vie sinut sivulle, jonka todella haluat. Juuri sen tekee <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> — ilmainen, avoimen lähdekoodin Chrome-laajennus, joka uudelleenohjaa etusivun heti sen avautuessa, ennen kuin syöte renderöityy." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Vaihe vaiheelta" },
+        { "t": "ul", "items": [
+          "<strong>Asenna laajennus.</strong> Lisää <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> Chrome Web Storesta. Kuvake ilmestyy työkaluriviisi.",
+          "<strong>Valitse kohde.</strong> Klikkaa kuvaketta ja kirjoita URL, jonka näkisit mieluummin — tehtävälistasi, kalenterisi, koontinäkymä tai tyhjä välilehti. Oletuksena Todoistin Tänään-näkymä.",
+          "<strong>Avaa YouTube.</strong> Mene osoitteeseen <code>youtube.com</code> ja päädyt omalle sivullesi syötteen sijaan. Siinä kaikki."
+        ] },
+        { "t": "h2", "text": "Miksi uudelleenohjaus on parempi kuin syötteen piilottaminen" },
+        { "t": "ul", "items": [
+          "<strong>Ei suositusten vilahdusta.</strong> Uudelleenohjaus tapahtuu kohdassa <code>document_start</code>, ennen kuin syöte piirtyy — mikään ei ehdi kiinnittää katsettasi.",
+          "<strong>Mikään muu ei mene rikki.</strong> Vain tarkka etusivu uudelleenohjataan. Haku, katselusivut, tilaukset ja historia pysyvät koskemattomina.",
+          "<strong>Tahdonvoimaa ei tarvita.</strong> Et vastusta syötettä, joka on suoraan edessäsi — sitä ei yksinkertaisesti ole siellä."
+        ] },
+        { "t": "h2", "text": "Mikä toimii edelleen" },
+        { "t": "p", "html": "Tämä on skalpelli, ei moukari. Kun olet asentanut sen, kaikki tämä toimii täsmälleen kuten ennenkin:" },
+        { "t": "ul", "items": [
+          "Haku ja jokainen tulos",
+          "Yksittäiset video- ja katselusivut (mukaan lukien suorat linkit, joita ihmiset lähettävät sinulle)",
+          "Tilaukset, soittolistat, historia ja kanavat"
+        ] },
+        { "t": "h2", "text": "Muita tapoja estää se" },
+        { "t": "p", "html": "Voit myös käyttää syötteen piilottavaa laajennusta, joka poistaa etusivun elementit sivun latauduttua. Ne antavat sinulle tarkan hallinnan koko YouTubesta, mutta antavat syötteen renderöityä ensin. Jos olet käyttänyt sellaista aiemmin, katso <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">Unhook-vaihtoehdon oppaasta</a>, miten uudelleenohjaustapa vertautuu siihen." }
+      ],
+      "faqH2": "YouTuben etusivun estäminen",
+      "faq": [
+        { "q": "Miten estän vain YouTuben etusivun enkä mitään muuta?", "a": "Asenna YouTube Home Blocker. Se uudelleenohjaa vain tarkan etusivun (youtube.com) valitsemallesi sivulle ja jättää haun, videosivut, tilaukset ja historian toimimaan normaalisti." },
+        { "q": "Onko YouTuben syötteen estämiseen ilmainen tapa?", "a": "Kyllä. YouTube Home Blocker on täysin ilmainen ja avointa lähdekoodia. Ei tilejä, ei maksullisia tasoja, ei seurantaa — uudelleenohjaus-URL tallennetaan vain Chromen synkronointitallennukseen." },
+        { "q": "Pysäyttääkö etusivun estäminen myös Shortsit ja suositukset?", "a": "Se poistaa etusivun syötteen, joka on loputtoman selaamisen ja henkilökohtaisten suositusten pääasiallinen lähde. Näet YouTuben vain, kun tarkoituksella haet tai avaat videon, joten etusivulla ei ole enää mitään, mitä ahdistuneena selata." },
+        { "q": "Toimiiko se Edgessä, Bravessa ja muissa Chromium-selaimissa?", "a": "Kyllä. Se on Chromelle rakennettu Manifest V3 -laajennus ja toimii missä tahansa Chromium-selaimessa, mukaan lukien Microsoft Edge, Brave, Arc ja Opera." }
+      ],
+      "finalKicker": "Ota välilehti takaisin",
+      "finalH2": "Estä etusivun syöte 20 sekunnissa."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Unhook-vaihtoehto",
+      "title": "Unhook-Vaihtoehto, Joka Uudelleenohjaa YouTuben Etusivun (Ilmainen)",
+      "desc": "Etsitkö Unhook-vaihtoehtoa? Tämä ilmainen, avoimen lähdekoodin laajennus uudelleenohjaa YouTuben etusivun kokonaan pois sen sijaan, että piilottaisi syötteen elementtejä — haku ja videot toimivat edelleen.",
+      "keywords": "unhook-vaihtoehto, unhook youtube vaihtoehto, vaihtoehto unhookille, piilota youtube-suositukset, youtube-syötteen estävä laajennus, häiriötön youtube",
+      "h1": "Unhook-vaihtoehto, joka uudelleenohjaa etusivun sen sijaan että piilottaisi sen",
+      "standfirst": "Unhook piilottaa osia YouTubesta sivun latauduttua. YouTube Home Blocker ottaa etusivun kokonaan pois pelistä — syöte ei renderöidy koskaan. Tässä on, miten ne eroavat ja milloin kannattaa valita kumpi.",
+      "body": [
+        { "t": "p", "html": "Unhook on suosittu laajennus YouTuben siivoamiseen: se antaa sinun piilottaa etusivun syötteen, sivupalkin, suositukset, Shortsit, kommentit ja paljon muuta. Jos haluat tuollaista tarkkaa, elementti kerrallaan tapahtuvaa hallintaa, se on erinomainen. Mutta jotkut haluavat jotain yksinkertaisempaa — etusivu pois, kaikki muu rauhaan, nolla asetusta." },
+        { "t": "h2", "text": "Mitä Unhook tekee" },
+        { "t": "p", "html": "Unhook toimii piilottamalla elementtejä CSS:llä ja skripteillä sen jälkeen, kun YouTube-sivu on latautunut. Saat pitkän listan kytkimiä, joilla voit kytkeä käyttöliittymän yksittäisiä osia päälle tai pois koko sivustolla." },
+        { "t": "h2", "text": "Mitä YouTube Home Blocker tekee toisin" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> ei piilota mitään. Se uudelleenohjaa tarkan etusivun valitsemallesi sivulle — tehtävälistallesi, kalenteriisi tai tyhjään välilehteen — sillä hetkellä kun <code>youtube.com</code> avautuu, kohdassa <code>document_start</code>, ennen kuin syöte renderöityy. Etusivun syöte ei lataudu lainkaan, ja jokainen muu YouTuben osa jää täysin koskematta." },
+        { "t": "h2", "text": "Rinnakkain" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Lähestymistapa", "Piilottaa elementit latauksen jälkeen", "Uudelleenohjaa etusivun ennen latausta"],
+            ["Etusivun syöte", "Piilotettu (latautuu silti)", "Ei lataudu koskaan"],
+            ["Mihin päädyt", "Lähes tyhjä YouTuben etusivu", "Mikä tahansa valitsemasi sivu"],
+            ["Haku &amp; videot", "Koskematon", "Koskematon"],
+            ["Tarkka piilotus (sivupalkki, kommentit, Shortsit)", "Kyllä — monta kytkintä", "Ei — vain etusivu, tarkoituksella"],
+            ["Asetukset", "Paljon vaihtoehtoja", "Yksi kenttä: uudelleenohjaus-URL"],
+            ["Seuranta", "Ei mitään", "Ei mitään"],
+            ["Hinta", "Ilmainen", "Ilmainen"],
+            ["Avoin lähdekoodi", "Kyllä", "Kyllä (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Milloin valita kumpi" },
+        { "t": "p", "html": "Valitse <strong>Unhook</strong>, jos haluat hienojakoista hallintaa YouTuben moniin osiin — sivupalkin, kommenttien, Shorts-hyllyn, lopetuskorttien ja niin edelleen piilottamista, samalla kun selaat edelleen etusivua." },
+        { "t": "p", "html": "Valitse <strong>YouTube Home Blocker</strong>, jos ongelmasi on nimenomaan etusivun syöte ja päätyisit mieluummin johonkin hyödylliseen kuin katselisit riisuttua YouTubea. Se on yksi asetus, syöte ei renderöidy koskaan eikä mikään muu muutu." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Ota käyttöön 20 sekunnissa" },
+        { "t": "ul", "items": [
+          "Asenna se <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Storesta</a>.",
+          "Klikkaa kuvaketta ja syötä, minne etusivun pitäisi sinut lähettää.",
+          "Avaa <code>youtube.com</code> — päädyt omalle sivullesi, et syötteeseen. Uutta sinulle? Katso <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">vaiheittainen opas</a>."
+        ] }
+      ],
+      "faqH2": "Unhookista vaihtaminen",
+      "faq": [
+        { "q": "Onko YouTube Home Blocker ilmainen Unhook-vaihtoehto?", "a": "Kyllä. Se on ilmainen ja avointa lähdekoodia (MIT), ilman tilejä ja ilman seurantaa. Se toimii eri tavalla kuin Unhook: sen sijaan että piilottaisi syötteen sen latauduttua, se uudelleenohjaa etusivun pois, joten syöte ei renderöidy koskaan." },
+        { "q": "Voiko se piilottaa sivupalkin, kommentit ja Shortsit kuten Unhook?", "a": "Ei — ja se on tarkoituksellista. YouTube Home Blocker uudelleenohjaa vain etusivun syötteen. Jos tarvitset tarkkaa piilotusta koko YouTubessa, Unhook sopii paremmin; jos haluat vain etusivun pois nollalla asetuksella, tämä on yksinkertaisempi." },
+        { "q": "Voinko käyttää molempia yhtä aikaa?", "a": "Kyllä. Ne tekevät eri asioita eivätkä ole ristiriidassa: uudelleenohjaus laukeaa etusivulla, ja Unhook voi silti siistiä sivut, joilla käyt." },
+        { "q": "Hidastaako se YouTubea?", "a": "Ei. Se on muutama kilotavu pelkkää JavaScriptiä ilman taustaprosessia, ja uudelleenohjaus tapahtuu ennen kuin sivu renderöityy." }
+      ],
+      "finalKicker": "Yksinkertaisempi tapa",
+      "finalH2": "Ohita syöte. Päädy tehtäviisi."
+    }
+  ]
+}

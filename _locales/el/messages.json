@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — εστιάστε στις εργασίες σας"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Αποκλείστε την αρχική ροή του YouTube, ανακατευθύνετέ την σε κάθε URL. Τέλος στο ατέλειωτο scroll — αναζήτηση και βίντεο δουλεύουν."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Προγραμματιστής:"
+  },
+  "ratePrompt": {
+    "message": "Σε βοηθά να μένεις συγκεντρωμένος;"
+  },
+  "rateCta": {
+    "message": "Αξιολόγησέ το ★"
   }
 }

@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "YouTube Home Blocker — skup się na swoich zadaniach"
+    "message": "YouTube Homepage Blocker — Redirect & Focus"
   },
   "extDescription": {
     "message": "Zablokuj kanał główny YouTube i przekieruj go na dowolny URL. Koniec z nieskończonym przewijaniem — wyszukiwanie i filmy działają."
@@ -36,5 +36,11 @@
   },
   "footerDeveloper": {
     "message": "Deweloper:"
+  },
+  "ratePrompt": {
+    "message": "Pomaga ci się skupić?"
+  },
+  "rateCta": {
+    "message": "Oceń ★"
   }
 }

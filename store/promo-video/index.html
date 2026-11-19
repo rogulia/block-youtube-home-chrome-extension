@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>YouTube Homepage Blocker — promo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+:root {
+  --bg: #eaf3ec; --ink: #213029; --muted: #617468; --line: #dbeadf;
+  --green: #54a468; --green-deep: #3a8250; --green-soft: #e2f1e6; --mint: #d3ebd9; --sun: #f0bd58;
+  --disp: "Bricolage Grotesque", system-ui, sans-serif; --sans: "Hanken Grotesk", system-ui, sans-serif;
+  --yt: #f02b1d; --focus: #2f6fe0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { overflow: hidden; background: var(--bg); }
+body { position: relative; font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; }
+#bg { position: absolute; inset: 0;
+  background:
+    radial-gradient(1100px 760px at 92% -8%, #d3ebd9 0, transparent 62%),
+    radial-gradient(900px 700px at 0% 105%, #e0f0e4 0, transparent 60%),
+    radial-gradient(700px 520px at 75% 112%, rgba(240, 189, 88, 0.2) 0, transparent 60%); }
+
+/* ── captions and clock ── */
+#caps { position: absolute; }
+.cap { position: absolute; left: 0; bottom: 0; width: 100%; font-family: var(--disp); font-weight: 700;
+  letter-spacing: -0.025em; line-height: 1.06; opacity: 0; }
+.cap .g { color: var(--green-deep); }
+#clock { position: absolute; display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--line);
+  border-radius: 999px; padding: 12px 28px 12px 18px; font-family: var(--disp); font-weight: 600; font-size: 46px;
+  font-variant-numeric: tabular-nums; box-shadow: 0 10px 30px -18px rgba(33, 48, 41, 0.45); }
+#clock svg { width: 44px; height: 44px; }
+
+/* ── stage, camera, window ── */
+#stage { position: absolute; left: 0; overflow: hidden; }
+#world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+#win { position: absolute; background: #fff; border-radius: 22px; overflow: hidden;
+  box-shadow: 0 50px 100px -40px rgba(33, 48, 41, 0.5), 0 0 0 1px rgba(33, 48, 41, 0.08); }
+#bar { position: absolute; left: 0; right: 0; top: 0; height: 76px; background: #f2f5f3; border-bottom: 1px solid #e3e9e5;
+  display: flex; align-items: center; gap: 18px; padding: 0 22px; z-index: 4; }
+.dots { display: flex; gap: 10px; }
+.dots i { width: 16px; height: 16px; border-radius: 50%; display: block; }
+.nav { display: flex; gap: 12px; color: #8a978f; }
+.nav svg { width: 26px; height: 26px; }
+#omni { flex: 1; height: 52px; border-radius: 26px; background: #fff; border: 2px solid #e1e8e3; display: flex;
+  align-items: center; gap: 12px; padding: 0 20px; position: relative; }
+#omni.focus { border-color: var(--focus); box-shadow: 0 0 0 4px rgba(47, 111, 224, 0.14); }
+#omIcon { width: 24px; height: 24px; color: #6f7c75; flex: none; }
+#urlWrap { position: relative; flex: 1; height: 36px; overflow: hidden; }
+.url { position: absolute; left: 0; top: 0; height: 36px; line-height: 36px; font-size: 24px; white-space: nowrap; }
+.url .dim { color: #7d8a83; }
+.url .ph { color: #9aa59f; }
+.url .sel { background: #c9dcfb; }
+.caret { display: inline-block; width: 2px; height: 28px; background: var(--focus); vertical-align: -6px; margin-left: 1px; }
+.tool { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; position: relative; flex: none; color: #6f7c75; }
+.tool svg { width: 28px; height: 28px; }
+#ext img { width: 34px; height: 34px; display: block; }
+#extRing { position: absolute; inset: -3px; border-radius: 15px; border: 3px solid var(--green); opacity: 0; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, #f0bd58, #e98a4d); flex: none; }
+#suggest { position: absolute; left: -2px; right: -2px; top: 46px; background: #fff; border-radius: 0 0 22px 22px;
+  box-shadow: 0 26px 40px -20px rgba(0, 0, 0, 0.28); border: 2px solid var(--focus); border-top: 1px solid #e6ebe8;
+  padding: 8px 0 12px; opacity: 0; z-index: 6; }
+.sg { display: flex; align-items: center; gap: 16px; padding: 12px 20px; font-size: 23px; color: #3c4842; }
+.sg svg { width: 24px; height: 24px; color: #7d8a83; flex: none; }
+.sg.on { background: #eef3fd; }
+.sg .dim { color: #7d8a83; }
+.bubble { position: absolute; padding: 6px 16px; border-radius: 999px; background: var(--green); color: #fff;
+  font-family: var(--disp); font-weight: 700; font-size: 26px; opacity: 0; z-index: 8; white-space: nowrap; }
+
+#content { position: absolute; left: 0; right: 0; top: 76px; bottom: 0; background: #fff; overflow: hidden; }
+.page { position: absolute; inset: 0; opacity: 0; background: #fff; overflow: hidden; }
+
+/* new tab */
+#pNew { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+.ntbox { width: 56%; height: 64px; border-radius: 32px; background: #f2f5f3; }
+.tiles { display: flex; gap: 46px; }
+.tiles div { width: 76px; height: 76px; border-radius: 50%; background: #eef2ef; }
+
+/* YouTube mock (feed and watch page) */
+.ythead { position: absolute; left: 0; right: 0; top: 0; height: 92px; display: flex; align-items: center; gap: 28px;
+  padding: 0 36px; background: #fff; z-index: 2; }
+.ylogo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 30px; letter-spacing: -0.04em; flex: none; }
+.ylogo i, .link i { position: relative; display: block; background: var(--yt); }
+.ylogo i { width: 46px; height: 32px; border-radius: 9px; }
+.ylogo i::after, .link i::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-38%, -50%);
+  border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
+.ysearch { flex: 1; max-width: 640px; height: 52px; border-radius: 26px; border: 2px solid #e2e2e2; margin: 0 auto; }
+.chips { position: absolute; left: 0; right: 0; top: 92px; height: 64px; display: flex; gap: 14px; padding: 0 36px;
+  align-items: flex-start; background: #fff; z-index: 2; }
+.chip { padding: 9px 20px; border-radius: 12px; background: #f0f0f0; font-size: 20px; font-weight: 600; white-space: nowrap; }
+.chip.on { background: #111; color: #fff; }
+#feedList { position: absolute; left: 36px; right: 36px; top: 160px; }
+.vrow { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 28px; margin-bottom: 36px; }
+.th { aspect-ratio: 16 / 9; border-radius: 16px; position: relative; }
+.dur { position: absolute; right: 10px; bottom: 10px; background: rgba(0, 0, 0, 0.78); color: #fff; font-size: 17px;
+  font-weight: 600; padding: 3px 8px; border-radius: 6px; }
+.meta { display: flex; gap: 14px; margin-top: 14px; }
+.av { width: 40px; height: 40px; border-radius: 50%; flex: none; }
+.lines { flex: 1; }
+.l1 { height: 16px; border-radius: 8px; background: #e4e6e5; width: 92%; }
+.l2 { height: 14px; border-radius: 7px; background: #eef0ef; width: 58%; margin-top: 10px; }
+.shead { font-size: 26px; font-weight: 700; display: flex; gap: 12px; align-items: center; margin-bottom: 16px; }
+.shead i { width: 26px; height: 32px; border-radius: 8px; background: var(--yt); display: block; }
+.srow { display: grid; grid-template-columns: repeat(var(--scols), minmax(0, 1fr)); gap: 20px; margin-bottom: 40px; }
+.sc { aspect-ratio: 9 / 16; border-radius: 16px; }
+
+#pWatch .wbody { position: absolute; left: 36px; right: 36px; top: 92px; display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px; gap: 32px; }
+.player { aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; position: relative;
+  background: linear-gradient(135deg, #1c3a2b, #0e1a14); color: #fff; }
+.slide { position: absolute; left: 7%; top: 13%; right: 7%; }
+.slide b { display: block; font-family: var(--disp); font-weight: 700; font-size: 50px; letter-spacing: -0.02em; }
+.slide span { display: block; font-size: 24px; color: #a9c7b4; margin-top: 10px; }
+.wire { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 40px; }
+.wire div { height: 120px; border-radius: 14px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12); }
+.ctrl { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 24px 18px; background: linear-gradient(transparent, rgba(0, 0, 0, 0.55)); }
+.track { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.3); position: relative; }
+#prog { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--yt); }
+#knob { position: absolute; top: 50%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: var(--yt); }
+.ctime { margin-top: 12px; font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.wtitle { font-size: 30px; font-weight: 700; margin-top: 18px; letter-spacing: -0.01em; }
+.recs { display: flex; flex-direction: column; gap: 20px; }
+.rec { display: flex; gap: 16px; }
+.rec .th { width: 180px; flex: none; border-radius: 12px; }
+
+/* to-do list mock */
+#pTodo { display: flex; }
+.side { width: 300px; flex: none; background: #f8faf8; border-right: 1px solid #edf1ee; padding: 34px 22px; display: flex;
+  flex-direction: column; gap: 6px; }
+.it { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 10px; font-size: 22px; color: #4b5a51; font-weight: 500; }
+.it b { width: 22px; height: 22px; border-radius: 6px; display: block; }
+.it.on { background: var(--green-soft); color: var(--green-deep); font-weight: 700; }
+.main { flex: 1; padding: 46px 80px; }
+.main h2 { font-family: var(--disp); font-size: 58px; font-weight: 700; letter-spacing: -0.02em; }
+.sub { font-size: 22px; color: var(--muted); margin: 6px 0 22px; }
+.task { display: flex; gap: 20px; padding: 22px 0; border-bottom: 1px solid #edf1ee; align-items: flex-start; }
+.cb { width: 32px; height: 32px; border-radius: 50%; border: 2.5px solid #9fb0a5; flex: none; margin-top: 3px; position: relative; }
+.cb.p1 { border-color: #d1453b; } .cb.p2 { border-color: #eb8909; } .cb.p3 { border-color: #3d7ee6; }
+.fill { position: absolute; inset: -2.5px; border-radius: 50%; background: var(--green); display: grid; place-items: center; opacity: 0; }
+.fill svg { width: 20px; height: 20px; color: #fff; }
+.tt { font-size: 28px; font-weight: 500; position: relative; display: inline-block; }
+.strike { position: absolute; left: 0; top: 54%; height: 2px; background: #8e9c93; width: 0; }
+.link { display: flex; width: max-content; align-items: center; gap: 12px; margin-top: 12px; padding: 7px 16px 7px 10px;
+  border-radius: 10px; background: #f4f6f5; border: 1px solid #e3e9e5; font-size: 21px; color: #3a6fd8; }
+.link i { width: 30px; height: 21px; border-radius: 6px; }
+.link i::after { border-left-width: 9px; border-top-width: 5.5px; border-bottom-width: 5.5px; }
+
+/* the extension's real popup, at its real CSS size, scaled up as a whole */
+#popup { position: absolute; transform-origin: 100% 0; z-index: 7; opacity: 0; border-radius: 12px; overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.08); }
+.pp { width: 320px; padding: 16px; background: #fff; color: #1a1a1a; display: flex; flex-direction: column; gap: 12px; font-family: var(--sans); }
+.pp h1 { font-size: 15px; font-weight: 600; }
+.pp .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 600; }
+.pp .sw { width: 40px; height: 22px; border-radius: 999px; background: #2a8a2a; position: relative; flex: none; }
+.pp .sw::before { content: ""; position: absolute; width: 16px; height: 16px; left: 21px; top: 3px; border-radius: 50%; background: #fff; }
+.pp .field { display: flex; flex-direction: column; gap: 4px; }
+.pp label { font-size: 12px; color: #666; }
+#pUrl { padding: 8px 10px; font-size: 13px; border: 1px solid #ccc; border-radius: 6px; white-space: nowrap; overflow: hidden; height: 33px; line-height: 15px; }
+#pUrl.focus { border-color: #c00; }
+#pUrl .sel { background: #b3d4fc; }
+#pUrl .caret { height: 15px; width: 1px; background: #1a1a1a; vertical-align: -3px; }
+#pSave { padding: 9px; font-size: 13px; font-weight: 600; color: #fff; background: #c00; border-radius: 6px; text-align: center; }
+#pSave.saved { background: #2a8a2a; }
+.pp .stat { font-size: 12px; color: #666; text-align: center; }
+.pp .stat b { color: #2a8a2a; font-weight: 700; }
+.pp footer { font-size: 12px; text-align: center; }
+.pp footer a { color: #c00; text-decoration: underline; }
+
+#cursor { position: absolute; left: 0; top: 0; width: 40px; height: 40px; z-index: 20; opacity: 0; transform-origin: 6px 4px; }
+#ripple { position: absolute; width: 70px; height: 70px; margin: -35px 0 0 -35px; border-radius: 50%; border: 4px solid var(--green);
+  z-index: 19; opacity: 0; }
+
+/* overlays */
+#keys { position: absolute; display: flex; gap: 24px; transform: translate(-50%, -50%); }
+.key { height: 128px; min-width: 128px; padding: 0 34px; border-radius: 22px; background: #fff; display: grid; place-items: center;
+  font-family: var(--disp); font-weight: 600; font-size: 60px; color: var(--ink); border: 1px solid var(--line); opacity: 0; }
+.key.enter { font-size: 46px; }
+#rw { position: absolute; width: 220px; height: 220px; margin: -110px 0 0 -110px; border-radius: 50%;
+  background: rgba(33, 48, 41, 0.78); display: grid; place-items: center; opacity: 0; }
+#rw svg { width: 120px; height: 120px; }
+
+#end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+#end > * { opacity: 0; }
+.eicon { width: 170px; height: 170px; }
+.etitle { font-family: var(--disp); font-weight: 800; font-size: 104px; letter-spacing: -0.035em; line-height: 1; margin-top: 34px; }
+.etag { font-family: var(--disp); font-weight: 600; font-size: 50px; letter-spacing: -0.02em; margin-top: 22px; line-height: 1.12; }
+.etag .g { color: var(--green-deep); }
+.ebtn { margin-top: 54px; padding: 26px 56px; border-radius: 999px; background: var(--green-deep); color: #fff; font-family: var(--disp);
+  font-weight: 700; font-size: 42px; box-shadow: 0 20px 40px -20px rgba(58, 130, 80, 0.8); }
+.esmall { margin-top: 30px; font-size: 28px; color: var(--muted); font-weight: 500; }
+
+/* portrait cut: the same desktop browser, narrower */
+.vertical #pTodo .side, .vertical .nav { display: none; }
+.vertical .main { padding: 44px 52px; }
+.vertical #pWatch .wbody { grid-template-columns: minmax(0, 1fr); }
+.vertical .ysearch { max-width: none; }
+.vertical .etitle { font-size: 112px; }
+.vertical .etag { font-size: 54px; }
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="caps"></div>
+<div id="clock">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+  <span id="clockText">9:02</span>
+</div>
+<div id="stage">
+  <div id="world">
+    <div id="win">
+      <div id="bar">
+        <div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+        <div class="nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+        </div>
+        <div id="omni">
+          <svg id="omIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></svg>
+          <div id="urlWrap"><div class="url" id="urlA"></div><div class="url" id="urlB"></div></div>
+          <div id="suggest">
+            <div class="sg on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span><b>y</b>outube.com</span></div>
+            <div class="sg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg><span>y <span class="dim">— Search</span></span></div>
+          </div>
+        </div>
+        <div class="tool" id="ext"><img src="../../icons/icon512.png" alt=""><div id="extRing"></div></div>
+        <div class="tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4h4v3a2 2 0 1 0 0 0V4h5v5h-3a2 2 0 1 0 0 4h3v7h-6v-3a2 2 0 1 0-4 0v3H4v-6h3a2 2 0 1 0 0-4H4V4h5z"/></svg></div>
+        <div class="avatar"></div>
+      </div>
+      <div id="content">
+        <div class="page" id="pNew"><div class="ntbox"></div><div class="tiles"><div></div><div></div><div></div><div></div><div></div></div></div>
+        <div class="page" id="pFeed">
+          <div class="ythead"><div class="ylogo"><i></i>YouTube</div><div class="ysearch"></div><div class="avatar"></div></div>
+          <div class="chips"><span class="chip on">All</span><span class="chip">Music</span><span class="chip">Gaming</span><span class="chip">Podcasts</span><span class="chip">Live</span><span class="chip">Cooking</span><span class="chip">Football</span><span class="chip">Comedy</span></div>
+          <div id="feedList"></div>
+        </div>
+        <div class="page" id="pTodo">
+          <div class="side">
+            <div class="it"><b style="background:#c9d6ce"></b>Inbox</div>
+            <div class="it on"><b style="background:var(--green)"></b>Today</div>
+            <div class="it"><b style="background:#d9c7f0"></b>Upcoming</div>
+            <div class="it"><b style="background:#f3d9a8"></b>Projects</div>
+          </div>
+          <div class="main">
+            <h2>Today</h2>
+            <div class="sub">Monday · 4 tasks</div>
+            <div class="task"><div class="cb p1"></div><div><span class="tt">Finish the proposal draft</span></div></div>
+            <div class="task"><div class="cb p2" id="cb2"><div class="fill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div>
+              <div><span class="tt" id="tt2">Watch the client’s onboarding demo<i class="strike"></i></span>
+                <div class="link" id="link"><i></i>youtube.com/watch?v=Lk3x9Qd2fA</div></div></div>
+            <div class="task"><div class="cb p3"></div><div><span class="tt">Review pull request</span></div></div>
+            <div class="task"><div class="cb"></div><div><span class="tt">Call the dentist</span></div></div>
+          </div>
+        </div>
+        <div class="page" id="pWatch">
+          <div class="ythead"><div class="ylogo" id="logo"><i></i>YouTube</div><div class="ysearch"></div><div class="avatar"></div></div>
+          <div class="wbody">
+            <div>
+              <div class="player">
+                <div class="slide"><b>Client onboarding</b><span>Step 1 of 5 · Create the workspace</span><div class="wire"><div></div><div></div><div></div></div></div>
+                <div class="ctrl"><div class="track"><div id="prog"></div><div id="knob"></div></div><div class="ctime" id="ctime">0:00 / 6:30</div></div>
+              </div>
+              <div class="wtitle">Client onboarding walkthrough</div>
+            </div>
+            <div class="recs" id="recs"></div>
+          </div>
+        </div>
+      </div>
+      <div class="bubble" id="bubble">+1</div>
+      <div id="popup"><div class="pp">
+        <h1>YouTube Home Blocker</h1>
+        <div class="row"><span>Redirecting the home feed</span><span class="sw"></span></div>
+        <div class="field"><label>Redirect YouTube home to</label><div id="pUrl"></div></div>
+        <div id="pSave">Save</div>
+        <div class="stat">Sent back to focus: <b>23</b></div>
+        <footer><span>Developer:</span> <a>Iurii Rogulia</a></footer>
+      </div></div>
+      <div id="ripple"></div>
+      <svg id="cursor" viewBox="0 0 24 24"><path d="M4 2.5v17.2l4.4-4.1 2.9 6.6 3-1.3-2.9-6.5 6.1-.3z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+  <div id="rw"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.5 6v12L3 12zM21 6v12l-8.5-6z"/></svg></div>
+</div>
+<div id="keys"><div class="key" id="kY">Y</div><div class="key enter" id="kEnter">Enter ↵</div></div>
+<div id="end">
+  <img class="eicon" src="../../icons/icon512.png" alt="">
+  <div class="etitle">YouTube Homepage Blocker</div>
+  <div class="etag">Block the homepage feed. <span class="g">Land on your tasks.</span></div>
+  <div class="ebtn">Add to Chrome — it’s free</div>
+  <div class="esmall">No account · No tracking · Chrome, Edge, Brave, Arc</div>
+</div>
+<script>
+'use strict'
+// ?format=vertical renders the 9:16 cut; everything else derives from the layout below.
+const PARAMS = new URLSearchParams(location.search)
+const VERTICAL = PARAMS.get('format') === 'vertical'
+const W = VERTICAL ? 1080 : 1920, H = VERTICAL ? 1920 : 1080
+const LAYOUT = VERTICAL
+  ? {
+      caps: { left: 64, top: 150, width: 952, height: 370, size: 86 },
+      clock: { right: 64, top: 52 },
+      // A phone-sized frame would make a full desktop window unreadable, so the window is laid out narrower and the camera rests zoomed in.
+      stage: { top: 556 }, win: { x: 0, y: 0, w: 760, h: 1003 }, base: 1000 / 760,
+      keys: { x: 540, y: 1180 }, cols: 2, scols: 3, rows: 18, zoom: { omni: 1.95, popup: 1.95 },
+      endTitle: ['YouTube', 'Homepage Blocker'],
+    }
+  : {
+      caps: { left: 160, top: 30, width: 1300, height: 150, size: 60 },
+      clock: { right: 160, top: 64 },
+      stage: { top: 196 }, win: { x: 160, y: 16, w: 1600, h: 852 }, base: 1,
+      keys: { x: 960, y: 820 }, cols: 3, scols: 5, rows: 14, zoom: { omni: 1.55, popup: 1.45 },
+      endTitle: ['YouTube Homepage Blocker'],
+    }
+const DURATION = 22
+// The first frame of a rendered video is this moment, so the file's thumbnail is the end card.
+const COVER = DURATION - 1 / 60
+
+// Every claim here is what content.js and popup.js do: only "/" redirects, in-app navigation to "/" too, and the popup's strings are its real ones.
+const CAPTIONS = [
+  [0.15, 2.55, 'Time to get some work done.'],
+  [2.85, 5.95, 'There goes the morning.'],
+  [6.2, 8.6, 'Same morning. Now with <span class="g">YouTube Homepage Blocker</span>.'],
+  [8.75, 11.4, 'The feed never loads. <span class="g">Your to-do list does.</span>'],
+  [11.55, 15.45, 'Need a video for work? Links, search and subscriptions still work.'],
+  [15.6, 17.75, 'Only the home feed is gone.'],
+  [17.9, 19.95, 'Todoist by default. <span class="g">Or any page you choose.</span>'],
+]
+const TODO_URL = 'app.todoist.com<span class="dim">/app/today</span>'
+const WATCH_URL = 'youtube.com<span class="dim">/watch?v=Lk3x9Qd2fA</span>'
+// [time, html, focused, animated]: an animated change rolls the old address up and the new one in, as a redirect reads in the address bar.
+const URLS = [
+  [0, 'EMPTY', true],
+  [0.55, 'y<span class="sel">outube.com</span>', true],
+  [1.35, 'youtube.com', false],
+  [6.65, '', false],
+  [7.05, 'EMPTY', true],
+  [7.95, 'y<span class="sel">outube.com</span>', true],
+  [8.45, 'youtube.com', false],
+  [8.62, TODO_URL, false, true],
+  [12.3, WATCH_URL, false, true],
+  [15.62, 'youtube.com', false, true],
+  [15.8, TODO_URL, false, true],
+]
+const SUGGEST = [[0.55, 1.35], [7.95, 8.45]]
+const TYPING = [{ show: 0.2, y: 0.5, enter: 1.28, hide: 1.85 }, { show: 7.55, y: 7.9, enter: 8.38, hide: 8.95 }]
+const REDIRECTS = [8.72, 15.86]
+const NEW_URL = 'calendar.google.com'
+
+// ── maths ────────────────────────────────────────────────────────────────────
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x))
+const lerp = (a, b, p) => a + (b - a) * p
+const prog = (t, a, b) => clamp((t - a) / (b - a))
+const easeOutCubic = (p) => 1 - Math.pow(1 - p, 3)
+const easeInOutCubic = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2)
+const easeOutExpo = (p) => (p >= 1 ? 1 : 1 - Math.pow(2, -10 * p))
+function spring(t, freq = 2, zeta = 0.55) {
+  if (t <= 0) return 0
+  const w = 2 * Math.PI * freq
+  const wd = w * Math.sqrt(1 - zeta * zeta)
+  return 1 - Math.exp(-zeta * w * t) * (Math.cos(wd * t) + ((zeta * w) / wd) * Math.sin(wd * t))
+}
+// Fades in over [a, b] and out over [c, d].
+const window4 = (t, a, b, c, d) => Math.min(prog(t, a, b), 1 - prog(t, c, d))
+function rng(seed) {
+  return function () {
+    seed |= 0; seed = (seed + 0x6d2b79f5) | 0
+    let x = Math.imul(seed ^ (seed >>> 15), 1 | seed)
+    x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x
+    return ((x ^ (x >>> 14)) >>> 0) / 4294967296
+  }
+}
+const $ = (id) => document.getElementById(id)
+
+// ── layout ───────────────────────────────────────────────────────────────────
+document.documentElement.classList.toggle('vertical', VERTICAL)
+for (const el of [document.documentElement, document.body]) Object.assign(el.style, { width: `${W}px`, height: `${H}px` })
+const SW = W, SH = H - LAYOUT.stage.top
+Object.assign($('caps').style, { left: `${LAYOUT.caps.left}px`, top: `${LAYOUT.caps.top}px`, width: `${LAYOUT.caps.width}px`, height: `${LAYOUT.caps.height}px` })
+Object.assign($('clock').style, { right: `${LAYOUT.clock.right}px`, top: `${LAYOUT.clock.top}px` })
+Object.assign($('stage').style, { top: `${LAYOUT.stage.top}px`, width: `${SW}px`, height: `${SH}px` })
+Object.assign($('world').style, { width: `${SW}px`, height: `${SH}px` })
+const WIN = LAYOUT.win
+Object.assign($('win').style, { left: `${WIN.x}px`, top: `${WIN.y}px`, width: `${WIN.w}px`, height: `${WIN.h}px` })
+Object.assign($('keys').style, { left: `${LAYOUT.keys.x}px`, top: `${LAYOUT.keys.y}px` })
+Object.assign($('rw').style, { left: `${SW / 2}px`, top: `${SH / 2}px` })
+$('pFeed').style.setProperty('--cols', LAYOUT.cols)
+$('pFeed').style.setProperty('--scols', LAYOUT.scols)
+document.querySelector('.etitle').innerHTML = LAYOUT.endTitle.join('<br>')
+
+const capEls = CAPTIONS.map(([, , html]) => {
+  const el = document.createElement('div')
+  el.className = 'cap'
+  el.style.fontSize = `${LAYOUT.caps.size}px`
+  el.innerHTML = html
+  $('caps').appendChild(el)
+  return el
+})
+
+const GRADS = [
+  ['#ff8a80', '#ff5252'], ['#80d8ff', '#40c4ff'], ['#b388ff', '#7c4dff'], ['#ffd180', '#ffab40'],
+  ['#a7ffeb', '#1de9b6'], ['#f8bbd0', '#f06292'], ['#ccff90', '#76ff03'], ['#ffe57f', '#ffc400'],
+  ['#8c9eff', '#536dfe'], ['#ff9e80', '#ff6e40'],
+]
+const AVS = ['#f4c7a1', '#a9c7ff', '#d7b8f3', '#b5e3c3', '#ffd59e', '#f2a7a7']
+const grad = (r, angle = 135) => { const g = GRADS[Math.floor(r() * GRADS.length)]; return `linear-gradient(${angle}deg, ${g[0]}, ${g[1]})` }
+const dur = (r) => `${1 + Math.floor(r() * 24)}:${String(Math.floor(r() * 60)).padStart(2, '0')}`
+const card = (r) => `<div><div class="th" style="background:${grad(r)}"><span class="dur">${dur(r)}</span></div>
+  <div class="meta"><div class="av" style="background:${AVS[Math.floor(r() * AVS.length)]}"></div>
+  <div class="lines"><div class="l1" style="width:${70 + r() * 25}%"></div><div class="l2" style="width:${40 + r() * 30}%"></div></div></div></div>`
+{
+  const r = rng(7)
+  let html = ''
+  for (let i = 0; i < LAYOUT.rows; i++) {
+    if (i === 2 || i === 9) {
+      html += `<div class="shead"><i></i>Shorts</div><div class="srow">${Array.from({ length: LAYOUT.scols }, () => `<div class="sc" style="background:${grad(r, 170)}"></div>`).join('')}</div>`
+    }
+    html += `<div class="vrow">${Array.from({ length: LAYOUT.cols }, () => card(r)).join('')}</div>`
+  }
+  $('feedList').innerHTML = html
+  const recs = VERTICAL ? 3 : 5
+  $('recs').innerHTML = Array.from({ length: recs }, () => `<div class="rec"><div class="th" style="background:${grad(r)}"><span class="dur">${dur(r)}</span></div>
+    <div class="lines" style="padding-top:4px"><div class="l1"></div><div class="l2"></div></div></div>`).join('')
+}
+const ICONS = {
+  lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+  search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/>',
+}
+
+// ── measured positions (in window coordinates, with the camera at rest) ─────
+let P = {}
+function measure() {
+  const w = $('win').getBoundingClientRect()
+  const at = (el) => {
+    const r = el.getBoundingClientRect()
+    return { x: r.left - w.left, y: r.top - w.top, w: r.width, h: r.height, cx: r.left - w.left + r.width / 2, cy: r.top - w.top + r.height / 2 }
+  }
+  const popupScale = 1.6
+  const ext = at($('ext'))
+  Object.assign($('popup').style, { right: `${WIN.w - (ext.x + ext.w)}px`, top: `${ext.y + ext.h + 8}px`, transform: `scale(${popupScale})` })
+  for (const id of ['pTodo', 'pWatch']) $(id).style.opacity = 1
+  P = {
+    popupScale,
+    ext, omni: at($('omni')), link: at($('link')), logo: at($('logo').querySelector('i')),
+    popup: at($('popup')), pUrl: at($('pUrl')), pSave: at($('pSave')), content: at($('content')),
+    pageH: at($('content')).h,
+    feedH: $('feedList').getBoundingClientRect().height,
+  }
+  for (const id of ['pTodo', 'pWatch']) $(id).style.opacity = 0
+}
+
+// ── camera ──────────────────────────────────────────────────────────────────
+// [time, scale, focus x, focus y] in stage coordinates; the focus lands at the stage centre.
+let CAM = []
+function buildCamera() {
+  const rest = [LAYOUT.base, WIN.x + WIN.w / 2, WIN.y + WIN.h / 2]
+  const omni = [LAYOUT.zoom.omni, WIN.x + P.omni.x + (VERTICAL ? P.omni.w * 0.42 : 340), WIN.y + P.omni.cy]
+  const popup = [LAYOUT.zoom.popup, WIN.x + P.popup.cx, WIN.y + P.popup.cy]
+  CAM = [
+    [0, ...omni], [1.32, ...omni], [1.95, ...rest],
+    [7.2, ...rest], [7.75, ...omni], [8.42, ...omni], [9.0, ...rest],
+    [17.75, ...rest], [18.4, ...popup], [19.95, ...popup], [20.35, ...rest],
+  ]
+}
+function camera(t) {
+  let i = 0
+  while (i < CAM.length - 1 && CAM[i + 1][0] <= t) i++
+  const a = CAM[i], b = CAM[Math.min(i + 1, CAM.length - 1)]
+  const p = b === a ? 0 : easeInOutCubic(prog(t, a[0], b[0]))
+  const s = lerp(a[1], b[1], p), fx = lerp(a[2], b[2], p), fy = lerp(a[3], b[3], p)
+  // Keep the window covering the stage: at most a small margin of background shows past its edges.
+  const m = 28
+  let tx = SW / 2 - fx * s, ty = SH / 2 - fy * s
+  tx = clamp(tx, Math.min(0, SW - (WIN.x + WIN.w) * s - m), Math.max(0, -WIN.x * s + m))
+  ty = clamp(ty, Math.min(0, SH - (WIN.y + WIN.h) * s - m), Math.max(0, -WIN.y * s + m))
+  return { s, tx, ty }
+}
+
+// ── cursor path, in window coordinates ──────────────────────────────────────
+function cursorAt(t) {
+  const start = { x: P.content.cx + 120, y: P.content.cy + 160 }
+  const link = { x: P.link.x + 120, y: P.link.cy }
+  const logo = { x: P.logo.cx, y: P.logo.cy }
+  const ext = { x: P.ext.cx, y: P.ext.cy }
+  const url = { x: P.pUrl.x + P.pUrl.w * 0.55, y: P.pUrl.cy }
+  const save = { x: P.pSave.cx, y: P.pSave.cy }
+  const aside = { x: P.content.cx + 40, y: P.content.y + P.content.h * 0.55 }
+  const K = [[11.3, start], [11.55, start], [12.1, link], [14.85, link], [15.45, logo], [15.7, logo], [16.4, aside], [17.25, aside], [17.9, ext], [18.2, ext], [18.5, url], [19.4, url], [19.72, save]]
+  let i = 0
+  while (i < K.length - 1 && K[i + 1][0] <= t) i++
+  const a = K[i], b = K[Math.min(i + 1, K.length - 1)]
+  const p = b === a ? 0 : easeInOutCubic(prog(t, a[0], b[0]))
+  return { x: lerp(a[1].x, b[1].x, p), y: lerp(a[1].y, b[1].y, p) }
+}
+const CLICKS = [12.18, 15.52, 17.98, 18.55, 19.8]
+
+// ── feed scroll ─────────────────────────────────────────────────────────────
+function scrollAt(t) {
+  const max = P.feedH - P.pageH + 200
+  const down = Math.pow(prog(t, 2.6, 5.85), 2.1) * max
+  if (t < 6.0) return down
+  return down * (1 - easeInOutCubic(prog(t, 6.0, 6.6)))
+}
+
+// ── seek ────────────────────────────────────────────────────────────────────
+let lastA = null, lastB = null
+function setUrl(t) {
+  let i = 0
+  while (i < URLS.length - 1 && URLS[i + 1][0] <= t) i++
+  const [ts, html, focused, animated] = URLS[i]
+  const prev = i > 0 ? URLS[i - 1][1] : ''
+  const p = animated ? easeOutCubic(prog(t, ts, ts + 0.2)) : 1
+  const caretOn = focused && Math.floor(t * 2.2) % 2 === 0 && !html.includes('sel')
+  const render = (h) => (h === 'EMPTY' ? (caretOn ? '<span class="caret"></span>' : '') + '<span class="ph">Search or type a URL</span>' : h)
+  const a = render(prev), b = render(html)
+  if (a !== lastA) { $('urlA').innerHTML = a; lastA = a }
+  if (b !== lastB) { $('urlB').innerHTML = b; lastB = b }
+  $('urlA').style.transform = `translateY(${-36 * p}px)`
+  $('urlA').style.opacity = animated ? 1 - p : 0
+  $('urlB').style.transform = `translateY(${36 * (1 - p)}px)`
+  $('urlB').style.opacity = animated ? p : 1
+  $('omni').classList.toggle('focus', !!focused)
+  const icon = focused || html === '' ? ICONS.search : ICONS.lock
+  if ($('omIcon').dataset.icon !== icon) { $('omIcon').innerHTML = icon; $('omIcon').dataset.icon = icon }
+  // A redirect flashes the address green so the eye catches the swap.
+  const flash = animated && html.includes('todoist') ? window4(t, ts, ts + 0.12, ts + 0.5, ts + 0.9) : 0
+  $('omni').style.background = `rgba(226, 241, 230, ${flash})`
+}
+
+function seek(t) {
+  // captions
+  CAPTIONS.forEach(([a, b], i) => {
+    const pin = easeOutCubic(prog(t, a, a + 0.38)), pout = prog(t, b - 0.22, b)
+    capEls[i].style.opacity = pin * (1 - pout)
+    capEls[i].style.transform = `translateY(${(1 - pin) * 30 - pout * 14}px)`
+  })
+
+  // clock: 9:02 until the feed takes over, then the minutes run away, then rewind
+  let minutes = 2
+  if (t >= 2.8 && t < 6.0) minutes = lerp(2, 47, Math.pow(prog(t, 2.8, 5.8), 1.6))
+  else if (t >= 6.0) minutes = lerp(47, 2, easeInOutCubic(prog(t, 6.0, 6.6)))
+  $('clockText').textContent = `9:${String(Math.round(minutes)).padStart(2, '0')}`
+  const late = prog(minutes, 10, 40)
+  $('clock').style.color = `rgb(${lerp(33, 205, late)}, ${lerp(48, 64, late)}, ${lerp(41, 52, late)})`
+  const clockIn = easeOutCubic(prog(t, 0, 0.4)), endOut = prog(t, 19.95, 20.3)
+  $('clock').style.opacity = clockIn * (1 - endOut)
+  $('caps').style.opacity = 1 - endOut
+
+  // camera, rewind jitter, end-card pull-back
+  const cam = camera(t)
+  const rewinding = window4(t, 5.98, 6.08, 6.7, 6.9)
+  const jitter = rewinding ? (rng(Math.round(t * 60) + 11)() - 0.5) * 14 * rewinding : 0
+  $('world').style.transform = `translate(${cam.tx + jitter}px, ${cam.ty}px) scale(${cam.s})`
+  $('world').style.filter = rewinding ? `saturate(${1 - 0.6 * rewinding}) contrast(${1 + 0.08 * rewinding})` : 'none'
+  $('rw').style.opacity = window4(t, 5.98, 6.12, 6.75, 6.95)
+  $('rw').style.transform = `scale(${0.8 + 0.2 * easeOutCubic(prog(t, 5.98, 6.2))})`
+  const pull = easeInOutCubic(prog(t, 20.0, 20.45))
+  $('stage').style.opacity = 1 - pull
+  $('stage').style.transform = `scale(${1 - 0.06 * pull})`
+
+  // address bar, suggestions, keys
+  setUrl(t)
+  const sugg = SUGGEST.reduce((v, [a, b]) => Math.max(v, window4(t, a, a + 0.06, b - 0.02, b + 0.04)), 0)
+  $('suggest').style.opacity = sugg
+  for (const k of TYPING) {
+    if (t < k.show - 0.1 || t > k.hide + 0.1) continue
+    const vis = window4(t, k.show, k.show + 0.25, k.hide - 0.25, k.hide)
+    for (const [el, at] of [[$('kY'), k.y], [$('kEnter'), k.enter]]) {
+      const press = window4(t, at - 0.04, at, at + 0.1, at + 0.2)
+      el.style.opacity = vis
+      el.style.transform = `translateY(${(1 - easeOutCubic(prog(t, k.show, k.show + 0.35))) * 40 + press * 8}px)`
+      el.style.boxShadow = `0 ${10 - press * 8}px 0 #c9d6ce, 0 24px 40px -18px rgba(33,48,41,${0.45 - press * 0.25})`
+      el.style.background = press > 0.5 ? '#f3f8f4' : '#fff'
+    }
+  }
+  if (!TYPING.some((k) => t >= k.show - 0.1 && t <= k.hide + 0.1)) for (const el of [$('kY'), $('kEnter')]) el.style.opacity = 0
+
+  // extension icon: installed during the rewind
+  const pop = clamp(spring(t - 6.85, 2.2, 0.5), 0, 1.3)
+  $('ext').style.transform = `scale(${t < 6.85 ? 0 : pop})`
+  $('ext').style.opacity = t < 6.85 ? 0 : 1
+  $('extRing').style.opacity = window4(t, 7.0, 7.15, 7.5, 7.9) + window4(t, 17.9, 17.98, 18.1, 18.3)
+
+  // pages
+  const newTab = Math.max(window4(t, -1, 0, 1.36, 1.42), window4(t, 6.6, 6.8, 8.44, 8.5))
+  $('pNew').style.opacity = newTab
+  const feedIn = t >= 1.55 ? 1 : 0
+  $('pFeed').style.opacity = feedIn * (1 - prog(t, 6.55, 6.75))
+  if (t >= 1.5 && t < 6.8) {
+    const sc = scrollAt(t), v = Math.abs(scrollAt(t + 1 / 60) - sc) * 60
+    $('feedList').style.transform = `translateY(${-sc}px)`
+    $('feedList').style.filter = v > 300 ? `blur(${Math.min(5, (v - 300) / 700)}px)` : 'none'
+    $('feedList').querySelectorAll('.vrow, .srow, .shead').forEach((row, i) => {
+      if (i > 4) return
+      const p = easeOutCubic(prog(t, 1.55 + i * 0.07, 1.95 + i * 0.07))
+      row.style.opacity = p
+      row.style.transform = `translateY(${(1 - p) * 24}px)`
+    })
+  }
+  const todoFirst = easeOutCubic(prog(t, 8.66, 9.0))
+  const todo = t < 12.3 ? todoFirst : t < 15.8 ? 1 - prog(t, 12.3, 12.38) : easeOutCubic(prog(t, 15.82, 16.0))
+  $('pTodo').style.opacity = todo
+  document.querySelectorAll('#pTodo .task').forEach((el, i) => {
+    const p = t < 12 ? easeOutCubic(prog(t, 8.7 + i * 0.07, 9.1 + i * 0.07)) : 1
+    el.style.opacity = p
+    el.style.transform = `translateY(${(1 - p) * 18}px)`
+  })
+  const done = easeOutCubic(prog(t, 16.25, 16.55))
+  $('cb2').querySelector('.fill').style.opacity = done
+  $('cb2').querySelector('.fill').style.transform = `scale(${0.6 + 0.4 * clamp(spring(t - 16.25, 2.4, 0.5), 0, 1.2)})`
+  document.querySelector('#tt2 .strike').style.width = `${easeOutCubic(prog(t, 16.35, 16.7)) * 100}%`
+  $('tt2').style.color = done > 0.5 ? '#8e9c93' : ''
+
+  const watch = t >= 12.32 && t < 15.62 ? easeOutCubic(prog(t, 12.32, 12.5)) : 0
+  $('pWatch').style.opacity = watch
+  const played = prog(t, 12.5, 15.4) * 0.34 + 0.02
+  $('prog').style.width = `${played * 100}%`
+  $('knob').style.left = `${played * 100}%`
+  const sec = Math.round(played * 390)
+  $('ctime').textContent = `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')} / 6:30`
+
+  // "+1" each time the extension sends the user back
+  let bub = 0, rise = 0
+  for (const r of REDIRECTS) {
+    const v = window4(t, r, r + 0.12, r + 0.7, r + 0.95)
+    if (v > bub) { bub = v; rise = easeOutCubic(prog(t, r, r + 0.95)) }
+  }
+  const b = $('bubble')
+  b.style.opacity = bub
+  b.style.left = `${P.ext.cx - 28}px`
+  b.style.top = `${P.ext.y + P.ext.h + 14 + 40 * (1 - rise)}px`
+  b.style.transform = `scale(${0.8 + 0.2 * rise})`
+
+  // popup
+  const popIn = clamp(spring(t - 18.02, 2.6, 0.62), 0, 1.15)
+  const popOut = prog(t, 20.0, 20.2)
+  $('popup').style.opacity = t < 18.02 ? 0 : Math.min(1, prog(t, 18.02, 18.12)) * (1 - popOut)
+  $('popup').style.transform = `scale(${P.popupScale * (0.9 + 0.1 * popIn)})`
+  const typed = Math.floor(prog(t, 18.7, 19.38) * NEW_URL.length)
+  let urlHtml = 'https://app.todoist.com/app/today'
+  if (t >= 19.82) urlHtml = 'https://calendar.google.com/'
+  else if (t >= 18.7 && typed > 0) urlHtml = NEW_URL.slice(0, typed) + '<span class="caret"></span>'
+  else if (t >= 18.58) urlHtml = '<span class="sel">https://app.todoist.com/app/today</span>'
+  if ($('pUrl').dataset.html !== urlHtml) { $('pUrl').innerHTML = urlHtml; $('pUrl').dataset.html = urlHtml }
+  $('pUrl').classList.toggle('focus', t >= 18.58)
+  const saved = t >= 19.82
+  $('pSave').classList.toggle('saved', saved)
+  $('pSave').textContent = saved ? 'Saved ✓' : 'Save'
+
+  // cursor and clicks
+  const cur = cursorAt(t)
+  const curVis = window4(t, 11.3, 11.5, 19.95, 20.15)
+  const press = CLICKS.reduce((v, c) => Math.max(v, window4(t, c - 0.06, c, c + 0.04, c + 0.14)), 0)
+  $('cursor').style.opacity = curVis
+  $('cursor').style.transform = `translate(${cur.x - 6}px, ${cur.y - 4}px) scale(${1 - press * 0.14})`
+  let rip = 0, ripP = 0
+  for (const c of CLICKS) {
+    const v = window4(t, c, c + 0.04, c + 0.25, c + 0.45)
+    if (v > rip) { rip = v; ripP = easeOutCubic(prog(t, c, c + 0.45)) }
+  }
+  $('ripple').style.opacity = rip * curVis
+  $('ripple').style.left = `${cur.x}px`
+  $('ripple').style.top = `${cur.y}px`
+  $('ripple').style.transform = `scale(${0.4 + 0.8 * ripP})`
+
+  // end card
+  const kids = $('end').children
+  const starts = [20.25, 20.4, 20.55, 20.75, 20.9]
+  for (let i = 0; i < kids.length; i++) {
+    const s = clamp(spring(t - starts[i], 1.9, 0.62), 0, 1.2)
+    kids[i].style.opacity = prog(t, starts[i], starts[i] + 0.25)
+    kids[i].style.transform = i === 0 ? `scale(${0.6 + 0.4 * s})` : `translateY(${(1 - s) * 40}px)`
+  }
+}
+
+window.DURATION = DURATION
+window.COVER = COVER
+window.seek = seek
+window.ready = (async () => {
+  await document.fonts.ready
+  await Promise.all([...document.images].map((img) => img.decode().catch(() => {})))
+  measure()
+  buildCamera()
+  seek(Number(PARAMS.get('t') ?? COVER))
+  return true
+})()
+</script>
+</body>
+</html>

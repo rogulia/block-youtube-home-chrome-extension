@@ -134,6 +134,35 @@
         color: #2a8a2a;
         font-weight: 700;
       }
+      .rate {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        font-size: 12px;
+        color: #666;
+      }
+      .rate a {
+        color: #c00;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .rate a:hover {
+        text-decoration: underline;
+      }
+      .rate-x {
+        border: none;
+        background: none;
+        color: #999;
+        font-size: 15px;
+        line-height: 1;
+        padding: 0 2px;
+        cursor: pointer;
+      }
+      .rate-x:hover {
+        color: #666;
+      }
       footer {
         font-size: 12px;
         text-align: center;
@@ -167,6 +196,11 @@
       <button id="save" type="submit" data-i18n="btnSave">Save</button>
     </form>
     <div class="stat" id="stat"></div>
+    <div class="rate" id="rate" hidden>
+      <span data-i18n="ratePrompt">Helping you stay focused?</span>
+      <a id="rateLink" data-i18n="rateCta">Rate it ★</a>
+      <button id="rateClose" class="rate-x" type="button" aria-label="Dismiss">×</button>
+    </div>
     <footer>
       <span data-i18n="footerDeveloper">Developer:</span>
       <a

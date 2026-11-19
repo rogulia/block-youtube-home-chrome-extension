@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "slug": "how-to-block-youtube-homepage",
+      "crumb": "Cách chặn trang chủ YouTube",
+      "title": "Cách chặn bảng tin trang chủ YouTube (Miễn phí, hướng dẫn 2026)",
+      "desc": "Cách miễn phí, chỉ 20 giây để chặn bảng tin trang chủ YouTube: chuyển hướng nó đến bất kỳ trang nào bạn chọn để bảng tin không bao giờ tải — trong khi tìm kiếm, video và kênh đăng ký vẫn hoạt động.",
+      "keywords": "cách chặn trang chủ youtube, chặn bảng tin trang chủ youtube, gỡ trang chủ youtube, ngừng trang chủ youtube, tắt bảng tin youtube, ẩn gợi ý youtube",
+      "h1": "Cách chặn bảng tin trang chủ YouTube",
+      "standfirst": "Bảng tin trang chủ là thứ ngốn thời gian nhất trên YouTube. Đây là cách nhanh nhất để loại bỏ nó vĩnh viễn — mà không phá vỡ tìm kiếm, video hay kênh đăng ký.",
+      "body": [
+        { "t": "p", "html": "Bạn mở YouTube để làm một việc, nhưng bảng tin trang chủ lại đưa cho bạn cả một bức tường gợi ý. Hai mươi phút sau, bạn đã quên mất mình vào để làm gì. Tin tốt là: bạn không cần dùng ý chí để chống lại bảng tin — bạn có thể ngăn nó tải ngay từ đầu." },
+        { "t": "h2", "text": "Cách nhanh nhất: chuyển hướng trang chủ" },
+        { "t": "p", "html": "Hầu hết tiện ích tập trung đều <em>ẩn</em> bảng tin sau khi trang đã tải, nên nó vẫn hiển thị trong tích tắc và vẫn có thể cám dỗ bạn. Một cách gọn gàng hơn là chuyển hướng khỏi trang chủ hoàn toàn, để <code>youtube.com</code> đưa bạn đến một trang bạn thực sự muốn. Đó chính xác là điều <a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> làm — một tiện ích Chrome miễn phí, mã nguồn mở, chuyển hướng trang chủ ngay khoảnh khắc nó mở ra, trước khi bảng tin hiển thị." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Từng bước một" },
+        { "t": "ul", "items": [
+          "<strong>Cài tiện ích.</strong> Thêm <a class=\"inline\" href=\"{{STORE}}\">YouTube Home Blocker</a> từ Chrome Web Store. Biểu tượng sẽ xuất hiện trên thanh công cụ của bạn.",
+          "<strong>Chọn điểm đến.</strong> Nhấp vào biểu tượng và gõ URL bạn muốn thấy thay thế — danh sách công việc, lịch, bảng điều khiển, hay một tab trống. Mặc định là chế độ xem Todoist Hôm nay của bạn.",
+          "<strong>Mở YouTube.</strong> Vào <code>youtube.com</code> và bạn sẽ đến thẳng trang của mình thay vì bảng tin. Chỉ vậy thôi."
+        ] },
+        { "t": "h2", "text": "Vì sao chuyển hướng tốt hơn ẩn bảng tin" },
+        { "t": "ul", "items": [
+          "<strong>Không thoáng thấy gợi ý.</strong> Việc chuyển hướng chạy tại <code>document_start</code>, trước khi bảng tin được vẽ — chẳng có gì để bắt mắt bạn.",
+          "<strong>Không phá vỡ thứ gì khác.</strong> Chỉ đúng trang chủ mới bị chuyển hướng. Tìm kiếm, trang xem, kênh đăng ký và lịch sử đều không bị đụng đến.",
+          "<strong>Không cần ý chí.</strong> Bạn không phải cưỡng lại một bảng tin ngay trước mặt — đơn giản là nó không ở đó."
+        ] },
+        { "t": "h2", "text": "Những gì vẫn hoạt động" },
+        { "t": "p", "html": "Đây là con dao mổ, không phải cái búa tạ. Sau khi cài, tất cả những thứ này vẫn hoạt động y như trước:" },
+        { "t": "ul", "items": [
+          "Tìm kiếm và mọi kết quả",
+          "Từng trang video và trang xem (kể cả liên kết trực tiếp người khác gửi cho bạn)",
+          "Kênh đăng ký, danh sách phát, lịch sử và các kênh"
+        ] },
+        { "t": "h2", "text": "Những cách chặn khác" },
+        { "t": "p", "html": "Bạn cũng có thể dùng một tiện ích ẩn bảng tin, gỡ các phần tử trên trang chủ sau khi trang đã tải. Những tiện ích đó cho bạn quyền kiểm soát chi tiết trên toàn YouTube nhưng vẫn để bảng tin hiển thị trước. Nếu từng dùng qua, đây là cách phương pháp chuyển hướng so sánh trong <a class=\"inline\" href=\"{{GUIDE_UNHOOK}}\">hướng dẫn thay thế Unhook</a>." }
+      ],
+      "faqH2": "Chặn trang chủ YouTube",
+      "faq": [
+        { "q": "Làm sao để chỉ chặn trang chủ YouTube mà không chặn gì khác?", "a": "Cài YouTube Home Blocker. Nó chỉ chuyển hướng đúng trang chủ (youtube.com) đến trang bạn chọn, và giữ cho tìm kiếm, trang video, kênh đăng ký và lịch sử hoạt động bình thường." },
+        { "q": "Có cách miễn phí nào để chặn bảng tin YouTube không?", "a": "Có. YouTube Home Blocker hoàn toàn miễn phí và mã nguồn mở. Không tài khoản, không gói trả phí và không theo dõi — URL chuyển hướng của bạn chỉ được lưu trong bộ nhớ đồng bộ của Chrome." },
+        { "q": "Chặn trang chủ có ngừng luôn Shorts và gợi ý không?", "a": "Nó loại bỏ bảng tin trang chủ, vốn là nguồn chính của cuộn vô tận và gợi ý cá nhân hóa. Bạn chỉ thấy YouTube khi chủ động tìm kiếm hoặc mở một video, nên chẳng còn gì để cuốn theo trên trang chủ." },
+        { "q": "Nó có chạy trên Edge, Brave và các trình duyệt Chromium khác không?", "a": "Có. Đây là tiện ích Manifest V3 dựng cho Chrome và chạy trên mọi trình duyệt Chromium, bao gồm Microsoft Edge, Brave, Arc và Opera." }
+      ],
+      "finalKicker": "Giành lại tab",
+      "finalH2": "Chặn bảng tin trang chủ trong 20 giây."
+    },
+    {
+      "slug": "unhook-alternative",
+      "crumb": "Thay thế Unhook",
+      "title": "Lựa chọn thay Unhook giúp chuyển hướng trang chủ YouTube (Miễn phí)",
+      "desc": "Đang tìm một lựa chọn thay Unhook? Tiện ích miễn phí, mã nguồn mở này chuyển hướng khỏi trang chủ YouTube hoàn toàn thay vì ẩn các phần tử bảng tin — tìm kiếm và video vẫn hoạt động.",
+      "keywords": "thay thế unhook, unhook youtube thay thế, lựa chọn thay unhook, ẩn gợi ý youtube, tiện ích chặn bảng tin youtube, youtube không xao nhãng",
+      "h1": "Một lựa chọn thay Unhook: chuyển hướng trang chủ thay vì ẩn nó",
+      "standfirst": "Unhook ẩn các phần của YouTube sau khi trang tải. YouTube Home Blocker loại bỏ trang chủ khỏi cuộc chơi hoàn toàn — bảng tin không bao giờ hiển thị. Đây là sự khác biệt và khi nào nên chọn cái nào.",
+      "body": [
+        { "t": "p", "html": "Unhook là một tiện ích phổ biến để dọn dẹp YouTube: nó cho bạn ẩn bảng tin trang chủ, thanh bên, gợi ý, Shorts, bình luận và nhiều thứ nữa. Nếu bạn muốn kiểu kiểm soát chi tiết đến từng phần tử đó, nó tuyệt vời. Nhưng một số người muốn thứ đơn giản hơn — trang chủ biến mất, mọi thứ khác giữ nguyên, không cấu hình gì cả." },
+        { "t": "h2", "text": "Unhook làm gì" },
+        { "t": "p", "html": "Unhook hoạt động bằng cách ẩn các phần tử bằng CSS và script sau khi một trang YouTube đã tải. Bạn nhận được một danh sách dài các công tắc để bật hoặc tắt từng phần của giao diện trên toàn bộ trang." },
+        { "t": "h2", "text": "YouTube Home Blocker làm khác đi điều gì" },
+        { "t": "p", "html": "<a class=\"inline\" href=\"{{HOME}}\">YouTube Home Blocker</a> không ẩn thứ gì cả. Nó chuyển hướng đúng trang chủ đến trang bạn chọn — danh sách công việc, lịch hay một tab trống — ngay khoảnh khắc <code>youtube.com</code> mở ra, tại <code>document_start</code>, trước khi bảng tin hiển thị. Bảng tin trang chủ không hề tải, và mọi phần khác của YouTube được giữ nguyên hoàn toàn." },
+        { "t": "h2", "text": "Đặt cạnh nhau" },
+        { "t": "table",
+          "head": ["", "Unhook", "YouTube Home Blocker"],
+          "rows": [
+            ["Cách tiếp cận", "Ẩn phần tử sau khi tải", "Chuyển hướng trang chủ trước khi tải"],
+            ["Bảng tin trang chủ", "Bị ẩn (vẫn tải)", "Không bao giờ tải"],
+            ["Nơi bạn đến", "Trang chủ YouTube trống trơn", "Bất kỳ trang nào bạn chọn"],
+            ["Tìm kiếm &amp; video", "Không bị đụng đến", "Không bị đụng đến"],
+            ["Ẩn chi tiết (thanh bên, bình luận, Shorts)", "Có — nhiều công tắc", "Không — chỉ trang chủ, theo chủ đích"],
+            ["Cấu hình", "Rất nhiều tùy chọn", "Một ô: URL chuyển hướng của bạn"],
+            ["Theo dõi", "Không", "Không"],
+            ["Giá", "Miễn phí", "Miễn phí"],
+            ["Mã nguồn mở", "Có", "Có (MIT)"]
+          ]
+        },
+        { "t": "h2", "text": "Khi nào chọn cái nào" },
+        { "t": "p", "html": "Chọn <strong>Unhook</strong> nếu bạn muốn kiểm soát tinh vi nhiều phần của YouTube — ẩn thanh bên, bình luận, kệ Shorts, thẻ cuối video, v.v., trong khi vẫn duyệt trang chủ." },
+        { "t": "p", "html": "Chọn <strong>YouTube Home Blocker</strong> nếu vấn đề của bạn cụ thể là bảng tin trang chủ, và bạn thà đến một nơi hữu ích còn hơn nhìn một YouTube bị lột trần. Chỉ một thiết lập, bảng tin không bao giờ hiển thị, và không có gì khác thay đổi." },
+        { "t": "cta" },
+        { "t": "h2", "text": "Thiết lập trong 20 giây" },
+        { "t": "ul", "items": [
+          "Cài từ <a class=\"inline\" href=\"{{STORE}}\">Chrome Web Store</a>.",
+          "Nhấp vào biểu tượng và nhập nơi trang chủ nên đưa bạn đến.",
+          "Mở <code>youtube.com</code> — bạn đến trang của mình, không phải bảng tin. Mới dùng? Xem <a class=\"inline\" href=\"{{GUIDE_HOWTO}}\">hướng dẫn từng bước</a>."
+        ] }
+      ],
+      "faqH2": "Chuyển từ Unhook",
+      "faq": [
+        { "q": "YouTube Home Blocker có phải là lựa chọn thay Unhook miễn phí không?", "a": "Đúng. Nó miễn phí và mã nguồn mở (MIT), không tài khoản và không theo dõi. Nó dùng cách tiếp cận khác Unhook: thay vì ẩn bảng tin sau khi nó tải, nó chuyển hướng khỏi trang chủ để bảng tin không bao giờ hiển thị." },
+        { "q": "Nó có ẩn được thanh bên, bình luận và Shorts như Unhook không?", "a": "Không — và đó là chủ đích. YouTube Home Blocker chỉ chuyển hướng bảng tin trang chủ. Nếu bạn cần ẩn chi tiết trên toàn YouTube, Unhook phù hợp hơn; nếu bạn chỉ muốn trang chủ biến mất mà không cấu hình gì, cái này đơn giản hơn." },
+        { "q": "Tôi chạy cả hai cùng lúc được không?", "a": "Được. Chúng làm những việc khác nhau và không xung đột: việc chuyển hướng kích hoạt trên trang chủ, còn Unhook vẫn có thể dọn dẹp những trang bạn ghé thăm." },
+        { "q": "Nó có làm YouTube chậm đi không?", "a": "Không. Nó chỉ là vài kilobyte JavaScript thuần, không có tiến trình nền, và việc chuyển hướng chạy trước khi trang hiển thị." }
+      ],
+      "finalKicker": "Một cách đơn giản hơn",
+      "finalH2": "Bỏ qua bảng tin. Đến thẳng công việc của bạn."
+    }
+  ]
+}
