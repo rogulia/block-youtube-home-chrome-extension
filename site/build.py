@@ -244,6 +244,7 @@ CSS = """
       color: var(--muted);
       font-size: 11px;
     }
+    .lang-code { display: none; }
     [dir="rtl"] .lang-switch select { padding: 9px 15px 9px 30px; }
     [dir="rtl"] .lang-switch::after { right: auto; left: 13px; }
 
@@ -450,15 +451,25 @@ CSS = """
       .card.today { right: auto; left: 40%; }
     }
     @media (max-width: 600px) {
-      nav .bar { padding: 7px 7px 7px 14px; gap: 8px; }
-      .brand { font-size: 15px; white-space: nowrap; min-width: 0; }
-      .nav-r { gap: 8px; min-width: 0; }
-      .lang-switch select { max-width: 120px; padding: 8px 26px 8px 12px; text-overflow: ellipsis; }
-      nav .btn { white-space: nowrap; padding: 10px 14px; font-size: 14px; }
+      .hero { overflow-x: clip; }
+      .hero-grid { grid-template-columns: minmax(0, 1fr); }
+      .hero h1 { font-size: clamp(30px, 8.4vw, 38px); overflow-wrap: anywhere; }
+      .card.today { left: auto; right: 0; width: min(290px, 78%); }
+      nav .bar { flex-wrap: wrap; padding: 8px 8px 8px 16px; gap: 8px 10px; border-radius: 28px; }
+      nav .wrap { padding: 0 16px; }
+      .brand { font-size: 16px; white-space: nowrap; min-width: 0; margin-inline-end: auto; }
+      .nav-r { display: contents; }
+      .lang-switch { order: 2; }
+      .lang-switch select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; padding: 0; }
+      .lang-code { display: block; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 26px 8px 14px; color: var(--muted); font-size: 13px; letter-spacing: 0.02em; }
+      [dir="rtl"] .lang-code { padding: 8px 14px 8px 26px; }
+      nav .btn { order: 3; flex: 1 0 100%; justify-content: center; padding: 11px 14px; font-size: 14.5px; }
     }
-    @media (max-width: 480px) {
-      .brand { font-size: 0; gap: 0; }
-      .brand img { width: 30px; height: 30px; }
+    @media (max-width: 360px) {
+      nav .bar { padding-left: 12px; }
+      .brand { font-size: 14px; gap: 8px; }
+      .lang-code { padding: 8px 22px 8px 10px; }
+      [dir="rtl"] .lang-code { padding: 8px 10px 8px 22px; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; transition: none !important; }
@@ -705,6 +716,7 @@ def render(code, native, direction, d):
         "__REDIRECT__": redirect_script() if is_root else "",
         "__SWITCHER_LABEL__": ea(d["switcherLabel"]),
         "__SWITCHER__": build_switcher(code),
+        "__LANG_CODE__": hreflang(code).upper(),
         "__NAV_CTA__": et(d["nav"]["cta"]),
         "__EYEBROW__": et(d["hero"]["eyebrow"]),
         "__H1__": et(d["hero"]["h1_before"]) + f'<span>{et(d["hero"]["h1_em"])}</span>' + et(d["hero"]["h1_after"]),
@@ -801,6 +813,7 @@ __REDIRECT__
           <div class="nav-r">
             <label class="lang-switch">
               <span class="sr-only">__SWITCHER_LABEL__</span>
+              <span class="lang-code" aria-hidden="true">__LANG_CODE__</span>
               <select id="langSwitch" aria-label="__SWITCHER_LABEL__">__SWITCHER__</select>
             </label>
             <a class="btn" href="__STORE_URL__" data-umami-event="add-to-chrome" data-umami-event-placement="nav">__NAV_CTA__</a>

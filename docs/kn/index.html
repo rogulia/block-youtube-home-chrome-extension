@@ -298,6 +298,7 @@
       color: var(--muted);
       font-size: 11px;
     }
+    .lang-code { display: none; }
     [dir="rtl"] .lang-switch select { padding: 9px 15px 9px 30px; }
     [dir="rtl"] .lang-switch::after { right: auto; left: 13px; }
 
@@ -504,15 +505,25 @@
       .card.today { right: auto; left: 40%; }
     }
     @media (max-width: 600px) {
-      nav .bar { padding: 7px 7px 7px 14px; gap: 8px; }
-      .brand { font-size: 15px; white-space: nowrap; min-width: 0; }
-      .nav-r { gap: 8px; min-width: 0; }
-      .lang-switch select { max-width: 120px; padding: 8px 26px 8px 12px; text-overflow: ellipsis; }
-      nav .btn { white-space: nowrap; padding: 10px 14px; font-size: 14px; }
+      .hero { overflow-x: clip; }
+      .hero-grid { grid-template-columns: minmax(0, 1fr); }
+      .hero h1 { font-size: clamp(30px, 8.4vw, 38px); overflow-wrap: anywhere; }
+      .card.today { left: auto; right: 0; width: min(290px, 78%); }
+      nav .bar { flex-wrap: wrap; padding: 8px 8px 8px 16px; gap: 8px 10px; border-radius: 28px; }
+      nav .wrap { padding: 0 16px; }
+      .brand { font-size: 16px; white-space: nowrap; min-width: 0; margin-inline-end: auto; }
+      .nav-r { display: contents; }
+      .lang-switch { order: 2; }
+      .lang-switch select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; padding: 0; }
+      .lang-code { display: block; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 26px 8px 14px; color: var(--muted); font-size: 13px; letter-spacing: 0.02em; }
+      [dir="rtl"] .lang-code { padding: 8px 14px 8px 26px; }
+      nav .btn { order: 3; flex: 1 0 100%; justify-content: center; padding: 11px 14px; font-size: 14.5px; }
     }
-    @media (max-width: 480px) {
-      .brand { font-size: 0; gap: 0; }
-      .brand img { width: 30px; height: 30px; }
+    @media (max-width: 360px) {
+      nav .bar { padding-left: 12px; }
+      .brand { font-size: 14px; gap: 8px; }
+      .lang-code { padding: 8px 22px 8px 10px; }
+      [dir="rtl"] .lang-code { padding: 8px 10px 8px 22px; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; transition: none !important; }
@@ -565,6 +576,7 @@
           <div class="nav-r">
             <label class="lang-switch">
               <span class="sr-only">ಭಾಷೆ</span>
+              <span class="lang-code" aria-hidden="true">KN</span>
               <select id="langSwitch" aria-label="ಭಾಷೆ"><option value="/block-youtube-home-chrome-extension/">English</option><option value="/block-youtube-home-chrome-extension/am/">አማርኛ</option><option value="/block-youtube-home-chrome-extension/ar/">العربية</option><option value="/block-youtube-home-chrome-extension/bg/">Български</option><option value="/block-youtube-home-chrome-extension/bn/">বাংলা</option><option value="/block-youtube-home-chrome-extension/ca/">Català</option><option value="/block-youtube-home-chrome-extension/cs/">Čeština</option><option value="/block-youtube-home-chrome-extension/da/">Dansk</option><option value="/block-youtube-home-chrome-extension/de/">Deutsch</option><option value="/block-youtube-home-chrome-extension/el/">Ελληνικά</option><option value="/block-youtube-home-chrome-extension/en-au/">English (AU)</option><option value="/block-youtube-home-chrome-extension/en-gb/">English (UK)</option><option value="/block-youtube-home-chrome-extension/en-us/">English (US)</option><option value="/block-youtube-home-chrome-extension/es/">Español</option><option value="/block-youtube-home-chrome-extension/es-419/">Español (LatAm)</option><option value="/block-youtube-home-chrome-extension/et/">Eesti</option><option value="/block-youtube-home-chrome-extension/fa/">فارسی</option><option value="/block-youtube-home-chrome-extension/fi/">Suomi</option><option value="/block-youtube-home-chrome-extension/fil/">Filipino</option><option value="/block-youtube-home-chrome-extension/fr/">Français</option><option value="/block-youtube-home-chrome-extension/gu/">ગુજરાતી</option><option value="/block-youtube-home-chrome-extension/he/">עברית</option><option value="/block-youtube-home-chrome-extension/hi/">हिन्दी</option><option value="/block-youtube-home-chrome-extension/hr/">Hrvatski</option><option value="/block-youtube-home-chrome-extension/hu/">Magyar</option><option value="/block-youtube-home-chrome-extension/id/">Bahasa Indonesia</option><option value="/block-youtube-home-chrome-extension/it/">Italiano</option><option value="/block-youtube-home-chrome-extension/ja/">日本語</option><option value="/block-youtube-home-chrome-extension/kn/" selected>ಕನ್ನಡ</option><option value="/block-youtube-home-chrome-extension/ko/">한국어</option><option value="/block-youtube-home-chrome-extension/lt/">Lietuvių</option><option value="/block-youtube-home-chrome-extension/lv/">Latviešu</option><option value="/block-youtube-home-chrome-extension/ml/">മലയാളം</option><option value="/block-youtube-home-chrome-extension/mr/">मराठी</option><option value="/block-youtube-home-chrome-extension/ms/">Bahasa Melayu</option><option value="/block-youtube-home-chrome-extension/nl/">Nederlands</option><option value="/block-youtube-home-chrome-extension/no/">Norsk</option><option value="/block-youtube-home-chrome-extension/pl/">Polski</option><option value="/block-youtube-home-chrome-extension/pt-br/">Português (BR)</option><option value="/block-youtube-home-chrome-extension/pt-pt/">Português (PT)</option><option value="/block-youtube-home-chrome-extension/ro/">Română</option><option value="/block-youtube-home-chrome-extension/ru/">Русский</option><option value="/block-youtube-home-chrome-extension/sk/">Slovenčina</option><option value="/block-youtube-home-chrome-extension/sl/">Slovenščina</option><option value="/block-youtube-home-chrome-extension/sr/">Српски</option><option value="/block-youtube-home-chrome-extension/sv/">Svenska</option><option value="/block-youtube-home-chrome-extension/sw/">Kiswahili</option><option value="/block-youtube-home-chrome-extension/ta/">தமிழ்</option><option value="/block-youtube-home-chrome-extension/te/">తెలుగు</option><option value="/block-youtube-home-chrome-extension/th/">ไทย</option><option value="/block-youtube-home-chrome-extension/tr/">Türkçe</option><option value="/block-youtube-home-chrome-extension/uk/">Українська</option><option value="/block-youtube-home-chrome-extension/vi/">Tiếng Việt</option><option value="/block-youtube-home-chrome-extension/zh-cn/">简体中文</option><option value="/block-youtube-home-chrome-extension/zh-tw/">繁體中文</option></select>
             </label>
             <a class="btn" href="https://chromewebstore.google.com/detail/youtube-home-blocker-%E2%80%94-re/iicjmmpbljanedonobppjkndnhjdflgp" data-umami-event="add-to-chrome" data-umami-event-placement="nav">Chrome ಗೆ ಸೇರಿಸಿ</a>
