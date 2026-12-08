@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Nukreipiamas pradžios srautas"
   },
-  "toggleOff": {
-    "message": "Pristabdyta — srautas leidžiamas"
-  },
   "labelRedirectTo": {
     "message": "Nukreipti YouTube pradžią į"
   },
@@ -41,6 +38,6 @@
     "message": "Padeda išlikti susikaupus?"
   },
   "rateCta": {
-    "message": "Įvertinkite ★"
+    "message": "Įvertinkite ★★★★★"
   }
 }

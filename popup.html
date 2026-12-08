@@ -21,52 +21,70 @@
         font-weight: 600;
         margin: 0;
       }
-      .toggle-row {
+      .pause {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .pause .tlabel {
         display: flex;
         align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-      }
-      .toggle-row .tlabel {
+        gap: 8px;
         font-size: 13px;
         font-weight: 600;
         color: #1a1a1a;
       }
-      .switch {
-        position: relative;
-        width: 40px;
-        height: 22px;
-        flex: none;
-      }
-      .switch input {
-        opacity: 0;
-        width: 0;
-        height: 0;
-      }
-      .slider {
-        position: absolute;
-        inset: 0;
-        background: #ccc;
-        border-radius: 999px;
-        cursor: pointer;
-        transition: background 0.15s;
-      }
-      .slider::before {
+      .pause .tlabel::before {
         content: "";
-        position: absolute;
-        width: 16px;
-        height: 16px;
-        left: 3px;
-        top: 3px;
-        background: #fff;
+        width: 8px;
+        height: 8px;
+        flex: none;
         border-radius: 50%;
-        transition: transform 0.15s;
-      }
-      .switch input:checked + .slider {
         background: #2a8a2a;
       }
-      .switch input:checked + .slider::before {
-        transform: translateX(18px);
+      body.paused .pause .tlabel::before {
+        background: #e0a000;
+      }
+      .pause-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .pause-row label {
+        flex: none;
+      }
+      hr {
+        width: 100%;
+        border: none;
+        border-top: 1px solid #eee;
+        margin: 2px 0;
+      }
+      .chips {
+        display: flex;
+        gap: 6px;
+      }
+      .pause-row[hidden] {
+        display: none;
+      }
+      .chips {
+        flex: 1;
+      }
+      .chips button,
+      #resume {
+        flex: 1;
+        padding: 6px 0;
+        font-size: 12px;
+        font-weight: 600;
+        color: #1a1a1a;
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: border-color 0.15s;
+      }
+      .chips button:hover,
+      #resume:hover {
+        border-color: #c00;
       }
       #form {
         display: flex;
@@ -134,6 +152,9 @@
         color: #2a8a2a;
         font-weight: 700;
       }
+      .rate[hidden] {
+        display: none;
+      }
       .rate {
         display: flex;
         align-items: center;
@@ -151,18 +172,6 @@
       .rate a:hover {
         text-decoration: underline;
       }
-      .rate-x {
-        border: none;
-        background: none;
-        color: #999;
-        font-size: 15px;
-        line-height: 1;
-        padding: 0 2px;
-        cursor: pointer;
-      }
-      .rate-x:hover {
-        color: #666;
-      }
       footer {
         font-size: 12px;
         text-align: center;
@@ -178,13 +187,15 @@
   </head>
   <body>
     <h1>YouTube Home Blocker</h1>
-    <div class="toggle-row">
-      <span class="tlabel" id="toggleLabel">Redirecting the home feed</span>
-      <label class="switch">
-        <input type="checkbox" id="enabled" />
-        <span class="slider"></span>
-      </label>
+    <div class="pause">
+      <span class="tlabel" id="status"></span>
+      <div class="pause-row" id="pauseRow">
+        <label id="pauseFor" data-i18n="pauseFor">Pause for</label>
+        <div class="chips" id="chips"></div>
+      </div>
+      <button id="resume" type="button" hidden data-i18n="btnResume">Resume</button>
     </div>
+    <hr />
     <form id="form">
       <div class="field">
         <label for="url" data-i18n="labelRedirectTo">Redirect YouTube home to</label>
@@ -195,16 +206,16 @@
       </div>
       <button id="save" type="submit" data-i18n="btnSave">Save</button>
     </form>
+    <hr />
     <div class="stat" id="stat"></div>
     <div class="rate" id="rate" hidden>
       <span data-i18n="ratePrompt">Helping you stay focused?</span>
-      <a id="rateLink" data-i18n="rateCta">Rate it ★</a>
-      <button id="rateClose" class="rate-x" type="button" aria-label="Dismiss">×</button>
+      <a id="rateLink" target="_blank" rel="noopener" data-i18n="rateCta">Rate it ★</a>
     </div>
     <footer>
       <span data-i18n="footerDeveloper">Developer:</span>
       <a
-        href="https://iurii.rogulia.fi/projects/block-youtube-home"
+        href="https://iurii.rogulia.fi/?utm_source=block-youtube-home&utm_medium=popup"
         target="_blank"
         rel="noopener"
         >Iurii Rogulia</a

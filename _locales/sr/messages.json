@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Преусмеравање почетног фида"
   },
-  "toggleOff": {
-    "message": "Паузирано — фид је дозвољен"
-  },
   "labelRedirectTo": {
     "message": "Преусмери YouTube почетну на"
   },
@@ -41,6 +38,6 @@
     "message": "Помаже ли ти да останеш фокусиран?"
   },
   "rateCta": {
-    "message": "Оцени ★"
+    "message": "Оцени ★★★★★"
   }
 }

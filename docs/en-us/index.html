@@ -503,6 +503,17 @@
       .stage { height: 400px; margin-top: 20px; }
       .card.today { right: auto; left: 40%; }
     }
+    @media (max-width: 600px) {
+      nav .bar { padding: 7px 7px 7px 14px; gap: 8px; }
+      .brand { font-size: 15px; white-space: nowrap; min-width: 0; }
+      .nav-r { gap: 8px; min-width: 0; }
+      .lang-switch select { max-width: 120px; padding: 8px 26px 8px 12px; text-overflow: ellipsis; }
+      nav .btn { white-space: nowrap; padding: 10px 14px; font-size: 14px; }
+    }
+    @media (max-width: 480px) {
+      .brand { font-size: 0; gap: 0; }
+      .brand img { width: 30px; height: 30px; }
+    }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; transition: none !important; }
       .reveal { opacity: 1; transform: none; }

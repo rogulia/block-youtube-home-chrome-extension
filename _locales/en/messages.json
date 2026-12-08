@@ -8,8 +8,15 @@
   "toggleOn": {
     "message": "Redirecting the home feed"
   },
-  "toggleOff": {
-    "message": "Paused — feed is allowed"
+  "pauseFor": {
+    "message": "Pause for"
+  },
+  "btnResume": {
+    "message": "Resume redirecting"
+  },
+  "pausedUntil": {
+    "message": "Paused until $TIME$",
+    "placeholders": { "time": { "content": "$1" } }
   },
   "labelRedirectTo": {
     "message": "Redirect YouTube home to"
@@ -37,6 +44,6 @@
     "message": "Helping you stay focused?"
   },
   "rateCta": {
-    "message": "Rate it ★"
+    "message": "Rate it ★★★★★"
   }
 }

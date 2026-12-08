@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "S'està redirigint el feed d'inici"
   },
-  "toggleOff": {
-    "message": "En pausa: el feed està permès"
-  },
   "labelRedirectTo": {
     "message": "Redirigeix l'inici de YouTube a"
   },
@@ -41,6 +38,6 @@
     "message": "T'ajuda a mantenir la concentració?"
   },
   "rateCta": {
-    "message": "Valora'l ★"
+    "message": "Valora'l ★★★★★"
   }
 }

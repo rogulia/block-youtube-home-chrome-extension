@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Inaelekeza upya mlisho wa mwanzo"
   },
-  "toggleOff": {
-    "message": "Imesimamishwa — mlisho unaruhusiwa"
-  },
   "labelRedirectTo": {
     "message": "Elekeza ukurasa wa mwanzo wa YouTube kwenda"
   },
@@ -41,6 +38,6 @@
     "message": "Inakusaidia kubaki makini?"
   },
   "rateCta": {
-    "message": "Kadiria ★"
+    "message": "Kadiria ★★★★★"
   }
 }

@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "የመነሻ ገጽ ዥረት እየተዘዋወረ ነው"
   },
-  "toggleOff": {
-    "message": "ቆሟል — ዥረቱ ተፈቅዷል"
-  },
   "labelRedirectTo": {
     "message": "የYouTube መነሻን ወደዚህ አዙር"
   },
@@ -41,6 +38,6 @@
     "message": "ማተኮር እየረዳዎት ነው?"
   },
   "rateCta": {
-    "message": "ደረጃ ይስጡ ★"
+    "message": "ደረጃ ይስጡ ★★★★★"
   }
 }

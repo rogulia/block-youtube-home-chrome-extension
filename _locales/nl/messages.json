@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Startpaginafeed wordt omgeleid"
   },
-  "toggleOff": {
-    "message": "Gepauzeerd — feed is toegestaan"
-  },
   "labelRedirectTo": {
     "message": "YouTube-startpagina omleiden naar"
   },
@@ -41,6 +38,6 @@
     "message": "Helpt het je gefocust te blijven?"
   },
   "rateCta": {
-    "message": "Beoordeel ★"
+    "message": "Beoordeel ★★★★★"
   }
 }

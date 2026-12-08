@@ -28,13 +28,13 @@ every other YouTube page is untouched. It also re-checks on YouTube's in-app
 (`yt-navigate-finish`) navigation, so clicking the logo to go "home" is redirected
 too — not just a fresh page load.
 
-The toolbar popup has a one-click **on/off toggle** to pause redirecting when you
-actually want the feed, and a small **counter** showing how many times it has
+The toolbar popup lets you **pause** redirecting for 15 minutes, 30 minutes, 1 hour or 4 hours when you
+actually want the feed (it resumes on its own), and a small **counter** showing how many times it has
 sent you back to focus.
 
-Your redirect URL and the on/off state live in `chrome.storage.sync` (synced
-across your browsers, never leaves them); the redirect counter lives in
-`chrome.storage.local` to stay off the sync write quota.
+Your redirect URL lives in `chrome.storage.sync` (synced across your browsers,
+never leaves them); the redirect counter and the pause timer live in
+`chrome.storage.local`.
 
 ## Install
 

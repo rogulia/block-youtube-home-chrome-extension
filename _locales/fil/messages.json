@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Nire-redirect ang home feed"
   },
-  "toggleOff": {
-    "message": "Naka-pause — pinapayagan ang feed"
-  },
   "labelRedirectTo": {
     "message": "I-redirect ang home ng YouTube sa"
   },
@@ -41,6 +38,6 @@
     "message": "Nakakatulong bang manatiling pokus?"
   },
   "rateCta": {
-    "message": "I-rate ito ★"
+    "message": "I-rate ito ★★★★★"
   }
 }

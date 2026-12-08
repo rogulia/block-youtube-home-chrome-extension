@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#eaf3ec; --paper:#fff; --ink:#213029; --line:#dbeadf; --mute:#5d7066;
+    --green:#54a468; --green-deep:#3a8250; --sun:#f0bd58;
+    --disp:"Bricolage Grotesque","Hanken Grotesk",system-ui,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:630px;overflow:hidden;color:var(--ink);background:var(--bg);
+    font-family:var(--disp);-webkit-font-smoothing:antialiased}
+  .glow{position:absolute;inset:0;
+    background:
+      radial-gradient(620px 460px at 92% 8%,rgba(84,164,104,.2),transparent 70%),
+      radial-gradient(560px 380px at 4% 100%,rgba(240,189,88,.16),transparent 70%)}
+  .wrap{position:relative;height:100%;padding:44px 64px 48px;display:flex;flex-direction:column;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand img{width:52px;height:52px;border-radius:12px;display:block}
+  .brand b{font-weight:700;font-size:40px;letter-spacing:-.01em}
+  .flow{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .win{width:480px;background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;
+    box-shadow:0 30px 60px -30px rgba(33,48,41,.45)}
+  .bar{display:flex;align-items:center;gap:10px;padding:14px 18px;background:#f1f6f2;border-bottom:1px solid var(--line);font-size:26px;color:var(--mute);font-weight:500}
+  .dot{width:14px;height:14px;border-radius:50%;background:#cfdcd3;flex:none}
+  .bar b{color:var(--ink);font-weight:700}
+  .body{padding:22px 24px;height:224px}
+  .feed{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;opacity:.55;filter:grayscale(.3)}
+  .feed i{display:block;height:82px;border-radius:12px}
+  .feed i:nth-child(1){background:#ff8a80}.feed i:nth-child(2){background:#7fd4ff}.feed i:nth-child(3){background:#b388ff}
+  .feed i:nth-child(4){background:#ffcc80}.feed i:nth-child(5){background:#a0f5e0}.feed i:nth-child(6){background:#f6b0c8}
+  .task{display:flex;align-items:center;gap:18px;padding:14px 0;font-size:34px;font-weight:500;border-top:1px solid var(--line)}
+  .task:first-child{border-top:0;padding-top:0}
+  .check{width:36px;height:36px;border-radius:11px;background:var(--green);display:grid;place-items:center;flex:none}
+  .check::after{content:"";width:15px;height:7px;border-left:4px solid #fff;border-bottom:4px solid #fff;transform:rotate(-45deg);margin-top:-3px}
+  .arrow{flex:none;width:96px;height:96px;border-radius:50%;background:var(--green);display:grid;place-items:center;
+    box-shadow:0 0 40px 6px rgba(240,189,88,.45)}
+  .arrow svg{width:52px;height:52px}
+  h1{font-weight:700;letter-spacing:-.03em;line-height:1.05;font-size:60px}
+  h1 span{color:var(--green-deep)}
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="brand"><img src="../docs/assets/icon-128.png" alt=""><b>YouTube Home Blocker</b></div>
+    <div class="flow">
+      <div class="win">
+        <div class="bar"><span class="dot"></span><span>youtube<b>.com</b></span></div>
+        <div class="body"><div class="feed"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+      <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+      <div class="win">
+        <div class="bar"><span class="dot"></span><span>app.todoist<b>.com</b></span></div>
+        <div class="body">
+          <div class="task"><span class="check"></span>Write report</div>
+          <div class="task"><span class="check"></span>Review PR</div>
+          <div class="task"><span class="check"></span>Call dentist</div>
+        </div>
+      </div>
+    </div>
+    <h1>Open YouTube, <span>land on your tasks.</span></h1>
+  </div>
+</body>
+</html>

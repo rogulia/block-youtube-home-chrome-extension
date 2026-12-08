@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Preusmjeravanje početnog feeda"
   },
-  "toggleOff": {
-    "message": "Pauzirano — feed je dopušten"
-  },
   "labelRedirectTo": {
     "message": "Preusmjeri YouTube početnu na"
   },
@@ -41,6 +38,6 @@
     "message": "Pomaže li vam da ostanete usredotočeni?"
   },
   "rateCta": {
-    "message": "Ocijenite ★"
+    "message": "Ocijenite ★★★★★"
   }
 }

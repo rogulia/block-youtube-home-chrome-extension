@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Mengalihkan feed beranda"
   },
-  "toggleOff": {
-    "message": "Dijeda — feed diizinkan"
-  },
   "labelRedirectTo": {
     "message": "Alihkan beranda YouTube ke"
   },
@@ -41,6 +38,6 @@
     "message": "Membantu Anda tetap fokus?"
   },
   "rateCta": {
-    "message": "Beri nilai ★"
+    "message": "Beri nilai ★★★★★"
   }
 }

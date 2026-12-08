@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Kezdőlap hírfolyamának átirányítása"
   },
-  "toggleOff": {
-    "message": "Szüneteltetve — a hírfolyam engedélyezett"
-  },
   "labelRedirectTo": {
     "message": "A YouTube kezdőlap átirányítása ide"
   },
@@ -41,6 +38,6 @@
     "message": "Segít fókuszban maradni?"
   },
   "rateCta": {
-    "message": "Értékeld ★"
+    "message": "Értékeld ★★★★★"
   }
 }

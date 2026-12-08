@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Reindirizzamento del feed home"
   },
-  "toggleOff": {
-    "message": "In pausa: il feed è consentito"
-  },
   "labelRedirectTo": {
     "message": "Reindirizza la home di YouTube a"
   },
@@ -37,6 +34,6 @@
     "message": "Ti aiuta a restare concentrato?"
   },
   "rateCta": {
-    "message": "Valutala ★"
+    "message": "Valutala ★★★★★"
   }
 }

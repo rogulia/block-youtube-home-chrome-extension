@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "ホームフィードをリダイレクト中"
   },
-  "toggleOff": {
-    "message": "一時停止中 — フィードは許可"
-  },
   "labelRedirectTo": {
     "message": "YouTube ホームのリダイレクト先"
   },
@@ -41,6 +38,6 @@
     "message": "集中に役立っていますか？"
   },
   "rateCta": {
-    "message": "評価する ★"
+    "message": "評価する ★★★★★"
   }
 }

@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Preusmerjanje vira začetne strani"
   },
-  "toggleOff": {
-    "message": "Zaustavljeno — vir je dovoljen"
-  },
   "labelRedirectTo": {
     "message": "Preusmeri začetno stran YouTuba na"
   },
@@ -41,6 +38,6 @@
     "message": "Vam pomaga ostati osredotočeni?"
   },
   "rateCta": {
-    "message": "Ocenite ★"
+    "message": "Ocenite ★★★★★"
   }
 }

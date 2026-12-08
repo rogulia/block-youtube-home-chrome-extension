@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Notiek sākumlapas plūsmas novirzīšana"
   },
-  "toggleOff": {
-    "message": "Apturēts — plūsma ir atļauta"
-  },
   "labelRedirectTo": {
     "message": "Novirzīt YouTube sākumlapu uz"
   },
@@ -41,6 +38,6 @@
     "message": "Vai tas palīdz koncentrēties?"
   },
   "rateCta": {
-    "message": "Novērtē ★"
+    "message": "Novērtē ★★★★★"
   }
 }

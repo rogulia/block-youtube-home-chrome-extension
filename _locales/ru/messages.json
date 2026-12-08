@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Перенаправление главной ленты"
   },
-  "toggleOff": {
-    "message": "Пауза — лента доступна"
-  },
   "labelRedirectTo": {
     "message": "Перенаправлять главную YouTube на"
   },
@@ -37,6 +34,6 @@
     "message": "Помогает не отвлекаться?"
   },
   "rateCta": {
-    "message": "Оценить ★"
+    "message": "Оценить ★★★★★"
   }
 }

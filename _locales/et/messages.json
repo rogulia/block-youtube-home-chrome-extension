@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Avalehe voo ümbersuunamine"
   },
-  "toggleOff": {
-    "message": "Peatatud — voog on lubatud"
-  },
   "labelRedirectTo": {
     "message": "Suuna YouTube'i avaleht aadressile"
   },
@@ -41,6 +38,6 @@
     "message": "Kas see aitab keskenduda?"
   },
   "rateCta": {
-    "message": "Hinda ★"
+    "message": "Hinda ★★★★★"
   }
 }

@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Omdirigerar startsideflödet"
   },
-  "toggleOff": {
-    "message": "Pausad — flödet är tillåtet"
-  },
   "labelRedirectTo": {
     "message": "Omdirigera YouTube-startsidan till"
   },
@@ -41,6 +38,6 @@
     "message": "Hjälper det dig att fokusera?"
   },
   "rateCta": {
-    "message": "Betygsätt ★"
+    "message": "Betygsätt ★★★★★"
   }
 }

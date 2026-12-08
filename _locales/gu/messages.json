@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "હોમ ફીડ રીડાયરેક્ટ થઈ રહ્યું છે"
   },
-  "toggleOff": {
-    "message": "થોભાવ્યું — ફીડ મંજૂર છે"
-  },
   "labelRedirectTo": {
     "message": "YouTube હોમને અહીં રીડાયરેક્ટ કરો"
   },
@@ -41,6 +38,6 @@
     "message": "ધ્યાન કેન્દ્રિત રાખવામાં મદદ કરે છે?"
   },
   "rateCta": {
-    "message": "રેટ કરો ★"
+    "message": "રેટ કરો ★★★★★"
   }
 }

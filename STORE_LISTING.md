@@ -69,8 +69,6 @@ Single English string in every locale:
 
 ማዛወሩ መነሻ ገጹ ከመቅረቡ በፊት ይሰራል፣ ስለዚህ ፍሰቱ ሲጫን እንኳ አያዩም። የማዛወሪያ URL ዎ የሚቀመጠው በChrome ማመሳሰያ ማከማቻ ውስጥ ብቻ ሲሆን ወደ የትም አይላክም።
 
-ቁልፍ ቃላት፦ የyoutube መነሻ ገጽ ማገድ፣ የyoutube ፍሰት ማስወገድ፣ የyoutube መነሻ መደበቅ፣ የyoutube መዘናጊያ አጋጅ፣ የyoutube ምክሮችን ማቆም፣ የyoutube ትኩረት፣ ምርታማነት፣ ዲጂታል ደህንነት።
-
 ክፍት ምንጭ (MIT)። በIurii Rogulia የተሰራ
 ```
 
@@ -96,8 +94,6 @@ Single English string in every locale:
 3. احفظ — وهذا كل شيء
 
 تتم إعادة التوجيه قبل أن تُعرض الصفحة الرئيسية، لذا لن ترى الموجز يُحمَّل أبدًا. يُحفظ رابطك فقط في مساحة التخزين المتزامنة الخاصة بـ Chrome ولا يُرسل إلى أي مكان.
-
-كلمات مفتاحية: حظر صفحة YouTube الرئيسية، إزالة موجز YouTube، إخفاء توصيات YouTube، حظر التشتيت، التركيز، الإنتاجية، الصحة الرقمية.
 
 مفتوح المصدر (رخصة MIT). من إعداد Iurii Rogulia
 ```
@@ -127,8 +123,6 @@ YouTube হোম ফিড — অন্তহীন সুপারিশে�
 
 হোমপেজ রেন্ডার হওয়ার আগেই পুনর্নির্দেশ চলে, তাই আপনি কখনো ফিড লোড হতে দেখেনও না। আপনার পুনর্নির্দেশ URL শুধুমাত্র Chrome-এর সিঙ্ক স্টোরেজে সংরক্ষিত থাকে এবং কখনো কোথাও পাঠানো হয় না।
 
-কীওয়ার্ড: ইউটিউব হোমপেজ ব্লক করুন, ইউটিউব ফিড সরান, ইউটিউব হোম লুকান, ইউটিউব মনোযোগ বিঘ্ন ব্লকার, ইউটিউব সুপারিশ বন্ধ করুন, ইউটিউব ফোকাস, উৎপাদনশীলতা, ডিজিটাল সুস্থতা।
-
 ওপেন সোর্স (MIT)। তৈরি করেছেন Iurii Rogulia
 ```
 
@@ -156,8 +150,6 @@ YouTube হোম ফিড — অন্তহীন সুপারিশে�
 3. Запазете — това е всичко
 
 Пренасочването се извършва, преди началната страница да се зареди, така че никога дори не виждате канала да се зарежда. Вашият URL за пренасочване се съхранява само в синхронизиращото хранилище на Chrome и никога не се изпраща никъде.
-
-Ключови думи: блокиране на началната страница на youtube, премахване на канала на youtube, скриване на началото на youtube, блокер на разсейванията в youtube, спиране на препоръките на youtube, фокус в youtube, продуктивност, дигитално благополучие.
 
 Отворен код (MIT). Създадено от Iurii Rogulia
 ```
@@ -187,8 +179,6 @@ COM FUNCIONA
 
 La redirecció s'executa abans que es renderitzi la pàgina d'inici, així que ni tan sols veus com es carrega el feed. El teu URL de redirecció s'emmagatzema només a l'emmagatzematge de sincronització de Chrome i mai s'envia enlloc.
 
-Paraules clau: bloquejar la pàgina d'inici de youtube, eliminar el feed de youtube, amagar l'inici de youtube, bloquejador de distraccions de youtube, aturar les recomanacions de youtube, concentració a youtube, productivitat, benestar digital.
-
 Codi obert (MIT). Fet per Iurii Rogulia
 ```
 
@@ -214,8 +204,6 @@ YouTube 首页信息流——那面看不到尽头的推荐墙——是整个网
 3. 保存——就这么简单
 
 重定向在首页渲染之前就已执行，所以你根本看不到信息流加载。你的网址仅保存在 Chrome 的同步存储中，绝不会发送到任何地方。
-
-关键词：拦截 YouTube 首页、移除 YouTube 信息流、隐藏 YouTube 推荐、专注、防分心、效率、数字健康。
 
 开源（MIT 许可）。作者 Iurii Rogulia
 ```
@@ -245,8 +233,6 @@ YouTube 首頁動態——那道無盡的推薦之牆——是這個網站上最
 
 重新導向會在首頁渲染之前執行，所以你甚至不會看到動態載入。你的重新導向 URL 只會儲存在 Chrome 的同步儲存空間中，絕不會被送往任何地方。
 
-關鍵字：封鎖 youtube 首頁、移除 youtube 動態、隱藏 youtube 首頁、youtube 干擾封鎖器、停止 youtube 推薦、youtube 專注、生產力、數位健康。
-
 開放原始碼（MIT）。由 Iurii Rogulia 製作
 ```
 
@@ -274,8 +260,6 @@ KAKO RADI
 3. Spremite — i to je to
 
 Preusmjeravanje se pokreće prije nego što se početna stranica prikaže, pa nikada niti ne vidite kako se feed učitava. Vaš URL za preusmjeravanje pohranjen je samo u Chrome-ovoj sinkroniziranoj pohrani i nikada se nikamo ne šalje.
-
-Ključne riječi: blokiraj početnu stranicu youtube-a, ukloni youtube feed, sakrij youtube početnu, blokator ometanja na youtube-u, zaustavi youtube preporuke, youtube fokus, produktivnost, digitalna dobrobit.
 
 Otvoreni kod (MIT). Izradio Iurii Rogulia
 ```
@@ -305,8 +289,6 @@ JAK TO FUNGUJE
 
 Přesměrování proběhne dříve, než se domovská stránka vykreslí, takže ani nikdy neuvidíte, jak se kanál načítá. Vaše URL pro přesměrování se ukládá pouze do synchronizačního úložiště Chrome a nikdy se nikam neodesílá.
 
-Klíčová slova: zablokovat domovskou stránku youtube, odstranit kanál youtube, skrýt domovskou stránku youtube, blokovač rozptýlení youtube, zastavit doporučení youtube, soustředění na youtube, produktivita, digitální pohoda.
-
 Otevřený zdrojový kód (MIT). Vytvořil Iurii Rogulia
 ```
 
@@ -334,8 +316,6 @@ SÅDAN FUNGERER DET
 3. Gem — så er det klaret
 
 Omdirigeringen kører, før hjemmesiden gengives, så du ser aldrig engang feedet loade. Din omdirigerings-URL gemmes kun i Chromes synkroniseringslager og sendes aldrig nogen steder hen.
-
-Nøgleord: bloker youtube-hjemmeside, fjern youtube-feed, skjul youtube-hjem, youtube-distraktionsblokering, stop youtube-anbefalinger, youtube-fokus, produktivitet, digital trivsel.
 
 Open source (MIT). Lavet af Iurii Rogulia
 ```
@@ -365,8 +345,6 @@ HOE HET WERKT
 
 De omleiding wordt uitgevoerd voordat de startpagina wordt weergegeven, dus je ziet de feed nooit laden. Je omleidings-URL wordt alleen opgeslagen in de synchronisatieopslag van Chrome en wordt nooit ergens naartoe verzonden.
 
-Trefwoorden: youtube-startpagina blokkeren, youtube-feed verwijderen, youtube-home verbergen, youtube-afleidingsblokker, youtube-aanbevelingen stoppen, youtube-focus, productiviteit, digitaal welzijn.
-
 Open source (MIT). Gemaakt door Iurii Rogulia
 ```
 
@@ -382,7 +360,7 @@ If you want to stop endless scrolling, avoid YouTube distractions, and use YouTu
 FEATURES
 • Block the YouTube homepage feed and redirect it to any URL you set
 • Search, videos, subscriptions and history stay completely untouched
-• One-click on/off toggle in the toolbar popup when you want the feed back
+• Pause for 15 min, 30 min, 1 h or 4 h from the toolbar popup when you want the feed back — it resumes by itself
 • A counter shows how many times it sent you back to focus
 • Default redirect to your Todoist Today view — change it in one click
 • Lightweight: no tracking, no accounts, no analytics, no data leaves your browser
@@ -394,8 +372,6 @@ HOW IT WORKS
 3. Save — that's it
 
 The redirect runs before the homepage renders, so you never even see the feed load. Your redirect URL is stored only in Chrome's sync storage and is never sent anywhere.
-
-Keywords: block youtube homepage, remove youtube feed, hide youtube home, youtube distraction blocker, stop youtube recommendations, youtube focus, productivity, digital wellbeing.
 
 Open source (MIT). Made by Iurii Rogulia
 ```
@@ -412,7 +388,7 @@ If you want to stop endless scrolling, avoid YouTube distractions, and use YouTu
 FEATURES
 • Block the YouTube homepage feed and redirect it to any URL you set
 • Search, videos, subscriptions and history stay completely untouched
-• One-click on/off toggle in the toolbar popup when you want the feed back
+• Pause for 15 min, 30 min, 1 h or 4 h from the toolbar popup when you want the feed back — it resumes by itself
 • A counter shows how many times it sent you back to focus
 • Default redirect to your Todoist Today view — change it in one click
 • Lightweight: no tracking, no accounts, no analytics, no data leaves your browser
@@ -424,8 +400,6 @@ HOW IT WORKS
 3. Save — that's it
 
 The redirect runs before the homepage renders, so you never even see the feed load. Your redirect URL is stored only in Chrome's sync storage and is never sent anywhere.
-
-Keywords: block youtube homepage, remove youtube feed, hide youtube home, youtube distraction blocker, stop youtube recommendations, youtube focus, productivity, digital wellbeing.
 
 Open source (MIT). Made by Iurii Rogulia
 ```
@@ -442,7 +416,7 @@ If you want to stop endless scrolling, avoid YouTube distractions, and use YouTu
 FEATURES
 • Block the YouTube homepage feed and redirect it to any URL you set
 • Search, videos, subscriptions and history stay completely untouched
-• One-click on/off toggle in the toolbar popup when you want the feed back
+• Pause for 15 min, 30 min, 1 h or 4 h from the toolbar popup when you want the feed back — it resumes by itself
 • A counter shows how many times it sent you back to focus
 • Default redirect to your Todoist Today view — change it in one click
 • Lightweight: no tracking, no accounts, no analytics, no data leaves your browser
@@ -454,8 +428,6 @@ HOW IT WORKS
 3. Save — that's it
 
 The redirect runs before the homepage renders, so you never even see the feed load. Your redirect URL is stored only in Chrome's sync storage and is never sent anywhere.
-
-Keywords: block youtube homepage, remove youtube feed, hide youtube home, youtube distraction blocker, stop youtube recommendations, youtube focus, productivity, digital wellbeing.
 
 Open source (MIT). Made by Iurii Rogulia
 ```
@@ -472,7 +444,7 @@ If you want to stop endless scrolling, avoid YouTube distractions, and use YouTu
 FEATURES
 • Block the YouTube homepage feed and redirect it to any URL you set
 • Search, videos, subscriptions and history stay completely untouched
-• One-click on/off toggle in the toolbar popup when you want the feed back
+• Pause for 15 min, 30 min, 1 h or 4 h from the toolbar popup when you want the feed back — it resumes by itself
 • A counter shows how many times it sent you back to focus
 • Default redirect to your Todoist Today view — change it in one click
 • Lightweight: no tracking, no accounts, no analytics, no data leaves your browser
@@ -484,8 +456,6 @@ HOW IT WORKS
 3. Save — that's it
 
 The redirect runs before the homepage renders, so you never even see the feed load. Your redirect URL is stored only in Chrome's sync storage and is never sent anywhere.
-
-Keywords: block youtube homepage, remove youtube feed, hide youtube home, youtube distraction blocker, stop youtube recommendations, youtube focus, productivity, digital wellbeing.
 
 Open source (MIT). Made by Iurii Rogulia
 ```
@@ -515,8 +485,6 @@ KUIDAS SEE TÖÖTAB
 
 Suunamine käivitub enne, kui avaleht renderdub, nii et sa ei näe kunagi voo laadimist. Sinu suunamise URL salvestatakse ainult Chrome'i sünkroonimälusse ja seda ei saadeta kunagi kuhugi.
 
-Märksõnad: blokeeri youtube'i avaleht, eemalda youtube'i voog, peida youtube'i avaleht, youtube'i tähelepanu hajutamise blokeerija, peata youtube'i soovitused, youtube'i fookus, tootlikkus, digitaalne heaolu.
-
 Avatud lähtekood (MIT). Loonud Iurii Rogulia
 ```
 
@@ -544,8 +512,6 @@ PAANO ITO GUMAGANA
 3. I-save — ayun na
 
 Tumatakbo ang redirect bago pa man i-render ang homepage, kaya hindi mo kailanman makikita ang pag-load ng feed. Ang iyong redirect na URL ay iniimbak lamang sa sync storage ng Chrome at hindi kailanman ipinapadala kahit saan.
-
-Mga keyword: i-block ang youtube homepage, alisin ang youtube feed, itago ang youtube home, youtube distraction blocker, itigil ang mga rekomendasyon ng youtube, youtube focus, produktibidad, digital wellbeing.
 
 Open source (MIT). Ginawa ni Iurii Rogulia
 ```
@@ -575,8 +541,6 @@ MITEN SE TOIMII
 
 Ohjaus tapahtuu ennen etusivun renderöintiä, joten et koskaan edes näe syötteen latautuvan. Ohjaus-URL-osoitteesi tallennetaan vain Chromen synkronointimuistiin, eikä sitä koskaan lähetetä mihinkään.
 
-Avainsanat: estä youtube-etusivu, poista youtube-syöte, piilota youtube-koti, youtube-häiriönestäjä, pysäytä youtube-suositukset, youtube-keskittyminen, tuottavuus, digitaalinen hyvinvointi.
-
 Avoin lähdekoodi (MIT). Tekijä Iurii Rogulia
 ```
 
@@ -605,8 +569,6 @@ COMMENT ÇA MARCHE
 
 La redirection s'exécute avant l'affichage de la page d'accueil, si bien que vous ne voyez même jamais le fil se charger. Votre URL de redirection est stockée uniquement dans la mémoire de synchronisation de Chrome et n'est jamais envoyée nulle part.
 
-Mots-clés : bloquer la page d'accueil youtube, supprimer le fil youtube, masquer l'accueil youtube, bloqueur de distractions youtube, arrêter les recommandations youtube, concentration youtube, productivité, bien-être numérique.
-
 Open source (MIT). Créé par Iurii Rogulia
 ```
 
@@ -632,8 +594,6 @@ SO FUNKTIONIERT ES
 3. Speichern — fertig
 
 Die Umleitung läuft, bevor die Startseite gerendert wird — du siehst den Feed also nie laden. Deine URL wird nur im Sync-Speicher von Chrome abgelegt und nirgendwohin gesendet.
-
-Keywords: YouTube-Startseite blockieren, YouTube-Feed entfernen, YouTube-Empfehlungen ausblenden, Ablenkung blockieren, Fokus, Produktivität, digitales Wohlbefinden.
 
 Open Source (MIT). Von Iurii Rogulia
 ```
@@ -663,8 +623,6 @@ Open Source (MIT). Von Iurii Rogulia
 
 Η ανακατεύθυνση εκτελείται πριν αποδοθεί η αρχική σελίδα, οπότε δεν βλέπετε ποτέ καν τη ροή να φορτώνει. Το URL ανακατεύθυνσής σας αποθηκεύεται μόνο στον αποθηκευτικό χώρο συγχρονισμού του Chrome και δεν αποστέλλεται ποτέ πουθενά.
 
-Λέξεις-κλειδιά: αποκλεισμός αρχικής σελίδας youtube, αφαίρεση ροής youtube, απόκρυψη αρχικής youtube, αποκλεισμός περισπάσεων youtube, διακοπή προτάσεων youtube, εστίαση youtube, παραγωγικότητα, ψηφιακή ευεξία.
-
 Ανοιχτού κώδικα (MIT). Δημιουργήθηκε από τον Iurii Rogulia
 ```
 
@@ -692,8 +650,6 @@ YouTube હોમ ફીડ — ભલામણોની અનંત દીવ�
 3. સાચવો — બસ એટલું જ
 
 હોમપેજ રેન્ડર થાય તે પહેલાં રીડાયરેક્ટ ચાલે છે, તેથી તમે ફીડ લોડ થતું ક્યારેય જોતા પણ નથી. તમારો રીડાયરેક્ટ URL ફક્ત Chrome ના સિંક સ્ટોરેજમાં સંગ્રહાય છે અને ક્યારેય ક્યાંય મોકલવામાં આવતો નથી.
-
-કીવર્ડ્સ: youtube હોમપેજ બ્લોક કરો, youtube ફીડ દૂર કરો, youtube હોમ છુપાવો, youtube વિક્ષેપ બ્લોકર, youtube ભલામણો બંધ કરો, youtube ધ્યાન, ઉત્પાદકતા, ડિજિટલ સુખાકારી.
 
 ઓપન સોર્સ (MIT). Iurii Rogulia દ્વારા બનાવેલ
 ```
@@ -723,8 +679,6 @@ YouTube હોમ ફીડ — ભલામણોની અનંત દીવ�
 
 ההפניה מתבצעת לפני שדף הבית מוצג, כך שאתם אף פעם אפילו לא רואים את הפיד נטען. ה-URL של ההפניה שלכם נשמר רק באחסון הסנכרון של Chrome ולעולם אינו נשלח לשום מקום.
 
-מילות מפתח: חסימת דף הבית של יוטיוב, הסרת פיד יוטיוב, הסתרת בית יוטיוב, חוסם הסחות דעת יוטיוב, עצירת המלצות יוטיוב, מיקוד יוטיוב, פרודוקטיביות, רווחה דיגיטלית.
-
 קוד פתוח (MIT). נוצר על ידי Iurii Rogulia
 ```
 
@@ -750,8 +704,6 @@ YouTube का होम फ़ीड — सिफ़ारिशों की 
 3. सेव करें — बस इतना ही
 
 रीडायरेक्ट होम पेज रेंडर होने से पहले ही चल जाता है, इसलिए आप फ़ीड को लोड होते कभी देखते ही नहीं। आपका URL सिर्फ़ Chrome के सिंक स्टोरेज में सेव होता है और कभी कहीं नहीं भेजा जाता।
-
-कीवर्ड: YouTube होम ब्लॉक करें, YouTube फ़ीड हटाएँ, YouTube सिफ़ारिशें छिपाएँ, डिस्ट्रैक्शन ब्लॉकर, ध्यान, प्रोडक्टिविटी, डिजिटल वेलबीइंग।
 
 ओपन सोर्स (MIT)। निर्माता Iurii Rogulia
 ```
@@ -781,8 +733,6 @@ HOGYAN MŰKÖDIK
 
 Az átirányítás azelőtt fut le, hogy a kezdőoldal megjelenne, így soha nem is látja betöltődni a hírfolyamot. Az átirányítási URL-je csak a Chrome szinkronizált tárolójában van eltárolva, és sehová nem kerül elküldésre.
 
-Kulcsszavak: youtube kezdőoldal blokkolása, youtube hírfolyam eltávolítása, youtube kezdőoldal elrejtése, youtube figyelemelterelés-blokkoló, youtube ajánlások leállítása, youtube fókusz, produktivitás, digitális jóllét.
-
 Nyílt forráskódú (MIT). Készítette Iurii Rogulia
 ```
 
@@ -811,8 +761,6 @@ CARA KERJANYA
 
 Pengalihan berjalan sebelum beranda dirender, sehingga Anda bahkan tidak pernah melihat umpan dimuat. URL pengalihan Anda hanya disimpan di penyimpanan sinkronisasi Chrome dan tidak pernah dikirim ke mana pun.
 
-Kata kunci: blokir beranda youtube, hapus umpan youtube, sembunyikan beranda youtube, pemblokir gangguan youtube, hentikan rekomendasi youtube, fokus youtube, produktivitas, kesejahteraan digital.
-
 Sumber terbuka (MIT). Dibuat oleh Iurii Rogulia
 ```
 
@@ -838,8 +786,6 @@ COME FUNZIONA
 3. Salva — fatto
 
 Il reindirizzamento avviene prima che la home venga visualizzata, quindi non vedi mai caricarsi il feed. Il tuo URL è salvato solo nell'archivio sincronizzato di Chrome e non viene mai inviato da nessuna parte.
-
-Parole chiave: bloccare home YouTube, rimuovere feed YouTube, nascondere consigliati YouTube, blocco distrazioni, concentrazione, produttività, benessere digitale.
 
 Open source (MIT). Realizzata da Iurii Rogulia
 ```
@@ -869,8 +815,6 @@ YouTube のホームフィード（果てしなく続くおすすめの壁）は
 
 リダイレクトはホームページが表示される前に実行されるため、フィードが読み込まれる様子を目にすることすらありません。リダイレクト先の URL は Chrome の同期ストレージにのみ保存され、どこにも送信されることはありません。
 
-キーワード：youtube ホームページをブロック、youtube フィードを削除、youtube ホームを非表示、youtube 誘惑ブロッカー、youtube おすすめを停止、youtube 集中、生産性、デジタルウェルビーイング。
-
 オープンソース（MIT）。制作：Iurii Rogulia
 ```
 
@@ -898,8 +842,6 @@ YouTube ಮುಖಪುಟದ ಫೀಡ್ — ಶಿಫಾರಸುಗಳ ಅ�
 3. ಉಳಿಸಿ — ಅಷ್ಟೇ
 
 ಮುಖಪುಟ ರೆಂಡರ್ ಆಗುವ ಮೊದಲೇ ಮರುನಿರ್ದೇಶನ ನಡೆಯುತ್ತದೆ, ಆದ್ದರಿಂದ ಫೀಡ್ ಲೋಡ್ ಆಗುವುದನ್ನು ನೀವು ಎಂದಿಗೂ ನೋಡುವುದೇ ಇಲ್ಲ. ನಿಮ್ಮ ಮರುನಿರ್ದೇಶನ URL ಅನ್ನು ಕೇವಲ Chrome ನ ಸಿಂಕ್ ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಮಾತ್ರ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಎಂದಿಗೂ ಎಲ್ಲಿಗೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.
-
-ಕೀವರ್ಡ್‌ಗಳು: youtube ಮುಖಪುಟವನ್ನು ನಿರ್ಬಂಧಿಸಿ, youtube ಫೀಡ್ ತೆಗೆದುಹಾಕಿ, youtube ಮುಖಪುಟ ಮರೆಮಾಡಿ, youtube ಗಮನ ಭಂಗ ನಿರ್ಬಂಧಕ, youtube ಶಿಫಾರಸುಗಳನ್ನು ನಿಲ್ಲಿಸಿ, youtube ಗಮನ, ಉತ್ಪಾದಕತೆ, ಡಿಜಿಟಲ್ ಯೋಗಕ್ಷೇಮ.
 
 ಓಪನ್ ಸೋರ್ಸ್ (MIT). Iurii Rogulia ಅವರಿಂದ ರಚಿಸಲ್ಪಟ್ಟಿದೆ
 ```
@@ -929,8 +871,6 @@ YouTube 홈 피드 — 끝없이 이어지는 추천의 벽 — 은 이 사이�
 
 리디렉션은 홈페이지가 렌더링되기 전에 실행되므로, 여러분은 피드가 로드되는 것조차 결코 보지 않습니다. 여러분의 리디렉션 URL은 Chrome의 동기화 저장소에만 저장되며 어디에도 전송되지 않습니다.
 
-키워드: youtube 홈페이지 차단, youtube 피드 제거, youtube 홈 숨기기, youtube 방해 요소 차단기, youtube 추천 중지, youtube 집중, 생산성, 디지털 웰빙.
-
 오픈 소스(MIT). Iurii Rogulia 제작
 ```
 
@@ -958,8 +898,6 @@ KĀ TAS DARBOJAS
 3. Saglabājiet — un viss
 
 Novirzīšana notiek pirms sākumlapas renderēšanas, tāpēc jūs pat neredzat, kā plūsma ielādējas. Jūsu novirzīšanas URL tiek glabāts tikai Chrome sinhronizācijas krātuvē un nekad netiek nekur nosūtīts.
-
-Atslēgvārdi: bloķēt youtube sākumlapu, noņemt youtube plūsmu, paslēpt youtube sākumlapu, youtube uzmanības novēršanas bloķētājs, apturēt youtube ieteikumus, youtube fokuss, produktivitāte, digitālā labklājība.
 
 Atvērtā koda (MIT). Izveidoja Iurii Rogulia
 ```
@@ -989,8 +927,6 @@ KAIP TAI VEIKIA
 
 Nukreipimas įvyksta prieš atvaizduojant pagrindinį puslapį, todėl niekada net nematote, kaip įkeliamas srautas. Jūsų nukreipimo URL saugomas tik Chrome sinchronizuotoje saugykloje ir niekada niekur nesiunčiamas.
 
-Raktažodžiai: blokuoti youtube pagrindinį puslapį, pašalinti youtube srautą, slėpti youtube pagrindinį, youtube blaškymo blokatorius, sustabdyti youtube rekomendacijas, youtube susitelkimas, produktyvumas, skaitmeninė gerovė.
-
 Atvirojo kodo (MIT). Sukūrė Iurii Rogulia
 ```
 
@@ -1018,8 +954,6 @@ CARA IANYA BERFUNGSI
 3. Simpan — itu sahaja
 
 Ubah hala berjalan sebelum halaman utama dipaparkan, jadi anda tidak akan pernah melihat suapan itu dimuatkan. URL ubah hala anda disimpan hanya dalam storan penyegerakan Chrome dan tidak pernah dihantar ke mana-mana.
-
-Kata kunci: sekat halaman utama youtube, buang suapan youtube, sembunyi laman utama youtube, penyekat gangguan youtube, hentikan cadangan youtube, fokus youtube, produktiviti, kesejahteraan digital.
 
 Sumber terbuka (MIT). Dibuat oleh Iurii Rogulia
 ```
@@ -1049,8 +983,6 @@ YouTube ഹോം ഫീഡ് — ശുപാർശകളുടെ അനന�
 
 ഹോംപേജ് റെൻഡർ ചെയ്യുന്നതിനു മുമ്പ് റീഡയറക്ട് പ്രവർത്തിക്കുന്നു, അതിനാൽ ഫീഡ് ലോഡ് ആകുന്നത് പോലും നിങ്ങൾ ഒരിക്കലും കാണില്ല. നിങ്ങളുടെ റീഡയറക്ട് URL Chrome-ന്റെ സമന്വയ സ്റ്റോറേജിൽ മാത്രം സൂക്ഷിക്കുന്നു, ഒരിക്കലും എവിടേക്കും അയയ്ക്കുന്നില്ല.
 
-കീവേഡുകൾ: youtube ഹോംപേജ് ബ്ലോക്ക് ചെയ്യുക, youtube ഫീഡ് നീക്കം ചെയ്യുക, youtube ഹോം മറയ്ക്കുക, youtube ശ്രദ്ധ വ്യതിചലന ബ്ലോക്കർ, youtube ശുപാർശകൾ നിർത്തുക, youtube ഫോക്കസ്, ഉൽപാദനക്ഷമത, ഡിജിറ്റൽ ക്ഷേമം.
-
 ഓപ്പൺ സോഴ്സ് (MIT). Iurii Rogulia നിർമ്മിച്ചത്
 ```
 
@@ -1078,8 +1010,6 @@ YouTube होम फीड — शिफारशींची अंतही�
 3. जतन करा — एवढेच
 
 होमपेज रेंडर होण्यापूर्वी पुनर्निर्देशन चालते, त्यामुळे फीड लोड होताना तुम्हाला ती कधीही दिसतही नाही. तुमचा पुनर्निर्देशन URL फक्त Chrome च्या समक्रमण संचयनात साठवला जातो आणि कधीही कुठेही पाठवला जात नाही.
-
-कीवर्ड: youtube होमपेज ब्लॉक करा, youtube फीड काढा, youtube होम लपवा, youtube विचलन ब्लॉकर, youtube शिफारशी थांबवा, youtube फोकस, उत्पादकता, डिजिटल कल्याण.
 
 ओपन सोर्स (MIT). Iurii Rogulia यांनी बनवले
 ```
@@ -1109,8 +1039,6 @@ SLIK FUNGERER DET
 
 Omdirigeringen kjører før hjemmesiden gjengis, så du ser aldri engang strømmen laste inn. Omdirigerings-URL-en din lagres kun i Chromes synkroniseringslagring og sendes aldri noe sted.
 
-Nøkkelord: blokker youtube-hjemmeside, fjern youtube-strøm, skjul youtube-hjem, youtube-distraksjonsblokker, stopp youtube-anbefalinger, youtube-fokus, produktivitet, digital velvære.
-
 Åpen kildekode (MIT). Laget av Iurii Rogulia
 ```
 
@@ -1138,8 +1066,6 @@ Nøkkelord: blokker youtube-hjemmeside, fjern youtube-strøm, skjul youtube-hjem
 ۳. ذخیره کنید — همین
 
 هدایت پیش از آنکه صفحه اصلی رندر شود اجرا می‌شود، بنابراین شما هرگز حتی بارگذاری فید را نمی‌بینید. URL هدایت شما فقط در حافظه همگام‌سازی Chrome ذخیره می‌شود و هرگز به جایی ارسال نمی‌شود.
-
-کلیدواژه‌ها: مسدود کردن صفحه اصلی یوتیوب، حذف فید یوتیوب، پنهان کردن خانه یوتیوب، مسدودکننده حواس‌پرتی یوتیوب، توقف پیشنهادهای یوتیوب، تمرکز یوتیوب، بهره‌وری، سلامت دیجیتال.
 
 متن‌باز (MIT). ساخته‌شده توسط Iurii Rogulia
 ```
@@ -1169,8 +1095,6 @@ JAK TO DZIAŁA
 
 Przekierowanie działa, zanim strona główna zostanie wyrenderowana, więc nigdy nawet nie widzisz, jak kanał się ładuje. Twój URL przekierowania jest przechowywany wyłącznie w pamięci synchronizacji Chrome i nigdy nie jest nigdzie wysyłany.
 
-Słowa kluczowe: zablokuj stronę główną youtube, usuń kanał youtube, ukryj stronę główną youtube, bloker rozpraszaczy youtube, zatrzymaj rekomendacje youtube, skupienie youtube, produktywność, dobrostan cyfrowy.
-
 Oprogramowanie open source (MIT). Stworzone przez Iurii Rogulia
 ```
 
@@ -1197,8 +1121,6 @@ COMO FUNCIONA
 
 O redirecionamento acontece antes de a página inicial ser renderizada, então você nunca vê o feed carregar. Sua URL fica salva apenas no armazenamento sincronizado do Chrome e nunca é enviada a lugar nenhum.
 
-Palavras-chave: bloquear página inicial do YouTube, remover feed do YouTube, ocultar recomendações do YouTube, bloqueador de distrações, foco, produtividade, bem-estar digital.
-
 Código aberto (MIT). Feito por Iurii Rogulia
 ```
 
@@ -1224,8 +1146,6 @@ COMO FUNCIONA
 3. Guarde — pronto
 
 O reencaminhamento ocorre antes de a página inicial ser apresentada, por isso nunca vê o feed a carregar. O seu URL é guardado apenas no armazenamento sincronizado do Chrome e nunca é enviado para lado nenhum.
-
-Palavras-chave: bloquear página inicial do YouTube, remover feed do YouTube, ocultar recomendações do YouTube, bloqueador de distrações, concentração, produtividade, bem-estar digital.
 
 Código aberto (MIT). Criado por Iurii Rogulia
 ```
@@ -1255,8 +1175,6 @@ CUM FUNCȚIONEAZĂ
 
 Redirecționarea rulează înainte ca pagina principală să se afișeze, așa că nici măcar nu vezi fluxul încărcându-se. URL-ul tău de redirecționare este stocat doar în stocarea sincronizată a Chrome și nu este trimis niciodată nicăieri.
 
-Cuvinte cheie: blochează pagina principală youtube, elimină fluxul youtube, ascunde pagina principală youtube, blocare distrageri youtube, oprește recomandările youtube, concentrare youtube, productivitate, bunăstare digitală.
-
 Sursă deschisă (MIT). Realizat de Iurii Rogulia
 ```
 
@@ -1284,8 +1202,6 @@ Sursă deschisă (MIT). Realizat de Iurii Rogulia
 3. Сохраните — готово
 
 Перенаправление срабатывает до отрисовки главной страницы, так что вы даже не увидите, как лента загружается. URL хранится только в синхронизируемом хранилище Chrome и никуда не отправляется.
-
-Ключевые слова: заблокировать главную YouTube, убрать ленту YouTube, скрыть рекомендации YouTube, фокус, продуктивность, цифровое благополучие.
 
 Открытый код (MIT). Автор — Iurii Rogulia
 ```
@@ -1315,8 +1231,6 @@ Sursă deschisă (MIT). Realizat de Iurii Rogulia
 
 Преусмеравање се извршава пре него што се почетна страница прикаже, тако да учитавање фида чак ни не видите. Ваш URL за преусмеравање чува се само у Chrome-овом складишту за синхронизацију и никада се нигде не шаље.
 
-Кључне речи: блокирај почетну страницу youtube, уклони фид youtube, сакриј почетну страницу youtube, блокатор ометања youtube, заустави препоруке youtube, фокус на youtube, продуктивност, дигитално благостање.
-
 Отворени код (MIT). Направио Iurii Rogulia
 ```
 
@@ -1344,8 +1258,6 @@ AKO TO FUNGUJE
 3. Uložte — a je to
 
 Presmerovanie prebehne skôr, ako sa domovská stránka vykreslí, takže načítanie kanála ani nikdy neuvidíte. Vaša presmerovacia URL je uložená iba v synchronizačnom úložisku Chrome a nikdy sa nikam neodosiela.
-
-Kľúčové slová: zablokovať domovskú stránku youtube, odstrániť kanál youtube, skryť domovskú stránku youtube, blokovanie rozptýlení na youtube, zastaviť odporúčania youtube, sústredenie na youtube, produktivita, digitálna pohoda.
 
 Otvorený zdrojový kód (MIT). Vytvoril Iurii Rogulia
 ```
@@ -1375,8 +1287,6 @@ KAKO DELUJE
 
 Preusmeritev se izvede, preden se domača stran izriše, tako da nalaganja vira sploh nikoli ne vidite. Vaš URL za preusmeritev je shranjen samo v Chromovi sinhronizacijski shrambi in se nikoli nikamor ne pošlje.
 
-Ključne besede: blokiraj domačo stran youtube, odstrani vir youtube, skrij domačo stran youtube, blokator motenj youtube, ustavi priporočila youtube, osredotočenost na youtube, produktivnost, digitalno dobro počutje.
-
 Odprta koda (MIT). Ustvaril Iurii Rogulia
 ```
 
@@ -1403,8 +1313,6 @@ CÓMO FUNCIONA
 
 La redirección se ejecuta antes de que se cargue la página de inicio, así que nunca ves aparecer el feed. Tu URL se guarda solo en el almacenamiento sincronizado de Chrome y nunca se envía a ningún sitio.
 
-Palabras clave: bloquear inicio de YouTube, quitar feed de YouTube, ocultar recomendaciones de YouTube, bloqueador de distracciones, concentración, productividad, bienestar digital.
-
 Código abierto (MIT). Creado por Iurii Rogulia
 ```
 
@@ -1430,8 +1338,6 @@ CÓMO FUNCIONA
 3. Guarda — y listo
 
 La redirección se ejecuta antes de que se cargue la página de inicio, así que nunca ves aparecer el feed. Tu URL se guarda solo en el almacenamiento sincronizado de Chrome y nunca se envía a ningún sitio.
-
-Palabras clave: bloquear inicio de YouTube, quitar feed de YouTube, ocultar recomendaciones de YouTube, bloqueador de distracciones, concentración, productividad, bienestar digital.
 
 Código abierto (MIT). Creado por Iurii Rogulia
 ```
@@ -1461,8 +1367,6 @@ JINSI INAVYOFANYA KAZI
 
 Uelekezaji hufanyika kabla ya ukurasa wa mwanzo kuonyeshwa, kwa hivyo hutawahi hata kuona mlisho ukipakia. URL yako ya uelekezaji huhifadhiwa tu kwenye hifadhi ya usawazishaji ya Chrome na haitumwi popote kamwe.
 
-Maneno muhimu: zuia ukurasa wa mwanzo wa youtube, ondoa mlisho wa youtube, ficha ukurasa wa mwanzo wa youtube, kizuizi cha vikwazo vya youtube, komesha mapendekezo ya youtube, umakini wa youtube, tija, ustawi wa kidijitali.
-
 Msimbo huru (MIT). Imetengenezwa na Iurii Rogulia
 ```
 
@@ -1490,8 +1394,6 @@ SÅ HÄR FUNGERAR DET
 3. Spara — det är allt
 
 Omdirigeringen körs innan startsidan renderas, så du ser aldrig ens flödet laddas. Din omdirigerings-URL lagras endast i Chromes synkroniseringslagring och skickas aldrig någonstans.
-
-Nyckelord: blockera youtube startsida, ta bort youtube-flöde, dölj youtube-startsida, youtube distraktionsblockerare, stoppa youtube-rekommendationer, youtube-fokus, produktivitet, digitalt välbefinnande.
 
 Öppen källkod (MIT). Skapad av Iurii Rogulia
 ```
@@ -1521,8 +1423,6 @@ YouTube முகப்பு ஊட்டம் — பரிந்துரை
 
 முகப்புப் பக்கம் காட்சிக்கு வருவதற்கு முன்பே திருப்புதல் இயங்குகிறது, எனவே ஊட்டம் ஏற்றப்படுவதை நீங்கள் ஒருபோதும் பார்க்க மாட்டீர்கள். உங்கள் திருப்புதல் URL Chrome-இன் ஒத்திசைவு சேமிப்பகத்தில் மட்டுமே சேமிக்கப்படுகிறது, எங்கும் ஒருபோதும் அனுப்பப்படுவதில்லை.
 
-முக்கிய சொற்கள்: youtube முகப்புப் பக்கத்தைத் தடு, youtube ஊட்டத்தை அகற்று, youtube முகப்பை மறை, youtube கவனச்சிதறல் தடுப்பான், youtube பரிந்துரைகளை நிறுத்து, youtube கவனம், உற்பத்தித்திறன், டிஜிட்டல் நல்வாழ்வு.
-
 திறந்த மூலம் (MIT). Iurii Rogulia உருவாக்கியது
 ```
 
@@ -1550,8 +1450,6 @@ YouTube హోమ్ ఫీడ్ — సిఫార్సుల అంతు�
 3. సేవ్ చేయండి — అంతే
 
 హోమ్‌పేజ్ రెండర్ కాకముందే మళ్లింపు జరుగుతుంది, కాబట్టి ఫీడ్ లోడ్ అవడం మీరు ఎప్పుడూ చూడనేలేరు. మీ మళ్లింపు URL కేవలం Chrome యొక్క సింక్ నిల్వలో మాత్రమే నిల్వ చేయబడుతుంది మరియు ఎక్కడికీ పంపబడదు.
-
-కీవర్డ్‌లు: youtube హోమ్‌పేజ్‌ను బ్లాక్ చేయండి, youtube ఫీడ్‌ను తొలగించండి, youtube హోమ్‌ను దాచండి, youtube పరధ్యాన బ్లాకర్, youtube సిఫార్సులను ఆపండి, youtube దృష్టి, ఉత్పాదకత, డిజిటల్ శ్రేయస్సు.
 
 ఓపెన్ సోర్స్ (MIT). Iurii Rogulia చేత రూపొందించబడింది
 ```
@@ -1581,8 +1479,6 @@ YouTube హోమ్ ఫీడ్ — సిఫార్సుల అంతు�
 
 การเปลี่ยนเส้นทางทำงานก่อนที่หน้าแรกจะแสดงผล ดังนั้นคุณจึงไม่เห็นฟีดโหลดเลย URL การเปลี่ยนเส้นทางของคุณจะถูกจัดเก็บไว้ในที่จัดเก็บซิงค์ของ Chrome เท่านั้นและจะไม่ถูกส่งไปที่ใด
 
-คีย์เวิร์ด: บล็อกหน้าแรก youtube, ลบฟีด youtube, ซ่อนหน้าแรก youtube, ตัวบล็อกสิ่งรบกวน youtube, หยุดคำแนะนำ youtube, โฟกัส youtube, ประสิทธิภาพการทำงาน, สุขภาวะดิจิทัล
-
 โอเพนซอร์ส (MIT) สร้างโดย Iurii Rogulia
 ```
 
@@ -1610,8 +1506,6 @@ NASIL ÇALIŞIR
 3. Kaydedin — hepsi bu
 
 Yönlendirme, ana sayfa oluşturulmadan önce çalışır, bu yüzden akışın yüklendiğini hiç görmezsiniz. Yönlendirme URL'niz yalnızca Chrome'un senkronizasyon deposunda saklanır ve hiçbir yere gönderilmez.
-
-Anahtar kelimeler: youtube ana sayfasını engelle, youtube akışını kaldır, youtube ana sayfayı gizle, youtube dikkat dağıtma engelleyici, youtube önerilerini durdur, youtube odak, üretkenlik, dijital iyi olma hali.
 
 Açık kaynak (MIT). Iurii Rogulia tarafından yapıldı
 ```
@@ -1641,8 +1535,6 @@ Açık kaynak (MIT). Iurii Rogulia tarafından yapıldı
 
 Перенаправлення виконується до відображення головної сторінки, тож ви навіть не бачите, як стрічка завантажується. Ваш URL перенаправлення зберігається лише в синхронізованому сховищі Chrome і ніколи нікуди не надсилається.
 
-Ключові слова: заблокувати головну сторінку youtube, прибрати стрічку youtube, приховати головну youtube, блокувальник відволікань youtube, зупинити рекомендації youtube, зосередженість youtube, продуктивність, цифрове благополуччя.
-
 Відкритий код (MIT). Створено Iurii Rogulia
 ```
 
@@ -1670,8 +1562,6 @@ CÁCH HOẠT ĐỘNG
 3. Lưu — chỉ vậy thôi
 
 Việc chuyển hướng chạy trước khi trang chủ hiển thị, nên bạn thậm chí không bao giờ thấy nguồn cấp tải. URL chuyển hướng của bạn chỉ được lưu trong bộ nhớ đồng bộ của Chrome và không bao giờ được gửi đi đâu.
-
-Từ khóa: chặn trang chủ youtube, xóa nguồn cấp youtube, ẩn trang chủ youtube, trình chặn xao nhãng youtube, ngừng đề xuất youtube, tập trung youtube, năng suất, sức khỏe số.
 
 Mã nguồn mở (MIT). Được tạo bởi Iurii Rogulia
 ```

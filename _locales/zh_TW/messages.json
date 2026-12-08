@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "正在重新導向首頁資訊流"
   },
-  "toggleOff": {
-    "message": "已暫停 — 允許顯示資訊流"
-  },
   "labelRedirectTo": {
     "message": "將 YouTube 首頁重新導向到"
   },
@@ -41,6 +38,6 @@
     "message": "有幫你保持專注嗎？"
   },
   "rateCta": {
-    "message": "給個評價 ★"
+    "message": "給個評價 ★★★★★"
   }
 }

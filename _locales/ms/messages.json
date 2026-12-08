@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Mengubah hala suapan laman utama"
   },
-  "toggleOff": {
-    "message": "Dijeda — suapan dibenarkan"
-  },
   "labelRedirectTo": {
     "message": "Ubah hala laman utama YouTube ke"
   },
@@ -41,6 +38,6 @@
     "message": "Membantu anda kekal fokus?"
   },
   "rateCta": {
-    "message": "Nilaikan ★"
+    "message": "Nilaikan ★★★★★"
   }
 }

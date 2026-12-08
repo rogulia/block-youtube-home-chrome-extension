@@ -2,12 +2,13 @@ const form = document.getElementById("form");
 const input = document.getElementById("url");
 const save = document.getElementById("save");
 const hint = document.getElementById("hint");
-const enabled = document.getElementById("enabled");
-const toggleLabel = document.getElementById("toggleLabel");
+const statusEl = document.getElementById("status");
+const pauseRow = document.getElementById("pauseRow");
+const chips = document.getElementById("chips");
+const resume = document.getElementById("resume");
 const stat = document.getElementById("stat");
 const rate = document.getElementById("rate");
 const rateLink = document.getElementById("rateLink");
-const rateClose = document.getElementById("rateClose");
 
 const REVIEW_URL =
   "https://chromewebstore.google.com/detail/iicjmmpbljanedonobppjkndnhjdflgp/reviews";
@@ -58,13 +59,44 @@ function refreshValidity() {
   return valid;
 }
 
-function renderEnabled(isOn) {
-  enabled.checked = isOn;
-  document.body.classList.toggle("paused", !isOn);
-  toggleLabel.textContent = chrome.i18n.getMessage(
-    isOn ? "toggleOn" : "toggleOff",
-  );
+const PAUSE_OPTIONS_MIN = [15, 30, 60, 240];
+const uiLang = chrome.i18n.getUILanguage();
+
+function formatDuration(minutes) {
+  const isWholeHours = minutes % 60 === 0;
+  return new Intl.NumberFormat(uiLang, {
+    style: "unit",
+    unit: isWholeHours ? "hour" : "minute",
+    unitDisplay: "narrow",
+  }).format(isWholeHours ? minutes / 60 : minutes);
 }
+
+function renderPause(pausedUntil) {
+  const isPaused = pausedUntil > Date.now();
+  document.body.classList.toggle("paused", isPaused);
+  pauseRow.hidden = isPaused;
+  resume.hidden = !isPaused;
+  statusEl.textContent = isPaused
+    ? chrome.i18n.getMessage(
+        "pausedUntil",
+        new Date(pausedUntil).toLocaleTimeString(uiLang, { timeStyle: "short" }),
+      )
+    : chrome.i18n.getMessage("toggleOn");
+}
+
+for (const minutes of PAUSE_OPTIONS_MIN) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = formatDuration(minutes);
+  button.addEventListener("click", () =>
+    chrome.storage.local.set({ pausedUntil: Date.now() + minutes * 60000 }),
+  );
+  chips.append(button);
+}
+
+resume.addEventListener("click", () =>
+  chrome.storage.local.set({ pausedUntil: 0 }),
+);
 
 function renderCount(count) {
   if (!count) {
@@ -76,26 +108,25 @@ function renderCount(count) {
   stat.innerHTML = chrome.i18n.getMessage("statCount", `<b>${count}</b>`);
 }
 
-chrome.storage.sync.get(
-  { redirectUrl: DEFAULT_REDIRECT_URL, enabled: true },
-  (data) => {
-    input.value = data.redirectUrl;
-    renderEnabled(data.enabled);
-    refreshValidity();
-  },
-);
+chrome.storage.sync.get({ redirectUrl: DEFAULT_REDIRECT_URL }, (data) => {
+  input.value = data.redirectUrl;
+  refreshValidity();
+});
 
-chrome.storage.local.get({ redirectCount: 0 }, (data) => {
+chrome.storage.local.get({ redirectCount: 0, pausedUntil: 0 }, (data) => {
+  renderPause(data.pausedUntil);
   renderCount(data.redirectCount);
   maybeShowRate(data.redirectCount);
 });
 
-// Keep the counter live if a redirect happens while the popup is open.
+// Keep the counter and pause state live while the popup is open.
 chrome.storage.onChanged.addListener((changes, area) => {
-  if (area === "local" && changes.redirectCount) {
+  if (area !== "local") return;
+  if (changes.redirectCount) {
     renderCount(changes.redirectCount.newValue);
     maybeShowRate(changes.redirectCount.newValue);
   }
+  if (changes.pausedUntil) renderPause(changes.pausedUntil.newValue);
 });
 
 function maybeShowRate(count) {
@@ -110,18 +141,8 @@ function dismissRate() {
   chrome.storage.local.set({ ratePromptDone: true });
 }
 
-rateLink.addEventListener("click", () => {
-  chrome.tabs.create({ url: REVIEW_URL });
-  dismissRate();
-});
-
-rateClose.addEventListener("click", dismissRate);
-
-enabled.addEventListener("change", () => {
-  const isOn = enabled.checked;
-  renderEnabled(isOn);
-  chrome.storage.sync.set({ enabled: isOn });
-});
+rateLink.href = REVIEW_URL;
+rateLink.addEventListener("click", dismissRate);
 
 input.addEventListener("input", refreshValidity);
 

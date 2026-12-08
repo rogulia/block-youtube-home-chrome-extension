@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Ana sayfa akışı yönlendiriliyor"
   },
-  "toggleOff": {
-    "message": "Duraklatıldı — akışa izin veriliyor"
-  },
   "labelRedirectTo": {
     "message": "YouTube ana sayfasını şuraya yönlendir"
   },
@@ -41,6 +38,6 @@
     "message": "Odaklanmana yardımcı oluyor mu?"
   },
   "rateCta": {
-    "message": "Puan ver ★"
+    "message": "Puan ver ★★★★★"
   }
 }

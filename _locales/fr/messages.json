@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Redirection du fil d'accueil"
   },
-  "toggleOff": {
-    "message": "En pause — le fil est autorisé"
-  },
   "labelRedirectTo": {
     "message": "Rediriger l'accueil de YouTube vers"
   },
@@ -41,6 +38,6 @@
     "message": "Ça vous aide à rester concentré ?"
   },
   "rateCta": {
-    "message": "Notez-la ★"
+    "message": "Notez-la ★★★★★"
   }
 }

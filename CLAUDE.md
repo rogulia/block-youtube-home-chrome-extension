@@ -33,16 +33,16 @@ upload will fail. 128×128 is the required store icon.
 
 State is split across two storage areas:
 
-- `chrome.storage.sync` (synced, user prefs): `redirectUrl` and `enabled`
-  (the on/off toggle, default `true`).
-- `chrome.storage.local` (device-local, frequent writes): `redirectCount` — kept
-  off the sync write quota because it updates on every redirect.
+- `chrome.storage.sync` (synced, user prefs): `redirectUrl`.
+- `chrome.storage.local` (device-local): `redirectCount` — kept off the sync
+  write quota because it updates on every redirect — and `pausedUntil` (epoch
+  ms; redirecting is paused while it is in the future, `0` = active).
 
 The moving parts:
 
 - `content.js` — content script injected into all youtube.com pages at
-  `document_start`. It reads `redirectUrl`/`enabled` and, **only when the path is
-  exactly `/`** and `enabled` is true, increments `redirectCount` in
+  `document_start`. It reads `redirectUrl`/`pausedUntil` and, **only when the path is
+  exactly `/`** and not paused, increments `redirectCount` in
   `storage.local` and then calls `location.replace()`. The counter write is
   nested in the `storage.local.set` callback so it completes before the page
   unloads. The early `run_at` and the exact-path guard are deliberate: they
@@ -50,14 +50,17 @@ The moving parts:
   page. It also re-runs the check on YouTube's `yt-navigate-finish` and
   `popstate` events so in-app navigation to `/` (e.g. clicking the logo) is
   caught, and skips the redirect when the target equals the current URL to
-  avoid loops.
+  avoid loops. On a fresh load it hides `<html>` via an injected style until
+  the storage check finishes (removed when no redirect is needed, plus a 2 s
+  timeout as a safety net) so the home feed never flashes.
 - `popup.html` / `popup.js` — the toolbar popup UI. Loads the current
   `redirectUrl` into the input and writes it back to `chrome.storage.sync` on
   Save. The input is validated/normalized (schemeless entries get `https://`;
   only http(s) is accepted) and Save stays disabled until the value is valid.
-  An on/off switch writes `enabled` to `storage.sync` (and dims the form when
-  paused), and a stat line renders `redirectCount`, kept live via a
-  `chrome.storage.onChanged` listener.
+  Pause chips (15m, 30m, 1h, 4h; labels via `Intl.NumberFormat`) write
+  `pausedUntil` to `storage.local`; while paused the popup shows the resume
+  time and a Resume button, and dims the form. A stat line renders
+  `redirectCount`. Both stay live via a `chrome.storage.onChanged` listener.
 
 The default redirect URL (`https://app.todoist.com/app/today`) lives in
 `constants.js` as `DEFAULT_REDIRECT_URL`, shared by both `content.js` and

@@ -525,7 +525,26 @@ function setUrl(t) {
   $('omni').style.background = `rgba(226, 241, 230, ${flash})`
 }
 
-function seek(t) {
+// Beat grid of ~/.claude/assets/video/brand-music.mp3 (139.8 BPM): the redirect to the to-do list lands on the drop, key events sit on beats.
+// Pairs are [time on the beat grid, authored time]; playback between pairs is stretched linearly.
+const BEAT = 60 / 139.8
+const DROP = 8.72
+const bt = (k) => DROP + k * BEAT
+const WARP = [
+  [0, 0], [bt(-17), 1.35], [bt(-14), 2.85], [bt(-6), 5.98], [bt(-4), 6.85], [bt(-1), 8.38], [bt(0), 8.72],
+  [bt(8), 12.18], [bt(16), 15.52], [bt(17), 15.86], [bt(18), 16.25], [bt(22), 17.98], [bt(26), 19.82], [bt(28), 20.4], [DURATION, DURATION],
+]
+function warp(t) {
+  if (t <= 0) return 0
+  let i = 0
+  while (i < WARP.length - 2 && WARP[i + 1][0] <= t) i++
+  const [a, b] = [WARP[i], WARP[i + 1]]
+  return lerp(a[1], b[1], clamp((t - a[0]) / (b[0] - a[0])))
+}
+window.BEAT_DROP = DROP
+function seek(t) { seekRaw(warp(t)) }
+
+function seekRaw(t) {
   // captions
   CAPTIONS.forEach(([a, b], i) => {
     const pin = easeOutCubic(prog(t, a, a + 0.38)), pout = prog(t, b - 0.22, b)

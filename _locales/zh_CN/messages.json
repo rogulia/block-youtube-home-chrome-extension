@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "正在重定向首页信息流"
   },
-  "toggleOff": {
-    "message": "已暂停 — 允许显示信息流"
-  },
   "labelRedirectTo": {
     "message": "将 YouTube 首页重定向到"
   },
@@ -37,6 +34,6 @@
     "message": "帮你保持专注了吗？"
   },
   "rateCta": {
-    "message": "评价一下 ★"
+    "message": "评价一下 ★★★★★"
   }
 }

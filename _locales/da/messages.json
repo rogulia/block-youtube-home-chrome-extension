@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Omdirigerer startside-feedet"
   },
-  "toggleOff": {
-    "message": "Sat på pause — feedet er tilladt"
-  },
   "labelRedirectTo": {
     "message": "Omdiriger YouTube-startsiden til"
   },
@@ -41,6 +38,6 @@
     "message": "Hjælper det dig med at fokusere?"
   },
   "rateCta": {
-    "message": "Bedøm den ★"
+    "message": "Bedøm den ★★★★★"
   }
 }

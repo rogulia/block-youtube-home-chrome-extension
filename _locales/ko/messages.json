@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "홈 피드 리디렉션 중"
   },
-  "toggleOff": {
-    "message": "일시중지됨 — 피드 허용"
-  },
   "labelRedirectTo": {
     "message": "YouTube 홈 리디렉션 대상"
   },
@@ -41,6 +38,6 @@
     "message": "집중에 도움이 되나요?"
   },
   "rateCta": {
-    "message": "평가하기 ★"
+    "message": "평가하기 ★★★★★"
   }
 }

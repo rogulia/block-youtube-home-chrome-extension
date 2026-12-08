@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Przekierowywanie kanału głównego"
   },
-  "toggleOff": {
-    "message": "Wstrzymano — kanał jest dozwolony"
-  },
   "labelRedirectTo": {
     "message": "Przekieruj stronę główną YouTube do"
   },
@@ -41,6 +38,6 @@
     "message": "Pomaga ci się skupić?"
   },
   "rateCta": {
-    "message": "Oceń ★"
+    "message": "Oceń ★★★★★"
   }
 }

@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Ohjataan etusivun syötettä"
   },
-  "toggleOff": {
-    "message": "Keskeytetty — syöte on sallittu"
-  },
   "labelRedirectTo": {
     "message": "Ohjaa YouTuben etusivu osoitteeseen"
   },
@@ -41,6 +38,6 @@
     "message": "Auttaako se keskittymään?"
   },
   "rateCta": {
-    "message": "Arvioi ★"
+    "message": "Arvioi ★★★★★"
   }
 }

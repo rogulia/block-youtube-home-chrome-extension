@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "جارٍ إعادة توجيه موجز الصفحة الرئيسية"
   },
-  "toggleOff": {
-    "message": "متوقّف مؤقتًا — الموجز مسموح"
-  },
   "labelRedirectTo": {
     "message": "إعادة توجيه صفحة YouTube الرئيسية إلى"
   },
@@ -37,6 +34,6 @@
     "message": "يساعدك على التركيز؟"
   },
   "rateCta": {
-    "message": "قيّمه ★"
+    "message": "قيّمه ★★★★★"
   }
 }

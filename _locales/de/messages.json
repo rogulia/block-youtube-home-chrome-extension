@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Startseiten-Feed wird umgeleitet"
   },
-  "toggleOff": {
-    "message": "Pausiert – Feed ist erlaubt"
-  },
   "labelRedirectTo": {
     "message": "YouTube-Startseite umleiten zu"
   },
@@ -37,6 +34,6 @@
     "message": "Hilft es dir, fokussiert zu bleiben?"
   },
   "rateCta": {
-    "message": "Bewerten ★"
+    "message": "Bewerten ★★★★★"
   }
 }

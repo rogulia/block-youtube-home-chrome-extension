@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Đang chuyển hướng nguồn cấp trang chủ"
   },
-  "toggleOff": {
-    "message": "Đã tạm dừng — cho phép nguồn cấp"
-  },
   "labelRedirectTo": {
     "message": "Chuyển hướng trang chủ YouTube đến"
   },
@@ -41,6 +38,6 @@
     "message": "Giúp bạn tập trung hơn?"
   },
   "rateCta": {
-    "message": "Đánh giá ★"
+    "message": "Đánh giá ★★★★★"
   }
 }

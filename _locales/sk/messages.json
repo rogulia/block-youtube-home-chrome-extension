@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Presmerovanie úvodného kanála"
   },
-  "toggleOff": {
-    "message": "Pozastavené — kanál je povolený"
-  },
   "labelRedirectTo": {
     "message": "Presmerovať úvodnú stránku YouTube na"
   },
@@ -41,6 +38,6 @@
     "message": "Pomáha vám udržať sústredenie?"
   },
   "rateCta": {
-    "message": "Ohodnotiť ★"
+    "message": "Ohodnotiť ★★★★★"
   }
 }

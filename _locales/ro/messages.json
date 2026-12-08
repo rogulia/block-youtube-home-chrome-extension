@@ -8,9 +8,6 @@
   "toggleOn": {
     "message": "Se redirecționează feedul principal"
   },
-  "toggleOff": {
-    "message": "În pauză — feedul este permis"
-  },
   "labelRedirectTo": {
     "message": "Redirecționează pagina principală YouTube către"
   },
@@ -41,6 +38,6 @@
     "message": "Te ajută să rămâi concentrat?"
   },
   "rateCta": {
-    "message": "Evaluează ★"
+    "message": "Evaluează ★★★★★"
   }
 }
