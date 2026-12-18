@@ -1568,10 +1568,12 @@ Mã nguồn mở (MIT). Được tạo bởi Iurii Rogulia
 
 ## Privacy / permissions justification
 
-- **storage** — saves the user's chosen redirect URL in `chrome.storage.sync`.
+- **storage** — saves the user's chosen redirect URL in `chrome.storage.sync`,
+  and the redirect count, pause end time and review-prompt state in
+  `chrome.storage.local`.
 - **host access to www.youtube.com** — the content script must run on YouTube to
   detect the homepage and redirect it.
-- No data is collected, transmitted, or shared. The redirect URL never leaves the
+- No data is collected, transmitted, or shared. Stored settings never leave the
   browser.
 
 ## Assets checklist

@@ -1,6 +1,6 @@
 # Privacy Policy — YouTube Home Blocker
 
-_Last updated: 2026-06-06_
+_Last updated: 18 December 2026_
 
 **YouTube Home Blocker — Redirect & Focus** is a browser extension that
 redirects the YouTube homepage to a URL you choose. This policy explains exactly
@@ -14,17 +14,23 @@ account.
 
 ## What is stored, and where
 
-The only piece of data the extension stores is the **redirect URL** you set in
-the popup. It is saved using Chrome's built-in `chrome.storage.sync` API, which
-keeps it inside your own browser profile (and, if you are signed into Chrome,
-syncs it across your own devices through your Google account).
+The extension stores a few settings, all inside your own browser profile:
 
-This value never leaves your browser and is never sent to the developer or any
-third party.
+- **Redirect URL** you set in the popup — saved with Chrome's built-in
+  `chrome.storage.sync` API, which keeps it in your browser profile and, if you
+  are signed into Chrome, syncs it across your own devices through your Google
+  account.
+- **Redirect count** (how many times the homepage was redirected), **pause end
+  time** (when a pause you started ends), and **whether the review prompt was
+  dismissed** — saved with `chrome.storage.local`, which stays on the current
+  device and is not synced.
+
+None of these values ever leave your browser or are sent to the developer or
+any third party.
 
 ## Permissions
 
-- **storage** — used solely to save and read your chosen redirect URL.
+- **storage** — used solely to save and read the settings listed above.
 - **Host access to `www.youtube.com`** — required so the extension can detect the
   YouTube homepage and redirect it. The extension does not read, modify, or
   transmit the content of any page.
