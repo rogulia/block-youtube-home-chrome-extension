@@ -23,6 +23,15 @@ the extension is plain JS/HTML loaded directly by Chrome.
 - **Bump `version` in `manifest.json`** when packaging a new release.
 - **Package for the store:** zip the file contents (not the parent folder) — `manifest.json`, `constants.js`, `content.js`, `popup.html`, `popup.js`, the `icons/` directory, and the `_locales/` directory. Omitting `_locales/` will break the localized name/description (and fail validation, since `manifest.json` uses `__MSG_…__` placeholders with `default_locale`).
 
+## Landing site
+
+`docs/` is the GitHub Pages site and is generated: every `docs/**/index.html`
+and `docs/sitemap.xml` are written by `python3 site/build.py` (stdlib only)
+from the template in `site/build.py`, landing strings in `site/i18n/<code>.json`
+and SEO guide pages in `site/seo/<code>.json`. Never edit the generated HTML by
+hand — change the source and rebuild. `docs/assets/` and `docs/robots.txt` are
+maintained by hand. The site goes live on push to `main`.
+
 ## Icons
 
 `manifest.json` references `icons/icon{16,32,48,128}.png` for both the toolbar

@@ -62,8 +62,11 @@ The default redirect is the Todoist Today view
 | `constants.js` | Shared default redirect URL, used by `content.js` and `popup.js`. |
 | `content.js`   | Redirects the homepage. Injected at `document_start`.         |
 | `popup.html`   | Toolbar popup UI.                                             |
-| `popup.js`     | Loads/saves the redirect URL in `chrome.storage.sync`.        |
+| `popup.js`     | Saves the redirect URL, timed pause and redirect counter.     |
 | `icons/`       | Toolbar and store icons (16/32/48/128).                       |
+| `_locales/`    | Localized extension name, description and popup strings.      |
+| `site/`        | Landing site source: generator `build.py`, strings in `i18n/` and `seo/`. |
+| `docs/`        | Generated GitHub Pages site. Rebuild with `python3 site/build.py`; don't edit the HTML by hand. |
 
 No build step, no dependencies — plain JS/HTML loaded directly by Chrome.
 
